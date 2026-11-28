@@ -1,5 +1,12 @@
 # Multilingual coordination — 26 November 2026
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Multilingual production — resume first (2026-11-28)
+
+Read the [dated production resume guide](RESUME_PRODUCTION_2026-11-28.md) **before any language or article work**. It records the native entry points, Spek registry-first workflow, Agriculture FR/EN private evidence and remaining gaps. Older status notes are historical; current owner contracts prevail. Reuse before developing; verify the actual gap. No automatic admission, activation or publication.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 **DOCUMENTED / OBSERVED_SNAPSHOT; coordination only.** This is the entry point for the two Doc Server working contexts, not a new normative contract or a modification of the 55-entry C0 inventory. The user approved the two documentary groups; membership does not establish architectural admission. Owner specifications and exact revisions prevail. The offline C0 capture omitted `docs/target/`; this supplement deliberately does not create or replace it.
 
 ## Working contexts

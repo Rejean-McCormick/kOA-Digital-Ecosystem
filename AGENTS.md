@@ -1,5 +1,12 @@
 # kOA Digital Ecosystem — Agent / contributor guidance
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Multilingual production — resume first (2026-11-28)
+
+Read the [dated production resume guide](docs/2-Technical-Reference/40-integration/multilingual/RESUME_PRODUCTION_2026-11-28.md) **before any language or article work**. It records the native entry points, Spek registry-first workflow, Agriculture FR/EN private evidence and remaining gaps. Older status notes are historical; current owner contracts prevail. Reuse before developing; verify the actual gap. No automatic admission, activation or publication.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 This repository is **C0 architecture and coordination**, not a domain authority, GitHub publisher, nor a canonical Kristal source. The primary documentation objective is the **final-system target** under `docs/target/`; implementation maturity is a separate evidence view. Keep all changes in English unless a historical quoted artifact requires its original language.
 
 - Establish the responsible **owner repository** and approved contract revision before updating cross-system maps.
