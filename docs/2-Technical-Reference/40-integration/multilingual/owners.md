@@ -1,4 +1,11 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](../../../MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](../../../CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 # Owners and observed versions
+
+> **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
 
 **OBSERVED_SNAPSHOT / DOCUMENTED.** Versions below are claims in the supplied documents, not live installed versions. The eight production-related components came from the Doc Server export (documentation only); the three GF snapshots and historical audit archive provide separate evidence.
 

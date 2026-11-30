@@ -1,5 +1,8 @@
 # Multilingual production — resume guide (2026-11-28)
 
+> **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+
+
 **Coordination evidence and navigation, not a new contract or a release.** Start here for language work. This dated checkpoint supplements the November 26 alignment and older planning documents; it does not rewrite owner contracts. Never infer present checkout state from snapshots.
 
 ## Permanent method
