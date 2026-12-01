@@ -7,7 +7,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 - [`GRAPH_FOCUS.md`](GRAPH_FOCUS.md) — guide to focused graph views.
 - [`graph-focus.v1.json`](graph-focus.v1.json) — typed focused paths, branches, contracts, documentary evidence, and maturity levels (separate from application qualification).
 - [`repositories.json`](repositories.json) — **Canonical machine-readable inventory**, 55 registered repositories.
-- [`additional-repositories.v1.json`](additional-repositories.v1.json) — registered additional owner repositories and associated wiki checkouts (Kin-City); shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
+- [`additional-repositories.v1.json`](additional-repositories.v1.json) — registered additional owner repositories and associated wiki checkouts (Kin-City, Katalyse and LattiK); shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
 - [**Key ecosystem repositories and tooling**](ECOSYSTEM_TOOLING.md) and [`companion-tools.v1.json`](companion-tools.v1.json) — verified GitHub links for **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)**, declared local checkouts, and their hinge roles. These companion tools do not change the 55-entry canonical inventory.
 - [**GitHub Audit operations and evidence**](GITHUB_AUDIT.md) — [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/), local scan and weekly GitHub observation.
 - [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json) — SHA-256 ledger for 53 offline code archives, with audit status `NOT_EVALUATED`.
@@ -22,6 +22,8 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 The [Ekole ownership map](../1-Overview/Components-Skope-and-Ekole.md#ekole) links Ekole Core to its two independent content repositories. The November 12 registration records a user-reported local Git marker for Ekole-Quebec. Its GitHub identity was checked separately.
 
 [Atelier Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images) is registered under its GitHub name, `Ekole-Atelier-Images`. The documented Windows installation is `C:\mycode\Ekole\Atelier-Images`. GitHub identity was checked separately. The local `origin` and an exact source revision remain unverified.
+
+**[LattiK](https://github.com/Rejean-McCormick/LattiK) (30 November 2026):** registered as an additional owner repository with its [Wiki](https://github.com/Rejean-McCormick/LattiK/wiki). GitHub identity checked; local Git origin, revision and Wiki remote remain unverified. See [LattiK coordination](../2-Technical-Reference/40-integration/lattik/README.md). The 55-role baseline and historical evidence remain unchanged.
 
 ## Inclusion rules
 
@@ -54,3 +56,19 @@ The [multilingual documentary view](../2-Technical-Reference/40-integration/mult
 ## Local documentary sources (2026-11-26)
 
 See [`documentary-sources.v1.json`](documentary-sources.v1.json) for the six historical catalogue entries that were unresolved in the last Doc Server export. GF Audit is a local archive, Konnaxion's two diagnostic views are consolidated under the current owner, Kristal-Reference is archived (2026-10-03), LevelUpDiag-Kristal is consolidated into the local Navigation diagnostic, and UCKK is a functional domain whose three declared components replace the generic source. Doc Server reads this lifecycle policy at startup, falling back to its bundled copy. This register is descriptive, not a Git inventory or a permission to publish. The 55 canonical paths remain unchanged. Doc Server's actual installed root is recorded in [`companion-tools.v1.json`](companion-tools.v1.json).
+
+
+## UCKK local checkout confirmation (2026-11-30)
+
+The operator supplied Git marker paths for two UCKK component checkouts. The checkout root excludes `.git`.
+
+| Documentary target | Reported Windows checkout root | Evidence |
+|---|---|---|
+| `LocalSnapshot/uckk-moodle` | `C:\mycode\UCKK\uckk-moodle` | User-reported `.git` marker; remote identity and revision unverified |
+| `Rejean-McCormick/UCKK-Assets` | `C:\mycode\UCKK\UCKK_Assets` | User-reported `.git` marker; existing canonical identity and path unchanged |
+
+The machine-readable paths are recorded in [`documentary-sources.v1.json`](documentary-sources.v1.json) under the UCKK domain's `documentary_target_observations`. `C:\mycode\UCKK` remains the workspace parent, not a repository root. The existing UCKK-Ops-Console entry and the 55-entry canonical baseline are unchanged. This is local documentary discovery evidence, not a Git origin check, release, or integration qualification.
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse is recorded in the additional repository registry; 55-role target baseline unchanged. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).

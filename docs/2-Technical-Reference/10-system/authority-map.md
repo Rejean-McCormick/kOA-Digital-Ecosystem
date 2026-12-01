@@ -109,3 +109,8 @@ See [integration supplement](../40-integration/skope-ekole/index.md). This recor
 | Historical registry crosswalk | **Kristal-Kollection** | Not a replacement for `kristal.github-collection-index/1.0` |
 
 [Detailed owner boundaries and gate register](../40-integration/kristal-v10-alignment/architecture.md).
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse owns its local working cycles and candidate synthesis only; Konstruct, Stockage and Kompendio retain their authorities. [C0 return loop](../40-integration/katalyse/README.md).

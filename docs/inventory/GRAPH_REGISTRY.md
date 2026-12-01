@@ -15,3 +15,8 @@ Ce registre est **la source architecturale** consommée lors des publications da
 4. Ne jamais inférer des permissions, contrats ou connexions depuis la seule ressemblance des noms de dépôts.
 
 Cette version garde les **12 systèmes et 7 passages historiques**, et ajoute **diK / Kristalizer** avec quatre **passages proposés, non qualifiés**. Elle ne prétend pas couvrir toutes les composantes des 53 dépôts.
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse candidate graph edges live in the separate coordination supplement pending complete target portfolio reconciliation. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).

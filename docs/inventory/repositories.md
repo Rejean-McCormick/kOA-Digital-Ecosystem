@@ -74,7 +74,9 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 
 | Repository | Reported local checkout root | Wiki / reported local home | Verification |
 |---|---|---|---|
+| [Katalyse](https://github.com/Rejean-McCormick/Katalyse) | `C:\mycode\Katalyse\Katalyse` | [Katalyse.wiki](https://github.com/Rejean-McCormick/Katalyse/wiki) · `C:\mycode\Katalyse\Katalyse.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [Kin-City](https://github.com/Rejean-McCormick/Kin-City) | `C:\mycode\Kin_City\Kin-City` | [Kin-City.wiki](https://github.com/Rejean-McCormick/Kin-City/wiki) · `C:\mycode\Kin_City\Kin-City.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
+| [LattiK](https://github.com/Rejean-McCormick/LattiK) | `C:\mycode\Kristal\LattiK` | [LattiK.wiki](https://github.com/Rejean-McCormick/LattiK/wiki) · `C:\mycode\Kristal\LattiK.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 
 ## Interpretation and authority
 

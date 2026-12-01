@@ -37,3 +37,8 @@ Identity federation does not transfer UCKK-local academic/publication permission
 ## 4) Service integrations
 
 Konnaxion/eThikos→Orgo decision handoff, Orgo→Konnaxion impact/publication, workers, and callbacks use dedicated machine credentials/scopes rather than human SSO sessions. Optional UCKK publication/distribution integrations use their own service identity when needed.
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse candidate identity boundary: locally mapped user, current owner-resolved project context, explicit per-destination permission. Demo credentials are not production authority. [C0 return loop](../katalyse/README.md).

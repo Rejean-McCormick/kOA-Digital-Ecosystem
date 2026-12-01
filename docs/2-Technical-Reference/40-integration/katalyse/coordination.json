@@ -1,0 +1,130 @@
+{
+  "format": "koa.c0-katalyse-return-loop/1",
+  "date": "2026-11-30",
+  "decision_status": "USER_DECIDED",
+  "registration_status": "additional_identity_registered",
+  "target_portfolio_status": "BLOCKED",
+  "target_portfolio_reason": "docs/target omitted from supplied snapshot; historical 55-role baseline preserved; full owner portfolio reconciliation required",
+  "runtime_qualification": "UNKNOWN",
+  "core_owner": "Konnaxion",
+  "core_module": "Keen Konnect",
+  "extension_owner": "Katalyse",
+  "invariants": [
+    "stable core; no structural refactor",
+    "Kintsugi is methodology, not a repository",
+    "projection does not transfer authority",
+    "simplification preserves provenance, contradictions and uncertainty",
+    "local review is not scientific validation or owner acceptance",
+    "no runtime or publication claim from C0"
+  ],
+  "sources": [
+    {
+      "archive": "Konnaxion_Code_snapshot(8).zip",
+      "sha256": "e984b5d6d159904d112dd31bfab698110f2b3d642125ce37b9d8ff5a73a50aa4",
+      "observation": "Keen Konnect viewsets and serializers, observed source only",
+      "status": "OBSERVED_SNAPSHOT"
+    },
+    {
+      "archive": "Katalyse-code-v0.2.0.zip",
+      "sha256": "4123135226f56d9d04e04e997021f716944690ba9dc2d9e17149e56135935859",
+      "observation": "Local implementation baseline, not remote HEAD",
+      "status": "OBSERVED_SNAPSHOT"
+    },
+    {
+      "archive": "znapshot_kOA_Digital_Ecosystem_11302004.zip",
+      "sha256": "c437da556d83b74bcb4658ff49705af786d2e3ac70862f04482c316cb5cff0e1",
+      "observation": "C0 snapshot baseline",
+      "status": "OBSERVED_SNAPSHOT"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Konnaxion/Keen Konnect",
+      "to": "Katalyse",
+      "kind": "authorized context and intention",
+      "status": "PROPOSED",
+      "owner": "Konnaxion",
+      "gate": "Exact adopted context and identity profile; membership and revocation tests"
+    },
+    {
+      "from": "Katalyse",
+      "to": "Konnaxion/Konstruct",
+      "kind": "progress and decision proposals",
+      "status": "PROPOSED",
+      "owner": "Konnaxion",
+      "gate": "Owner accepts exact digest; Orgo task authority preserved"
+    },
+    {
+      "from": "Katalyse",
+      "to": "Konnaxion/Stockage",
+      "kind": "artifact capture proposal",
+      "status": "PROPOSED",
+      "owner": "Konnaxion",
+      "gate": "Rights and capture receipt; Kristal profile adoption where required"
+    },
+    {
+      "from": "Katalyse",
+      "to": "Konnaxion/Kompendio",
+      "kind": "reference enrichment proposal",
+      "status": "PROPOSED",
+      "owner": "Konnaxion",
+      "gate": "Platform-level review and publication authority retained"
+    },
+    {
+      "from": "Konnaxion/Keen Konnect",
+      "to": "Katalyse",
+      "kind": "accepted result feedback and successor intention",
+      "status": "PROPOSED",
+      "owner": "Konnaxion",
+      "gate": "Verify owner receipt and new authorization"
+    }
+  ],
+  "work_items": [
+    {
+      "id": "KAT-C0-01",
+      "owner": "kOA-Digital-Ecosystem",
+      "status": "BLOCKED",
+      "dependencies": [
+        "complete docs/target source and active owner revisions"
+      ],
+      "acceptance_gate": "Reconcile target portfolio, graph, focus and public projection together; preserve historical ledgers"
+    },
+    {
+      "id": "KAT-C0-02",
+      "owner": "Katalyse",
+      "status": "DOCUMENTED",
+      "dependencies": [
+        "Katalyse v0.3 local loop"
+      ],
+      "acceptance_gate": "Exact producer revision, local evidence selection, review and export tests"
+    },
+    {
+      "id": "KAT-C0-03",
+      "owner": "Konnaxion",
+      "status": "PROPOSED",
+      "dependencies": [
+        "existing context, resource and reference interfaces"
+      ],
+      "acceptance_gate": "Reuse existing contracts; targeted gaps only; no core rewrite"
+    },
+    {
+      "id": "KAT-C0-04",
+      "owner": "Interaction-Kernel",
+      "status": "PROPOSED",
+      "dependencies": [
+        "producer and consumer agreement"
+      ],
+      "acceptance_gate": "Adopt versioned interaction profiles and verified receipts; no invented profile ID"
+    },
+    {
+      "id": "KAT-C0-05",
+      "owner": "kOADiag",
+      "status": "PROPOSED",
+      "dependencies": [
+        "exact producer/consumer revisions",
+        "adopted contracts"
+      ],
+      "acceptance_gate": "Cross-owner identity, revocation, partial failure, replay, tamper and receipt tests"
+    }
+  ]
+}

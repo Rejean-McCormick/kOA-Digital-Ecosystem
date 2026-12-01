@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-30",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -67,6 +67,27 @@
         "Rejean-McCormick/UCKK-Assets",
         "LocalSnapshot/uckk-moodle",
         "Rejean-McCormick/UCKK-Ops-Console"
+      ],
+      "documentary_target_observations": [
+        {
+          "target": "LocalSnapshot/uckk-moodle",
+          "local_root": "C:\\mycode\\UCKK\\uckk-moodle",
+          "local_git_marker": "C:\\mycode\\UCKK\\uckk-moodle\\.git",
+          "observed_on": "2026-11-30",
+          "status": "USER_REPORTED_GIT_MARKER",
+          "git_origin_verified": false,
+          "exact_revision_verified": false,
+          "github_identity": null
+        },
+        {
+          "target": "Rejean-McCormick/UCKK-Assets",
+          "local_root": "C:\\mycode\\UCKK\\UCKK_Assets",
+          "local_git_marker": "C:\\mycode\\UCKK\\UCKK_Assets\\.git",
+          "observed_on": "2026-11-30",
+          "status": "USER_REPORTED_GIT_MARKER",
+          "git_origin_verified": false,
+          "exact_revision_verified": false
+        }
       ]
     }
   ],

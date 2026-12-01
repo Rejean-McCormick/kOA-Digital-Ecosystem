@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-11-24",
+  "as_of": "2026-11-30",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification.",
   "repositories": [
     {
@@ -17,6 +17,40 @@
         "local_home": "C:\\mycode\\Kin_City\\Kin-City.wiki\\Home.md",
         "github_url": "https://github.com/Rejean-McCormick/Kin-City/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/Kin-City.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/Katalyse",
+      "github_url": "https://github.com/Rejean-McCormick/Katalyse",
+      "local_root": "C:\\mycode\\Katalyse\\Katalyse",
+      "local_git_marker": "C:\\mycode\\Katalyse\\Katalyse\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-11-30",
+      "role": "Specialized recursive knowledge transformation and production appendix to stable Keen Konnect",
+      "wiki": {
+        "local_root": "C:\\mycode\\Katalyse\\Katalyse.wiki",
+        "local_home": "C:\\mycode\\Katalyse\\Katalyse.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/Katalyse/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Katalyse.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/LattiK",
+      "github_url": "https://github.com/Rejean-McCormick/LattiK",
+      "local_root": "C:\\mycode\\Kristal\\LattiK",
+      "local_git_marker": "C:\\mycode\\Kristal\\LattiK\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-11-30",
+      "role": "Recursive crystalline knowledge navigation and strategic acquisition maps (proposed)",
+      "wiki": {
+        "local_root": "C:\\mycode\\Kristal\\LattiK.wiki",
+        "local_home": "C:\\mycode\\Kristal\\LattiK.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/LattiK/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/LattiK.wiki.git",
         "status": "user_reported_path_remote_unverified"
       }
     }

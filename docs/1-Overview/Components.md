@@ -31,3 +31,12 @@ kOA-Linux is the operational composition root for selected profiles. Independent
 | **Ékole** | Pedagogical authoring, catalogue, learner/teacher/operations local surfaces and derived projections | Kristal v9/v10 qualification, global source acquisition, live Moodle authority without an explicit bridge |
 
 For evidence, local port overlap and candidate handoffs see [Skope & Ékole](Components-Skope-and-Ekole.md).
+
+### LattiK (proposed, additional repository)
+
+[LattiK](https://github.com/Rejean-McCormick/LattiK) derives sparse, recursive navigation maps from observed relationships. It does not own source acquisition, canonical assertions, proof, or publication. EncyK is the first intended consumer; later Kristal navigation is a separate use case. See [coordination and qualification gates](../2-Technical-Reference/40-integration/lattik/README.md).
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse owns specialized working execution and candidate consolidation, not Keen Konnect project state, canonical artifact admission or reference publication. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).

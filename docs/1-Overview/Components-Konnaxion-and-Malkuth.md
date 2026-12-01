@@ -20,3 +20,8 @@ In the current kOA-Linux contracts:
 - Release Set/channel compatibility belongs to kOA-Linux platform contracts.
 
 Runtime Pack active state is owned by `kristal_runtime`; Konnaxion does not own platform activation state.
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Keen Konnect remains the stable collaborative core; Katalyse consumes context and returns structured proposals. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).

@@ -62,3 +62,8 @@ not one mandatory ecosystem pipeline. Each link preserves its owner, exact
 interface where known, evidence document and scope-limited maturity status.
 The publication collector pins a single source Git commit, validates each
 endpoint against the public inventory and freezes paths with the dated release.
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse candidate knowledge transformation path is recorded separately; frozen target focus stays unchanged. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).

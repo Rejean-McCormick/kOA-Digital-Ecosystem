@@ -33,3 +33,8 @@ Maintain `docs/target/public-architecture.v1.json` with `python scripts/export_p
 ## Multilingual documentation coordination
 
 Read `docs/2-Technical-Reference/40-integration/multilingual/README.md` and its source ledger before cross-owner language work. Keep practical pilot, technical scenario result, human linguistic review, RuntimeSet activation and editorial authorization distinct. Do not infer v11 adoption from C0, change owner pins, or recreate omitted `docs/target/`.
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Preserve Keen Konnect as stable core; Katalyse is a recursive knowledge transformation appendix. Do not refactor the core or promote return candidates to owner outcomes. [C0 return loop](docs/2-Technical-Reference/40-integration/katalyse/README.md).

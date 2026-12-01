@@ -98,3 +98,8 @@ The table above preserves the historical v6/IK/UCKK rows. This newer **draft v10
 ## Multilingual coordination supplement (2026-11-26)
 
 See [owner handoffs and negative gates](multilingual/chains.md). These are documentary coordination entries, not newly qualified interfaces; historical rows and pins remain unchanged.
+
+
+## Katalyse — 2026-11-30 coordination supplement
+
+Katalyse context and return interfaces are proposed, not adopted profiles. Reuse existing owner contracts first. [C0 return loop](katalyse/README.md).
