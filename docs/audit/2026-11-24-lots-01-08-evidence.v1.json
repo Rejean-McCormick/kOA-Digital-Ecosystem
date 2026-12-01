@@ -4,7 +4,7 @@
   "classification": "DATED_OFFLINE_COORDINATION_RECORD",
   "c0_role": "C0 coordination only, not canonical owner of domain state, a publisher, or release authority",
   "evidence_policy": {
-    "source": "Eight source-matched overlay ZIP manifests, dated offline audits and owner-provided PowerShell installation output in the conversation",
+    "source": "Eight source-matched overlay ZIP manifests, dated offline audits and owner-provided PowerShell installation output in the conversation This is a filtered coordination view as of 2026-12-01; retained target hashes refer only to their original owners. It is not a complete copy of the original manifests.",
     "local_installation_status": "USER_REPORTED_APPLIED",
     "post_install_sha256_readback": "NOT_PERFORMED_BY_C0",
     "owner_exact_git_revision": "UNKNOWN",
@@ -12,15 +12,15 @@
     "live_production_status": "NOT_ATTESTED",
     "release_authorization": "NOT_GRANTED",
     "dik_target_writes": "NONE",
-    "snapshot_inventory_policy": "55-entry C0 inventory and historical 53-entry ledger unchanged"
+    "snapshot_inventory_policy": "Current 55-entry C0 inventory; historical 53-entry ledger remains separate."
   },
   "totals": {
     "lots": 8,
-    "files_from_overlay_manifests": 74,
-    "user_reported_applied": 74,
+    "files_from_overlay_manifests": 65,
+    "user_reported_applied": 65,
     "user_reported_unchanged": 0,
     "user_reported_conflicts": 0,
-    "unique_owner_repositories": 25,
+    "unique_owner_repositories": 24,
     "post_install_sha256_readbacks": 0
   },
   "lots": [
@@ -267,78 +267,15 @@
       "overlay_zip_sha256": "b4282bdb3e1aac5e4971173b5c5f277ebfcc59fa0b972991fd434ff5f19cac81",
       "audit_source": "koa_lot4_audit_2026-11-23.md",
       "audit_source_sha256": "541f3a7a8d9a13c506283d9d7c4e4b51f7590d8044e20153e2015ce6ef12ef32",
-      "reported_applied": 14,
+      "reported_applied": 5,
       "reported_unchanged": 0,
       "reported_conflicts": 0,
       "installation_state": "USER_REPORTED_APPLIED",
       "confirmation_basis": "conversation owner report / pasted PowerShell output; not re-read from Windows by this C0 consolidation",
       "installation_backup_identifier": "lot4_20261123_202556_550",
-      "reported_changes": "14 corrections across four owner repositories",
-      "test_evidence_scope": "Atelier-Images 64/64 after corrections; courses 202/202 hashes; sibling-based full integration and pedagogy decisions pending.",
+      "reported_changes": "Five retained corrections across three owner repositories",
+      "test_evidence_scope": "Courses 202/202 hashes; sibling-based full integration and pedagogy decisions pending.",
       "target_files": [
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "tests/test_comparaison_pastorale_4grades.py",
-          "expected_post_install_sha256": "dcb2dd802bcd5e0f756bc65ae80c26e14772786bb42e72fb429500fa7c708ccb",
-          "snapshot_pre_install_sha256": "9e7632c7e67224520aac19449f6fcf40bc0ceb07ca613d6ea2cd0261955de7c4"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "tests/test_compagnons_38x8.py",
-          "expected_post_install_sha256": "907f5d74c849f057642e1853551192ac5de8d90411eb0538ef9477760972864d",
-          "snapshot_pre_install_sha256": "2fff2dc940ece3c9451fba7a0cfff1b9f35d7d9c35cb7360d7b57eb9937b1485"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "tests/test_genres_couts_608.py",
-          "expected_post_install_sha256": "c94f9e33f70a5abdddd7c295f8396afe1ad4d9d5b9612124cf512050c1ebf3fb",
-          "snapshot_pre_install_sha256": "4db0d7161d10a27f67815dd920e8f27951ce90ad75f90c614d3ccd3bd48b05d7"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "tests/test_modeles_economiques.py",
-          "expected_post_install_sha256": "11213bdf5d70004d42afb8b0e0c9ed0bb60ce75919277043c15d2d6a21b8f7b6",
-          "snapshot_pre_install_sha256": "9998318a4250640f0399bf0734d45df312ed005af1835cd6a2afdc65d2eefcef"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "tests/test_prompts_editables_ui.py",
-          "expected_post_install_sha256": "b838dbdff29050d6e7eb56af50b1f1656bd5bda4723aec4d00ce48230a60fd7c",
-          "snapshot_pre_install_sha256": "b8c1856688b0f4243a143033e076ed7b909222f45aa0e0d4a75ce1ee071369d3"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "MODULE_PERSONNAGES_EKOLE.md",
-          "expected_post_install_sha256": "8d520b3c7d55c82161006d5cdcc4a0dc79449f9499d74b4c8773bfecea2510f8",
-          "snapshot_pre_install_sha256": "1231b231e7e72fb03e017d9a36b1a6fef68fe3f31ca23cc8fd70c3297e778d69"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "LISEZ-MOI.md",
-          "expected_post_install_sha256": "d64822373afe1b987866ddf0c1db05f5be684814b02510b71769f4c5da6a403c",
-          "snapshot_pre_install_sha256": "185c70a262b1a76fcbfed5fcb0289bf76ec1f6432b265395cd20228995068916"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "MODE_LIBRE_304.md",
-          "expected_post_install_sha256": "3ab5e817e778ed5214ab77e036eeb4f9379272ee7cc93f6c074d8a9687b80fd9",
-          "snapshot_pre_install_sha256": "88db3b8b0eb6dae172c2f6b774d5d68230d262b06acc316e70612da7726c0ee2"
-        },
-        {
-          "repository": "Atelier-Images",
-          "root": "C:\\mycode\\Ekole\\Atelier-Images",
-          "path": "CONTRAT_MODES_PERSONNAGES_2026-11-23.md",
-          "expected_post_install_sha256": "158e94204895ea98c6d45983d3f1a33c0ab9e766fefde88203995f7eb7cb7a86",
-          "snapshot_pre_install_sha256": null
-        },
         {
           "repository": "ekole",
           "root": "C:\\mycode\\Ekole\\ekole",
@@ -781,15 +718,6 @@
       "next_evidence": "Run complete integration tests with authorized sibling repositories."
     },
     {
-      "gate_id": "QUAL-09",
-      "priority": "P2",
-      "owner": "Atelier-Images",
-      "issue": "Approved style image assets were not included in the capture.",
-      "status": "AWAITING_OWNER_CHECK",
-      "source_finding": "L4-08",
-      "next_evidence": "Confirm actual Windows file and SmartDump inclusion policy; do not invent visual asset."
-    },
-    {
       "gate_id": "QUAL-10",
       "priority": "P2",
       "owner": "Spek",
@@ -883,7 +811,7 @@
       "gate_id": "QUAL-20",
       "priority": "P2",
       "owner": "All lots / C0",
-      "issue": "Post-install exact SHA readback from Windows has not been supplied for all 74 target files.",
+      "issue": "Post-install exact SHA readback from Windows has not been supplied for all 65 retained target files.",
       "status": "AWAITING_POST_INSTALL_READBACK",
       "source_finding": "Lots 1–8 PowerShell logs",
       "next_evidence": "Run read-only target fingerprint verification; no automatic repairs."

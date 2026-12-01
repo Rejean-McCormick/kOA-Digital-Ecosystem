@@ -34,6 +34,10 @@ No endpoint/API contract between Skope and Ékole is implemented or accepted mer
 
 Frozen historical v6 contract names in `contract-map.md` remain **unaltered**. Current C0 handoff reconciliation remains a separate track. No invented `IK` profile or universal Skope/Ékole API is authorized here.
 
+## Iconik visual assets
+
+[Iconik](../iconik/index.md) owns the independent visual production workflow. Ekole content owners retain adoption authority; no semantic or pedagogical ownership transfers through image export.
+
 ## Guards
 
 - **Domain recipe ≠ Skope code.** The QID for an Iroquoian prototype is held in `Kristal-Iroquoiens-Working`, never in the generic Skope code.

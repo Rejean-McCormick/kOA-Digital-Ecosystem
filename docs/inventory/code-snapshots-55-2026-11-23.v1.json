@@ -3,7 +3,7 @@
   "as_of": "2026-11-23",
   "source_archive": "SmartDump_20261123_101022.zip",
   "claim_level": "offline_archive_and_source_index_structural_metadata_only_no_code_conformity_or_execution_qualification",
-  "collection_note": "Capture filenames/date identify supplied offline evidence, not local checkout HEAD, GitHub state, complete Git tree, deployed behavior, or the latest available version.",
+  "collection_note": "Capture filenames/date identify supplied offline evidence, not local checkout HEAD, GitHub state, complete Git tree, deployed behavior, or the latest available version. The current view contains 54 entries from the dated archive and the independently supplied Iconik capture from 2026-12-01.",
   "snapshot_count": 55,
   "canonical_inventory": "docs/inventory/repositories.json",
   "historical_ledger": "docs/inventory/code-snapshots-53.v1.json",
@@ -94,23 +94,6 @@
       "git_revision": null
     },
     {
-      "repository": "Rejean-McCormick/Ekole-Atelier-Images",
-      "snapshot_member": "SmartDump_20261123_101022/Atelier-Images_Code_snapshot.zip",
-      "snapshot_sha256": "f636423eb3ae9bd16b4d6a385e7fd80a65f4526dab92f7c18aba00302ad1832a",
-      "index_member": "SmartDump_20261123_101022/Atelier-Images_Index_Code_snapshot.txt",
-      "index_sha256": "43afd21330c6cf6aad74ff7ffdadf6a87ebb0b9d3b66c2d56ce4eb3cfb3570e8",
-      "captured_at_local": "2026-11-23T10:11:07.569337",
-      "declared_source_root": "C:\\mycode\\Ekole\\Atelier-Images",
-      "reported_file_count": 9179,
-      "observed_member_count": 9180,
-      "markdown_file_count": 12,
-      "readme_present": false,
-      "evidence_level": "OBSERVED_SNAPSHOT",
-      "doc_code_conformity": "NOT_EVALUATED",
-      "tests_executed": "NOT_RUN",
-      "git_revision": null
-    },
-    {
       "repository": "Rejean-McCormick/Ekole-Pastorale",
       "snapshot_member": "SmartDump_20261123_101022/ecole-pastorale_Code_snapshot.zip",
       "snapshot_sha256": "dcc07dbd2a7a9ab6ccfe8d904fe4d655d9c94717908e008d9a2ce8fa218fa2c0",
@@ -177,6 +160,24 @@
       "doc_code_conformity": "NOT_EVALUATED",
       "tests_executed": "NOT_RUN",
       "git_revision": null
+    },
+    {
+      "repository": "Rejean-McCormick/Iconik",
+      "snapshot_member": "Iconik_Code_snapshot.zip",
+      "snapshot_sha256": "71f9189169857f6e1ebbaa3ea1e159429eea819b0a24a600c63643e501cbd3c9",
+      "index_member": "Iconik_Index_Code_snapshot.txt",
+      "index_sha256": "81266b3174941c593dd430db5488114978759ab57d46187dbad1aa7969ecae36",
+      "captured_at_local": "2026-12-01T15:50:34.264074",
+      "declared_source_root": "C:\\mycode\\Iconik",
+      "reported_file_count": 9204,
+      "observed_member_count": 9205,
+      "markdown_file_count": 15,
+      "readme_present": true,
+      "evidence_level": "OBSERVED_SNAPSHOT",
+      "doc_code_conformity": "NOT_EVALUATED",
+      "tests_executed": "NOT_RUN",
+      "git_revision": null,
+      "source_archive": "standalone supplied snapshot"
     },
     {
       "repository": "Rejean-McCormick/initkoa-docs",

@@ -179,7 +179,7 @@
       "type": "documentation",
       "category": "Inventaire transverse",
       "title": "Copie de l’inventaire C0 toujours à 49 dépôts",
-      "evidence_from_supplied_snapshots": "docs/inventory/repositories.json = 49 entrées ; docs/inventory/README.md:1-8 dit « inventaire courant », 49 ; C0 docs/inventory/repositories.json = 55. Sont absents diK, Ékole Atelier-Images, Ékole Québec, Karacter, Kolor et Kristalizer.",
+      "evidence_from_supplied_snapshots": "The observed diK inventory listed 49 repositories, while C0 listed 55. The inventories differed; reconcile against the current canonical register when the owner resumes work.",
       "proposed_owner_action": null,
       "snapshot_confidence": "confirmé dans la capture",
       "caveat": null,

@@ -6,7 +6,7 @@
 
 ## Evidence and scope
 
-- **55** offline application snapshots with individual source indexes in `SmartDump_20261123_101022.zip`; see [the 23 November 55-repository digest ledger](../inventory/code-snapshots-55-2026-11-23.v1.json).
+- **55** offline application snapshots with individual source indexes (54 retained from `SmartDump_20261123_101022.zip` plus the 1 December Iconik snapshot); see [the current 55-repository digest ledger](../inventory/code-snapshots-55-2026-11-23.v1.json).
 - C0 [canonical registry](../inventory/repositories.json) still contains **55** declared repository identities and Windows local roots. The [53-snapshot ledger](../inventory/code-snapshots-53.v1.json) is retained untouched as a **9 November historical baseline**; it is not mislabeled as current code.
 - `kOA_contexte_20261123_145808_bf276628.zip` contains 57 documentary repository directories; its overlap with the code capture is not a proof of owner checkout identity. Findings below are scoped to the directly compared material.
 - The two supplied C0 offline snapshots do **not** include `docs/target/`. However, **GitHub `main` was separately observed to contain `docs/target/`, `portfolio.v1.json` and all 24 named FC chain files**. Treat the ZIP omission as a packaging/source coverage gap, **not** a finding that the current C0 repository lacks its final-system corpus. Do not rebuild or overwrite that corpus from an incomplete ZIP.

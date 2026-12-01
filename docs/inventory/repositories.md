@@ -15,11 +15,11 @@ Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Aud
 | [Daat](https://github.com/Rejean-McCormick/Daat) | `github_and_local_remote_verified` | `C:\mycode\Interaction-Kernel\Daat` | — |
 | [diK](https://github.com/Rejean-McCormick/diK) | `local_git_marker_seen` | `C:\mycode\diK\diK` | — |
 | [Ekole](https://github.com/Rejean-McCormick/Ekole) | `github_and_local_remote_verified` | `C:\mycode\Ekole\ekole` | — |
-| [Ekole-Atelier-Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images) | `github_verified_local_origin_unverified` | `C:\mycode\Ekole\Atelier-Images` | — |
 | [Ekole-Pastorale](https://github.com/Rejean-McCormick/Ekole-Pastorale) | `github_and_local_remote_verified` | `C:\mycode\Ekole\ecole-pastorale` | — |
 | [Ekole-Quebec](https://github.com/Rejean-McCormick/Ekole-Quebec) | `local_git_marker_seen` | `C:\mycode\Ekole\ekole-quebec` | — |
 | [EncyKlopedia](https://github.com/Rejean-McCormick/EncyKlopedia) | `local_git_marker_seen` | `C:\mycode\EncyKlopedia\EncyKlopedia` | 2026-11-24 · [offline record](owner-source-observations-2026-11-24.v1.json) |
 | [HomePage-initkoa.org](https://github.com/Rejean-McCormick/HomePage-initkoa.org) | `local_git_marker_seen` | `C:\mycode\HomePage\HomePage` | — |
+| [Iconik](https://github.com/Rejean-McCormick/Iconik) | `user_declared_identity_snapshot_observed` | `C:\mycode\Iconik\Iconik` | — |
 | [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) | `local_git_marker_seen` | `C:\mycode\HomePage\docs-initkoa-org` | — |
 | [Interaction-Kernel](https://github.com/Rejean-McCormick/Interaction-Kernel) | `local_git_marker_seen` | `C:\mycode\Interaction-Kernel\interaction_kernel` | — |
 | [Karacter](https://github.com/Rejean-McCormick/Karacter) | `local_git_marker_seen` | `C:\mycode\Ekole\Karacter` | — |
@@ -83,6 +83,7 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 - `source_root_observed_in_smartdump_remote_unverified`: local path recorded by a snapshot, not proof of current GitHub origin or permissions.
 - `local_git_marker_seen`: a Git marker was previously reported, not proof of current remote or revision.
 - `github_verified_local_origin_unverified`: GitHub identity checked separately from the reported checkout path.
+- `user_declared_identity_snapshot_observed`: owner-declared repository identity and supplied source snapshot; remote, HEAD and visibility not verified.
 - `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.
 - `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.
 - Repository inclusion defines C0 architectural scope only. Product implementations, contracts and releases belong to their owners.

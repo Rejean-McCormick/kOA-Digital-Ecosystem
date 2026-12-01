@@ -44,16 +44,17 @@
       "status": "local_applications_and_candidate_integrations"
     },
     {
-      "name": "Atelier Images",
-      "repo_slug": "Ekole-Atelier-Images",
-      "github_url": "https://github.com/Rejean-McCormick/Ekole-Atelier-Images",
-      "repo_description_en": "A local illustration studio for educational content. Generate batches with ComfyUI or Cloudflare, customize color palettes, compare results, and review, approve, and export illustrations for Ekole.",
-      "description_length": 197,
-      "primary_role": "educational_illustration_studio",
-      "scope_authority": "draft prompts, palettes, generated illustrations and review decisions",
-      "snapshot_basis": null,
-      "evidence_basis": "Documented local project workflow and verified GitHub repository identity",
-      "status": "local_workflow_reported_source_unverified"
+      "name": "Iconik",
+      "repo_slug": "Iconik",
+      "github_url": "https://github.com/Rejean-McCormick/Iconik",
+      "repo_description_en": "Independent visual asset studio for concept catalogs, art direction, editable compositions, image import, Replicate FLUX.2 generation, version review, approval and WebP export. Supports Konstellation Light and Full, specialized Ekole workflows and generic Encyk exports without changing canonical data.",
+      "description_length": 302,
+      "primary_role": "independent_visual_asset_studio",
+      "scope_authority": "project catalogs, art direction, compositions, image versions, review and approved derived asset exports; no canonical data authority",
+      "local_port_policy": "dynamic loopback port",
+      "snapshot_basis": "Iconik_Code_snapshot.zip (2026-12-01, v0.2)",
+      "evidence_basis": "Observed source snapshot; repository identity declared by owner; Git origin, revision and visibility unverified",
+      "status": "local_application_connector_integration_not_qualified"
     },
     {
       "name": "Ekole-Quebec",
@@ -95,5 +96,6 @@
       "status": "architecture_reconciliation",
       "snapshot_basis": "Updated two-repo boundary 2026-10-10"
     }
-  ]
+  ],
+  "latest_evidence_update": "2026-12-01"
 }

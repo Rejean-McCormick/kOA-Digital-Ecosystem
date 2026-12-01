@@ -31,12 +31,14 @@ class SkopeEkoleInventoryTests(unittest.TestCase):
         self.assertIn('proposed',text.lower())
         self.assertIn('202', (ROOT/'docs/1-Overview/Components-Skope-and-Ekole.md').read_text(encoding='utf8'))
 
-    def test_atelier_images_matches_repository_inventory(self):
-        app = self.apps['Atelier Images']
+    def test_iconik_matches_repository_inventory(self):
+        app = self.apps['Iconik']
         repositories = json.loads((ROOT/'docs/inventory/repositories.json').read_text(encoding='utf-8'))
-        row = next(row for row in repositories if row['github_repo'] == 'Rejean-McCormick/Ekole-Atelier-Images')
+        row = next(row for row in repositories if row['github_repo'] == 'Rejean-McCormick/Iconik')
         self.assertEqual(app['github_url'], row['github_url'])
-        self.assertEqual(row['status'], 'github_verified_local_origin_unverified')
-        self.assertIsNone(app['snapshot_basis'])
+        self.assertEqual(row['status'], 'user_declared_identity_snapshot_observed')
+        self.assertIn('Iconik_Code_snapshot.zip', app['snapshot_basis'])
+        self.assertEqual(row['local_root'], r'C:\mycode\Iconik\Iconik')
+        self.assertEqual(app['local_port_policy'], 'dynamic loopback port')
 
 if __name__=='__main__':unittest.main()

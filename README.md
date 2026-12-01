@@ -160,7 +160,7 @@ C0 records cross-system dependencies and evidence; each application remains auth
 
 - **Skope** defines a Wikidata-based Kristal working scope, using local graph extraction, branch depth controls and convergence review. It does **not** publish validated Kristal canon.
 - **Ekole Core** provides the curriculum-neutral learner and teacher applications. **Ekole-Quebec** owns the Québec primary-school corpus, and **Ekole-Pastorale** owns the independent Catholic pastoral corpus. Both packs are loaded explicitly by the Core launcher. See the [education delivery chain](docs/target/functional-chains/chains/FC-11-learning-delivery.md).
-- **[Atelier Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images)** supports prompt preparation, palette selection, batch generation, review, and export of illustrations for Ekole. See the [creative-assets chain](docs/target/functional-chains/chains/FC-21-creative-assets.md).
+- **[Iconik](https://github.com/Rejean-McCormick/Iconik)** is the independent visual asset studio for concept catalogs, art direction, image generation, review and approved WebP exports. See the [Iconik integration boundary](docs/2-Technical-Reference/40-integration/iconik/index.md).
 
 See [application ownership and maturity](docs/1-Overview/Components-Skope-and-Ekole.md), [integration boundaries](docs/2-Technical-Reference/40-integration/skope-ekole/index.md), [local ports](docs/2-Technical-Reference/40-integration/skope-ekole/local-ports.md), and [GitHub descriptions](docs/inventory/GITHUB_DESCRIPTIONS.md). These additions do not alter frozen Kristal v6 contracts or qualify new E2E handoffs.
 

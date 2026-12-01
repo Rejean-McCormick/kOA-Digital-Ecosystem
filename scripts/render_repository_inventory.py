@@ -70,6 +70,7 @@ def render(root: Path = ROOT) -> str:
         '- `source_root_observed_in_smartdump_remote_unverified`: local path recorded by a snapshot, not proof of current GitHub origin or permissions.',
         '- `local_git_marker_seen`: a Git marker was previously reported, not proof of current remote or revision.',
         '- `github_verified_local_origin_unverified`: GitHub identity checked separately from the reported checkout path.',
+        '- `user_declared_identity_snapshot_observed`: owner-declared repository identity and supplied source snapshot; remote, HEAD and visibility not verified.',
         '- `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.',
         '- `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.',
         '- Repository inclusion defines C0 architectural scope only. Product implementations, contracts and releases belong to their owners.',

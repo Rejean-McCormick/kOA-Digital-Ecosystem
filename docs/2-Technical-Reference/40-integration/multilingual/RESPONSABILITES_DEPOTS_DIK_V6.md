@@ -37,7 +37,7 @@ La matrice est une spécification de frontières, non une liste de connexions d�
 | Daat | Admission et mapping | IK, Kristals, diK, EncyKlopedia |
 | diK | Autorité lexicale partagée | Wikidata, EncyKlopedia, Kristals, Framework, Konstellation, SemantiK, Spek |
 | Ekole | Moteur pédagogique | Kristals, diK, Spek, SemantiK, Inkuisite |
-| Ekole-Atelier-Images | Atelier visuel | Ekole, Karacter, Kontexte, Spek |
+| Iconik | Independent visual asset studio | Konstellation, Ekole; generic Encyk export |
 | Ekole-Pastorale | Pack de contenus pastoraux | Ekole, Kristals, diK, Spek |
 | Ekole-Quebec | Pack pédagogique Québec | Ekole, Kristals, diK, Spek |
 | EncyKlopedia | Acquisition et preuves | Wikidata, L/S/F, GF, diK, Skope, Médiathèque |

@@ -71,7 +71,7 @@ def main() -> int:
     errors=validate(data)
     for e in errors: print('FAIL:',e)
     if errors: return 1
-    print('PASS: eight lots, 74 recorded targets, zero reported conflicts; no production qualification claimed.')
+    print(f'PASS: eight lots, {sum(len(l["target_files"]) for l in data["lots"])} recorded targets, zero reported conflicts; no production qualification claimed.')
     return 0
 
 if __name__ == '__main__':

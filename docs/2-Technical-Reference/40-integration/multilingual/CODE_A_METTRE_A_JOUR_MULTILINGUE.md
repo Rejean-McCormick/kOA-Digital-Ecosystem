@@ -29,7 +29,7 @@ Inventaire de vérifications et travaux, pas un audit de code. Chaque dépôt co
 | ML-BOKRISTAL | BoKristal | P1 | Les spécifications de paquet, publisher et lecteur doivent être confrontées aux champs de langue effective et de provenance. |
 | ML-EDITORIAL-FIGURE-ENGINE | editorial-figure-engine | P1 | Le README décrit YAML/JSON et templates; vérifier que le rendu prend en charge textes localisés et RTL sans transformer le sens. |
 | ML-EKOLE | Ekole | P1 | Vérifier contrats de packs, portail et API pour références/locale et provenance. |
-| ML-EKOLE-ATELIER-IMAGES | Ekole-Atelier-Images | P1 | Vérifier export des métadonnées et références; ne pas re-générer les images en changeant de locale. |
+| ML-ICONIK | Iconik | P1 | Verify exported metadata and stable source references; do not regenerate images solely because the locale changes. |
 | ML-EKOLE-PASTORALE | Ekole-Pastorale | P1 | Vérifier schémas des packs et variantes éditoriales; pas de traduction automatique de citations. |
 | ML-EKOLE-QUEBEC | Ekole-Quebec | P1 | Vérifier contrats de pack et textes de cours; traduction éditoriale distincte des libellés diK. |
 | ML-ENCYK-PUBLICATION-ORCHESTRATOR | EncyK-Publication-Orchestrator | P1 | La coordination v0.3.0a1 est en lecture seule; run-stage et réalisation GF Agriculture sont indiqués non livrés. |

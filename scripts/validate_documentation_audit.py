@@ -36,7 +36,8 @@ def validate(root: Path = ROOT) -> list[str]:
             problems.append(f'{repo}: unsupported qualification or commit claim')
         if not isinstance(r.get('reported_file_count'),int) or r['reported_file_count']<1:
             problems.append(f'{repo}: invalid file count')
-        if not isinstance(r.get('captured_at_local'),str) or not r['captured_at_local'].startswith('2026-11-23T'):
+        expected_date = '2026-12-01T' if repo == 'Rejean-McCormick/Iconik' else '2026-11-23T'
+        if not isinstance(r.get('captured_at_local'),str) or not r['captured_at_local'].startswith(expected_date):
             problems.append(f'{repo}: wrong capture date')
     if audit.get('format')!='koa.c0-documentation-drift-audit/1.0' or audit.get('as_of')!='2026-11-23':
         problems.append('audit format/date inconsistent')

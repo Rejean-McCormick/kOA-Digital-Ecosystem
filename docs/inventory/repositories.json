@@ -35,13 +35,6 @@
     "status": "github_and_local_remote_verified"
   },
   {
-    "github_repo": "Rejean-McCormick/Ekole-Atelier-Images",
-    "github_url": "https://github.com/Rejean-McCormick/Ekole-Atelier-Images",
-    "local_root": "C:\\mycode\\Ekole\\Atelier-Images",
-    "scope": "PUBLIC",
-    "status": "github_verified_local_origin_unverified"
-  },
-  {
     "github_repo": "Rejean-McCormick/Ekole-Pastorale",
     "github_url": "https://github.com/Rejean-McCormick/Ekole-Pastorale",
     "local_root": "C:\\mycode\\Ekole\\ecole-pastorale",
@@ -73,6 +66,13 @@
     "local_root": "C:\\mycode\\HomePage\\HomePage",
     "scope": "PUBLIC",
     "status": "local_git_marker_seen"
+  },
+  {
+    "github_repo": "Rejean-McCormick/Iconik",
+    "github_url": "https://github.com/Rejean-McCormick/Iconik",
+    "local_root": "C:\\mycode\\Iconik\\Iconik",
+    "scope": "PUBLIC",
+    "status": "user_declared_identity_snapshot_observed"
   },
   {
     "github_repo": "Rejean-McCormick/initkoa-docs",
