@@ -124,6 +124,10 @@ admitted application
 The [public target metadata export](docs/target/public-architecture.v1.json) is generated from the canonical 24-chain/55-owner/26-boundary design by `scripts/export_public_architecture.py`. It is a **design-only read projection**, not running application state. The docs portal, Homepage and Koali Scenario Mosaic may mirror this safe metadata after independent editorial approval. [Branch-10 integration and limitations](docs/integration/BRANCH10_PUBLIC_ARCHITECTURE_2026-11-09.md).
 
 ## Wiki and documentation maintenance
+### Kristal diagnostic identities
+
+[KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) is the independent Kristal conformity examiner (C1), consolidating the historical LevelUpDiag-Kristal harness from v7. LevelUpDiag-Kristal-Navigation is a distinct local read-only collection and Light navigation diagnostic, without C1 or publication authority. See the [diagnostic lifecycle and source evidence](docs/inventory/KRISTAL_DIAGNOSTICS.md).
+
 ### Local documentation and diagnostic workspaces
 
 **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)** reads owner documentation, independent wiki checkouts, proposed AI navigation, and on-demand RepoSurveyor engineering profiles. **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** examines cross-repository interfaces, declared C0 services, and scoped evidence without promoting a proof. **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)** observes local repository code and GitHub metadata in separate modes, with an independently published [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/). All three are companion tools, **not new C0 product owners**. See the [companion inventory and hinge map](docs/inventory/ECOSYSTEM_TOOLING.md), with a separate reader [wiki tooling page](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki/Ecosystem-Tooling).
@@ -160,7 +164,7 @@ C0 records cross-system dependencies and evidence; each application remains auth
 
 - **Skope** defines a Wikidata-based Kristal working scope, using local graph extraction, branch depth controls and convergence review. It does **not** publish validated Kristal canon.
 - **Ekole Core** provides the curriculum-neutral learner and teacher applications. **Ekole-Quebec** owns the Québec primary-school corpus, and **Ekole-Pastorale** owns the independent Catholic pastoral corpus. Both packs are loaded explicitly by the Core launcher. See the [education delivery chain](docs/target/functional-chains/chains/FC-11-learning-delivery.md).
-- **[Iconik](https://github.com/Rejean-McCormick/Iconik)** is the independent visual asset studio for concept catalogs, art direction, image generation, review and approved WebP exports. See the [Iconik integration boundary](docs/2-Technical-Reference/40-integration/iconik/index.md).
+- **[Atelier Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images)** supports prompt preparation, palette selection, batch generation, review, and export of illustrations for Ekole. See the [creative-assets chain](docs/target/functional-chains/chains/FC-21-creative-assets.md).
 
 See [application ownership and maturity](docs/1-Overview/Components-Skope-and-Ekole.md), [integration boundaries](docs/2-Technical-Reference/40-integration/skope-ekole/index.md), [local ports](docs/2-Technical-Reference/40-integration/skope-ekole/local-ports.md), and [GitHub descriptions](docs/inventory/GITHUB_DESCRIPTIONS.md). These additions do not alter frozen Kristal v6 contracts or qualify new E2E handoffs.
 

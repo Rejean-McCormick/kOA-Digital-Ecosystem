@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -43,15 +43,60 @@
       "catalog_identity": "Rejean-McCormick/LevelUpDiag-Kristal",
       "status": "functional_view_consolidated",
       "local_root": null,
-      "related_observation": {
-        "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
-        "git_marker": false,
-        "readme": true
-      },
-      "source": "Owner snapshot README and local directory scan confirm the current navigation diagnostic. Documentary consolidation only; no Git rename asserted.",
+      "documentary_owner": "Rejean-McCormick/KristalDiag",
+      "owner_root": "C:\\mycode\\Kristal\\KristalDiag",
+      "source": "KristalDiag owner snapshot, docs/CONSOLIDATION.md and kristaldiag_manifest.json: LevelUpDiag-Kristal 0.6.0 was functionally consolidated into KristalDiag from v7. No Git rename, archive, or retirement action inferred.",
       "documentary_targets": [
-        "LocalSnapshot/LevelUpDiag-Kristal-Navigation"
-      ]
+        "Rejean-McCormick/KristalDiag"
+      ],
+      "evidence_status": "OBSERVED_SNAPSHOT",
+      "observed_on": "2026-12-01",
+      "source_evidence": {
+        "archive": "znapshot_KristalDiag_12011336.zip",
+        "sha256": "bdd4f3be2684498ad1f88dacdb32d636c29ed8b812be18a4a106e70fdcd35e92",
+        "members": [
+          "docs/CONSOLIDATION.md",
+          "kristaldiag_manifest.json",
+          "README.md"
+        ],
+        "suite_version": "1.0.0-alpha.4",
+        "kristal_standard_target": "10.0.0-draft.3.1"
+      },
+      "git_origin_verified": false,
+      "exact_revision_verified": false,
+      "historical_predecessor": true
+    },
+    {
+      "catalog_identity": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+      "status": "active",
+      "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
+      "kind": "standalone_read_only_navigation_diagnostic",
+      "github_identity": null,
+      "git_marker": false,
+      "git_marker_evidence": "Prior C0 local directory observation; not rechecked on 2026-12-01.",
+      "git_origin_verified": false,
+      "exact_revision_verified": false,
+      "readme": true,
+      "source": "Separate owner snapshot README and levelupdiag_manifest.json identify a standalone local navigation diagnostic for kristal-public and Konstellation-Light. Not the successor of LevelUpDiag-Kristal and not a substitute for independent C1 qualification.",
+      "evidence_status": "OBSERVED_SNAPSHOT",
+      "observed_on": "2026-12-01",
+      "source_evidence": {
+        "archive": "znapshot_LevelUpDiag-Kristal-Navigation_12011201.zip",
+        "sha256": "4030016f69e2a824e81d4a24c23b739f8ffab23e7f80e424d90487fb830b1f74",
+        "members": [
+          "README.md",
+          "levelupdiag_manifest.json",
+          "pyproject.toml"
+        ],
+        "suite_version": "0.1.1",
+        "package_version": "0.1.0"
+      },
+      "diagnostic_targets": [
+        "Rejean-McCormick/kristal-public",
+        "Rejean-McCormick/Konstellation-Light"
+      ],
+      "qualification_authority": false,
+      "publication_authority": false
     },
     {
       "catalog_identity": "Rejean-McCormick/UCKK",

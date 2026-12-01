@@ -67,3 +67,7 @@ endpoint against the public inventory and freezes paths with the dated release.
 ## Katalyse — 2026-11-30 coordination supplement
 
 Katalyse candidate knowledge transformation path is recorded separately; frozen target focus stays unchanged. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).
+
+## Kristal diagnostic identity clarification (2026-12-01)
+
+The existing KristalDiag node continues to represent the independent C1 examiner. Its legacy LevelUpDiag-Kristal predecessor is not an additional active node. The standalone local Navigation diagnostic is an optional observation of `kristal-public` and `Konstellation-Light`, not a new mandatory graph stage or independently verified GitHub identity. The frozen graph JSON, owner contracts and dated graph publications are unchanged. See [diagnostic lifecycle and evidence](KRISTAL_DIAGNOSTICS.md).

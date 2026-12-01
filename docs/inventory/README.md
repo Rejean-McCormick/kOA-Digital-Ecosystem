@@ -11,7 +11,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 - [**Key ecosystem repositories and tooling**](ECOSYSTEM_TOOLING.md) and [`companion-tools.v1.json`](companion-tools.v1.json) — verified GitHub links for **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)**, declared local checkouts, and their hinge roles. These companion tools do not change the 55-entry canonical inventory.
 - [**GitHub Audit operations and evidence**](GITHUB_AUDIT.md) — [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/), local scan and weekly GitHub observation.
 - [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json) — SHA-256 ledger for 53 offline code archives, with audit status `NOT_EVALUATED`.
-- [`code-snapshots-55-2026-11-23.v1.json`](code-snapshots-55-2026-11-23.v1.json) — separately dated SHA-256 ledger for 55 supplied offline code snapshots (54 from 23 November 2026 and Iconik from 1 December 2026); this does **not** supersede the historical 53-snapshot ledger or prove code/documentation conformity.
+- [`code-snapshots-55-2026-11-23.v1.json`](code-snapshots-55-2026-11-23.v1.json) — separately dated SHA-256 ledger for 55 supplied offline code snapshots from 23 November 2026; this does **not** supersede the historical 53-snapshot ledger or prove code/documentation conformity.
 - [23 November documentation/code issue compilation](../audit/2026-11-23-documentation-drift.md) — triaged owner issues; diK deferred during its owner update.
 - [`repositories.md`](repositories.md) — human-readable generated view of the same declared perimeter.
 - [`owner-source-observations-2026-11-24.v1.json`](owner-source-observations-2026-11-24.v1.json) — dated **offline observation** of the EncyKlopedia and C0 source ZIPs (SHA-256, source boundaries and caveats). The 55 identities and all historical Git verification statuses remain unchanged.
@@ -21,7 +21,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 
 The [Ekole ownership map](../1-Overview/Components-Skope-and-Ekole.md#ekole) links Ekole Core to its two independent content repositories. The November 12 registration records a user-reported local Git marker for Ekole-Quebec. Its GitHub identity was checked separately.
 
-[Iconik](https://github.com/Rejean-McCormick/Iconik) is registered as an independent visual asset owner. The supplied 1 December 2026 snapshot declares `C:\mycode\Iconik` as its source root. The owner subsequently reported the local Git marker at `C:\mycode\Iconik\Iconik\.git`; the registered checkout root is `C:\mycode\Iconik\Iconik`. GitHub identity is owner-declared; remote, exact revision and visibility are unverified.
+[Atelier Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images) is registered under its GitHub name, `Ekole-Atelier-Images`. The documented Windows installation is `C:\mycode\Ekole\Atelier-Images`. GitHub identity was checked separately. The local `origin` and an exact source revision remain unverified.
 
 **[LattiK](https://github.com/Rejean-McCormick/LattiK) (30 November 2026):** registered as an additional owner repository with its [Wiki](https://github.com/Rejean-McCormick/LattiK/wiki). GitHub identity checked; local Git origin, revision and Wiki remote remain unverified. See [LattiK coordination](../2-Technical-Reference/40-integration/lattik/README.md). The 55-role baseline and historical evidence remain unchanged.
 
@@ -55,7 +55,7 @@ The [multilingual documentary view](../2-Technical-Reference/40-integration/mult
 
 ## Local documentary sources (2026-11-26)
 
-See [`documentary-sources.v1.json`](documentary-sources.v1.json) for the six historical catalogue entries that were unresolved in the last Doc Server export. GF Audit is a local archive, Konnaxion's two diagnostic views are consolidated under the current owner, Kristal-Reference is archived (2026-10-03), LevelUpDiag-Kristal is consolidated into the local Navigation diagnostic, and UCKK is a functional domain whose three declared components replace the generic source. Doc Server reads this lifecycle policy at startup, falling back to its bundled copy. This register is descriptive, not a Git inventory or a permission to publish. The 55 canonical paths remain unchanged. Doc Server's actual installed root is recorded in [`companion-tools.v1.json`](companion-tools.v1.json).
+See [`documentary-sources.v1.json`](documentary-sources.v1.json) for the six historical catalogue entries that were unresolved in the last Doc Server export. GF Audit is a local archive, Konnaxion's two diagnostic views are consolidated under the current owner, Kristal-Reference is archived (2026-10-03), LevelUpDiag-Kristal is a historical predecessor functionally consolidated into KristalDiag (not Navigation), and UCKK is a functional domain whose three declared components replace the generic source. Doc Server reads this lifecycle policy at startup, falling back to its bundled copy. This register is descriptive, not a Git inventory or a permission to publish. The 55 canonical paths remain unchanged. Doc Server's actual installed root is recorded in [`companion-tools.v1.json`](companion-tools.v1.json).
 
 
 ## UCKK local checkout confirmation (2026-11-30)
@@ -72,3 +72,7 @@ The machine-readable paths are recorded in [`documentary-sources.v1.json`](docum
 ## Katalyse — 2026-11-30 coordination supplement
 
 Katalyse is recorded in the additional repository registry; 55-role target baseline unchanged. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).
+
+## Kristal diagnostic identities (2026-12-01)
+
+The [diagnostic lifecycle and authority note](KRISTAL_DIAGNOSTICS.md) corrects the former documentary alias. The six historical catalogue observations are retained; `LocalSnapshot/LevelUpDiag-Kristal-Navigation` is now a separate active local documentary source. KristalDiag remains an existing canonical owner, not an additional entry. No Git identity, origin, revision, qualification, or publication authorization is inferred for Navigation. Doc Server must consume the updated registry; its installed catalogue/cache and bundled fallback were not updated by C0.

@@ -14,7 +14,7 @@ The central documentation is organized around the **intended final system**, not
 - [Proposed local development port registry and owner migration plan](2-Technical-Reference/50-operations/local-development-ports.md) — C0 coordination target; not runtime proof
 - [Implementation evidence and qualification](status/current.md)
 - [23 November 2026 documentation/code drift audit](audit/2026-11-23-documentation-drift.md) — owner-scoped issues and deferred diK work; no contract or release authority
-- [Offline 55-snapshot provenance ledger (updated 1 December 2026)](inventory/code-snapshots-55-2026-11-23.v1.json) — SHA-256 evidence only, preserving the earlier 53-snapshot baseline
+- [23 November 2026 offline 55-snapshot provenance ledger](inventory/code-snapshots-55-2026-11-23.v1.json) — SHA-256 evidence only, preserving the earlier 53-snapshot baseline
 
 The target architecture deliberately distinguishes **design** from **observed implementation**, **independent qualification** and **actual runtime deployment**. Current owner READMEs describe Framework v11, Kit v4, Skope-integrated EncyK acquisition and an EncyKlopedia read-only product; the retained older v6/IK/UCKK knowledge contracts are available for compatibility reference, not the organizing architecture.
 
@@ -41,6 +41,7 @@ The GitHub Wiki is a secondary navigation surface. The [2026-10-27 wiki reconcil
 - [Conceptual Layer Model](3-Layer-Model/README.md)
 - [Repository inventory](inventory/README.md)
 - [Companion engineering tools](inventory/ECOSYSTEM_TOOLING.md)
+- [Kristal diagnostic identities and authority](inventory/KRISTAL_DIAGNOSTICS.md) — historical consolidation, independent examiner and local navigation observation.
 - **[Public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** — [audit repository, operations and dated observations](inventory/GITHUB_AUDIT.md); not product qualification.
 
 ## Start here

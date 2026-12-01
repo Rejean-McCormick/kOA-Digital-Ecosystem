@@ -114,3 +114,13 @@ See [integration supplement](../40-integration/skope-ekole/index.md). This recor
 ## Katalyse — 2026-11-30 coordination supplement
 
 Katalyse owns its local working cycles and candidate synthesis only; Konstruct, Stockage and Kompendio retain their authorities. [C0 return loop](../40-integration/katalyse/README.md).
+
+## Kristal diagnostic identity clarification (2026-12-01)
+
+| Responsibility | Diagnostic identity | Authority boundary |
+|---|---|---|
+| Independent Kristal conformance / release qualification evidence | **KristalDiag (C1)** | Exact candidate/source revision and applicable profile; no C2 authorization, publication or activation |
+| Legacy conformance harness | LevelUpDiag-Kristal 0.6.0 | Historical predecessor consolidated into KristalDiag from v7; no additional current C1 owner |
+| Local collection integrity and Light navigation observation | LevelUpDiag-Kristal-Navigation | Standalone read-only diagnostic; no independent C1 qualification or C2/C3/C4 approval |
+
+See [diagnostic lifecycle and source evidence](../../inventory/KRISTAL_DIAGNOSTICS.md). Existing owner and gate responsibilities, historical proofs and canonical inventory remain unchanged.

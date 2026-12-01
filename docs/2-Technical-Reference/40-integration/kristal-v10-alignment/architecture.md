@@ -44,3 +44,15 @@ Kristal-Kollection: historical registry / provenance crosswalk only
 2. **Inside a Kristal:** Konstellation uses existing Lens/query/renderer features where the particular state has a supported semantic reader. GitHub v10 manifest topology alone does **not** decode arbitrary polymorphic v9 concepts.
 
 **Proof boundary:** Existing Konstellation v10 tests cover its derived GitHub host topology; they do not prove universal polymorphic semantic reading or a complete 126-local-workspace fleet integration.
+
+## Diagnostic identity and navigation boundary (2026-12-01)
+
+```text
+LevelUpDiag-Kristal 0.6.0 (historical conformance harness)
+  └─ functional consolidation from v7 → KristalDiag (independent C1 examiner)
+
+kristal-public + Konstellation-Light
+  └─ optional read-only observation → LevelUpDiag-Kristal-Navigation (local)
+```
+
+These are separate diagnostic roles. Navigation's K20–K23 are suite-specific levels, not KristalDiag conformance levels or a substitute for C1. Local integrity/alignment observations cannot establish C2 authorization, C3 publication or C4 approval. No new mandatory product edge or contract is introduced. See [diagnostic lifecycle and evidence](../../../inventory/KRISTAL_DIAGNOSTICS.md).
