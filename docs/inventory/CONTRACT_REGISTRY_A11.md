@@ -40,3 +40,9 @@ DaAT_Diag remains the specialized DaaT verifier: its signed owner claims, trust
 anchors, positive and negative fixtures, expiry and exact revisions cannot be
 replaced by this catalogue's static checksum observations. No new trust anchor,
 release permission, Git operation or Pages publication is created here.
+
+## A12 extension
+
+See [A12 contract discovery and owner review](CONTRACT_DISCOVERY_A12.md).
+A12 scans for candidates, verifies owner declarations and produces private
+registry proposals; the A11 baseline remains unchanged until explicit review.

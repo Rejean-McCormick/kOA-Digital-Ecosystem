@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:koa:owner-contract-catalog:1",
+  "title": "Owner reference catalogue (candidate, not qualification)",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "koa.owner-contract-catalog.v1"
+    },
+    "owner": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "classification": {
+      "const": "OBSERVED_SNAPSHOT_CANDIDATE"
+    },
+    "contracts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,249}$"
+          },
+          "owner": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+          },
+          "family": {
+            "enum": [
+              "INTERNAL_INTERACTION",
+              "EXTERNAL_INTEGRATION",
+              "UPSTREAM_PIN",
+              "GOVERNANCE_REFERENCE",
+              "DOMAIN_SEMANTIC",
+              "PLATFORM"
+            ]
+          },
+          "version": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,249}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "state": {
+            "enum": [
+              "INDEXED",
+              "NOT_IN_ACTIVE_INDEX",
+              "OBSERVED",
+              "LOCAL_DRAFT_OR_PROTOTYPE",
+              "DOCUMENTARY_REFERENCE"
+            ]
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_./-]{0,249}$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "repo",
+                "path",
+                "sha256"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 100
+          },
+          "copies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_./-]{0,249}$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "of_path": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_./-]{0,249}$"
+                },
+                "pin_manifest": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_./-]{0,249}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "repo",
+                "path",
+                "sha256",
+                "of_path",
+                "pin_manifest"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "maxItems": 200
+          },
+          "declared_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,249}$"
+            },
+            "minItems": 0,
+            "maxItems": 100
+          },
+          "declared_targets": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,249}$"
+            },
+            "minItems": 0,
+            "maxItems": 100
+          }
+        },
+        "required": [
+          "id",
+          "owner",
+          "family",
+          "version",
+          "state",
+          "files",
+          "copies",
+          "declared_sources",
+          "declared_targets"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 200
+    }
+  },
+  "required": [
+    "format",
+    "owner",
+    "classification",
+    "contracts"
+  ],
+  "additionalProperties": false
+}

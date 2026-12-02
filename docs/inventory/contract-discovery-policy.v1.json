@@ -1,0 +1,14 @@
+{
+  "format": "koa.contract-discovery-policy.v1",
+  "authorities": {
+    "INTERNAL_INTERACTION": "Rejean-McCormick/Interaction-Kernel",
+    "EXTERNAL_INTEGRATION": "Rejean-McCormick/Daat",
+    "GOVERNANCE_REFERENCE": "Rejean-McCormick/kOA-Digital-Ecosystem"
+  },
+  "logical_endpoints": [
+    {
+      "id": "uckk",
+      "reference": "docs/2-Technical-Reference/90-reference/adr/adr-0012-knowledge-acquisition-projection-boundary.md"
+    }
+  ]
+}
