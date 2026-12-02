@@ -44,7 +44,9 @@ def render(root: Path = ROOT) -> str:
         repo = row['github_repo']
         slug = repo.split('/')[-1].replace('|', r'\|')
         rootpath = row['local_root'].replace('|', r'\|')
-        lines.append(f'| [{slug}]({row["github_url"]}) | `{row["status"]}` | `{rootpath}` | {_offline_observation(row)} |')
+        wiki = row.get('wiki')
+        wiki_suffix = f' · [Wiki]({wiki["github_url"]})' if wiki else ''
+        lines.append(f'| [{slug}]({row["github_url"]}){wiki_suffix} | `{row["status"]}` | `{rootpath}` | {_offline_observation(row)} |')
     additional_path = root / 'docs/inventory/additional-repositories.v1.json'
     if additional_path.is_file():
         additional = json.loads(additional_path.read_text(encoding='utf-8'))['repositories']

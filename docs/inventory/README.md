@@ -76,3 +76,7 @@ Katalyse is recorded in the additional repository registry; 55-role target basel
 ## Kristal diagnostic identities (2026-12-01)
 
 The [diagnostic lifecycle and authority note](KRISTAL_DIAGNOSTICS.md) corrects the former documentary alias. The six historical catalogue observations are retained; `LocalSnapshot/LevelUpDiag-Kristal-Navigation` is now a separate active local documentary source. KristalDiag remains an existing canonical owner, not an additional entry. No Git identity, origin, revision, qualification, or publication authorization is inferred for Navigation. Doc Server must consume the updated registry; its installed catalogue/cache and bundled fallback were not updated by C0.
+
+## Klinik — active medical-domain owner (2026-12-02)
+
+[Klinik](https://github.com/Rejean-McCormick/Klinik) and its [wiki](https://github.com/Rejean-McCormick/Klinik/wiki) replace the former medical application in the 55-entry canonical register. See the [transition and authority note](KLINIK_TRANSITION.md). Historical ledgers and the separate legacy engineering verifier retain their original identities.

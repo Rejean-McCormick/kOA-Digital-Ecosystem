@@ -77,6 +77,7 @@ def validate(root: Path = ROOT) -> list[str]:
         digest = row.get('source_sha256')
         if ev == 'owner_snapshot':
             if not isinstance(source, str) or not (
+                source == 'Klinik-English.zip::README.md' or
                 source.startswith(('repos/', 'znapshot_kOA_Digital_Ecosystem_11091005.zip::',
                                    'SmartDump_20261109_113255(2).zip::SmartDump_20261109_113255/'))
                 or re.fullmatch(r'znapshot_[A-Za-z0-9_-]+_\d{8}\.zip::README\.md', source)
@@ -154,8 +155,12 @@ def validate(root: Path = ROOT) -> list[str]:
             and isinstance(row.get('source_member'), str)
             and row['source_member'].startswith(historical_prefix)
         }
+        # The 2026-12-02 replacement changes current owners, never archived identity.
+        retired_ids = {'Rejean-McCormick/MediKristal'} if (
+            'Rejean-McCormick/Klinik' in canon and 'Rejean-McCormick/MediKristal' not in canon
+        ) else set()
         if (len(snap_ids) != 53 or len(snap_ids) != len(set(snap_ids))
-                or set(snap_ids) != historical_ids or not historical_ids.issubset(canon)):
+                or set(snap_ids) != historical_ids | retired_ids or not historical_ids.issubset(canon)):
             issues.append('code snapshot ledger: must match the 53 historical SmartDump owners without duplicates')
         for row in snapshots:
             if not isinstance(row, dict):

@@ -76,7 +76,7 @@ Inventaire de vérifications et travaux, pas un audit de code. Chaque dépôt co
 | ML-MEDIATHEQUE | Mediatheque | P1 | Vérifier schémas et handoffs pour langue/provenance sans devenir autorité sémantique. |
 | ML-MEDIATHEQUE-BLANK | Mediatheque-blank | P1 | Vérifier templates, pas de moteur séparé à implémenter. |
 | ML-MEDIATHEQUE-REFERENCES | mediatheque-references | P1 | Le corpus est un modèle d'instance; aucune modification du moteur local ne doit être dupliquée ici. |
-| ML-MEDIKRISTAL | MediKristal | P1 | Vérifier adaptateurs, terminologie, autorisations et validations médicales indépendantes; pas de certification clinique présumée. |
+| ML-KLINIK | Klinik | P1 | Verify adapters, terminology, permissions and independent medical validation; no implied clinical certification. |
 | ML-MEDIKRISTAL-LEVELUPDIAG | MediKristal-LevelUpDiag- | P1 | Inspecter profils et rapports pour la traçabilité langue/révision et adapter les tests des surfaces réellement concernées; pas de qualification par simple présence de fichier. |
 | ML-ORGO | Orgo | P1 | Vérifier locale de surface, textes des événements et adaptateurs; pas de centralisation des états dans diK. |
 | ML-ORGO-WORLDS | Orgo-Worlds | P1 | Vérifier packs et métadonnées de langue, pas de réutilisation des fixtures comme données réelles. |

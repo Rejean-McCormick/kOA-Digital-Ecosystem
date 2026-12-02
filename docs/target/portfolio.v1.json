@@ -2,7 +2,7 @@
   "format": "koa.target-portfolio.v1",
   "intent": "final_system_design_non_normative_coordination",
   "inventory": "docs/inventory/repositories.json",
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-02",
   "source_bundle": "SmartDump_20261109_113255(2).zip",
   "code_snapshot_ledger": "docs/inventory/code-snapshots-53.v1.json",
   "repositories": [
@@ -120,6 +120,15 @@
       "target_role": "Author-controlled fictional character design and narrative creative studio, not clinical or semantic canon.",
       "source_member": "SmartDump_20261109_113255(2).zip::SmartDump_20261109_113255/Karacter_Code_snapshot.zip::README.md",
       "source_sha256": "a5060d1d590e75c117e28f6d2240101eeef16e37462836e4a14c885bf90814b2",
+      "evidence": "owner_snapshot",
+      "target_state": "design_intent_not_a_deployment_claim"
+    },
+    {
+      "repository": "Rejean-McCormick/Klinik",
+      "family": "domain_application",
+      "target_role": "Clinical reasoning through cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization; intended read-only consumption of Kristal Pathologie, subject to independent clinical authorization.",
+      "source_member": "Klinik-English.zip::README.md",
+      "source_sha256": "30309add5aaccf2b9b660c21825bb1144690daabdf5638f0a691ec28b16823ae",
       "evidence": "owner_snapshot",
       "target_state": "design_intent_not_a_deployment_claim"
     },
@@ -403,18 +412,9 @@
       "target_state": "design_intent_not_a_deployment_claim"
     },
     {
-      "repository": "Rejean-McCormick/MediKristal",
-      "family": "domain_application",
-      "target_role": "Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization.",
-      "source_member": "SmartDump_20261109_113255(2).zip::SmartDump_20261109_113255/MediKristal_Code_snapshot.zip::README.md",
-      "source_sha256": "3fe4f40c233e257d4fa70d3a689466db912b66f81f5f2bcdfad402be31654790",
-      "evidence": "owner_snapshot",
-      "target_state": "design_intent_not_a_deployment_claim"
-    },
-    {
       "repository": "Rejean-McCormick/MediKristal-LevelUpDiag-",
       "family": "diagnostics",
-      "target_role": "Engineering verification of MediKristal domain software, not medical certification.",
+      "target_role": "Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification.",
       "source_member": "SmartDump_20261109_113255(2).zip::SmartDump_20261109_113255/LevelUpDiag-MediKristal_Code_snapshot.zip::README.md",
       "source_sha256": "52c9d855f0671617ad9ea81cb7c271c3592f3f7fbbcaee7a7140aa1020113e61",
       "evidence": "owner_snapshot",

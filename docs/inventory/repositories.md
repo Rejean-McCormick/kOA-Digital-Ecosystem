@@ -19,10 +19,11 @@ Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Aud
 | [Ekole-Quebec](https://github.com/Rejean-McCormick/Ekole-Quebec) | `local_git_marker_seen` | `C:\mycode\Ekole\ekole-quebec` | — |
 | [EncyKlopedia](https://github.com/Rejean-McCormick/EncyKlopedia) | `local_git_marker_seen` | `C:\mycode\EncyKlopedia\EncyKlopedia` | 2026-11-24 · [offline record](owner-source-observations-2026-11-24.v1.json) |
 | [HomePage-initkoa.org](https://github.com/Rejean-McCormick/HomePage-initkoa.org) | `local_git_marker_seen` | `C:\mycode\HomePage\HomePage` | — |
-| [Iconik](https://github.com/Rejean-McCormick/Iconik) | `user_declared_identity_snapshot_observed` | `C:\mycode\Iconik\Iconik` | — |
+| [Iconik](https://github.com/Rejean-McCormick/Iconik) | `github_and_local_remote_verified` | `C:\mycode\Iconik\Iconik` | — |
 | [initkoa-docs](https://github.com/Rejean-McCormick/initkoa-docs) | `local_git_marker_seen` | `C:\mycode\HomePage\docs-initkoa-org` | — |
 | [Interaction-Kernel](https://github.com/Rejean-McCormick/Interaction-Kernel) | `local_git_marker_seen` | `C:\mycode\Interaction-Kernel\interaction_kernel` | — |
 | [Karacter](https://github.com/Rejean-McCormick/Karacter) | `local_git_marker_seen` | `C:\mycode\Ekole\Karacter` | — |
+| [Klinik](https://github.com/Rejean-McCormick/Klinik) · [Wiki](https://github.com/Rejean-McCormick/Klinik/wiki) | `github_verified_local_origin_unverified` | `C:\mycode\Klinik\Klinik` | — |
 | [kOA-Digital-Ecosystem](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem) | `local_git_marker_seen` | `C:\mycode\kOA_Digital_Ecosystem\kOA_Digital_Ecosystem` | 2026-11-24 · [offline record](owner-source-observations-2026-11-24.v1.json) |
 | [kOA-Linux-Koali](https://github.com/Rejean-McCormick/kOA-Linux-Koali) | `local_git_marker_seen` | `C:\mycode\kOA-Linux\koa-linux` | — |
 | [Koali-Control-Panel](https://github.com/Rejean-McCormick/Koali-Control-Panel) | `local_git_marker_seen` | `C:\mycode\kOA-Linux\Koali-Control-Panel` | — |
@@ -54,7 +55,6 @@ Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Aud
 | [LevelUpDiag_SemantiK-Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\LevelUpDiag_SemantiK_Architect` | — |
 | [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque` | — |
 | [Mediatheque-blank](https://github.com/Rejean-McCormick/Mediatheque-blank) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque-blank` | — |
-| [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | `local_git_marker_seen` | `C:\mycode\Kristal\MediKristal\MediKristal` | — |
 | [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | `local_git_marker_seen` | `C:\mycode\Kristal\MediKristal\LevelUpDiag-MediKristal` | — |
 | [Orgo](https://github.com/Rejean-McCormick/Orgo) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo` | — |
 | [Orgo-Worlds](https://github.com/Rejean-McCormick/Orgo-Worlds) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo_Worlds` | — |

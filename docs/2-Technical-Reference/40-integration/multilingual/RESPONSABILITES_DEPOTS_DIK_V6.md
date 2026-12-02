@@ -77,8 +77,8 @@ La matrice est une spécification de frontières, non une liste de connexions d�
 | LevelUpDiag_SemantiK-Architect | Diagnostic et preuves | SemantiK Architect et contrats de réalisation |
 | Mediatheque | Custodie des sources | Skope, EncyKlopedia, diK, Spek |
 | Mediatheque-blank | Modèle d'instance | Médiathèque |
-| MediKristal | Connaissances médicales | Kristals, diK, SemantiK, Konstellation selon autorisations |
-| MediKristal-LevelUpDiag- | Diagnostic et preuves | MediKristal et contrats (pas de validation clinique) |
+| Klinik | Clinical reasoning and private patient overlay | Kristal Pathologie, diK, SemantiK and Konstellation subject to authorization |
+| MediKristal-LevelUpDiag- | Legacy engineering verification | Klinik compatibility unverified; no clinical certification |
 | Orgo | Workflow et coordination | IK, Kor, Konfid, diK si concepts, Spek si rapport |
 | Orgo-Worlds | Simulations | Orgo, Kristals, diK |
 | SemantiK-Architect | Planification sémantique | Kristals, Framework, diK, GF, WordBench, Spek |

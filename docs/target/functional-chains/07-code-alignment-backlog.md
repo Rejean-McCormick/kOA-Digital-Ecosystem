@@ -6,7 +6,7 @@
 
 **P1:** UCKK Moodle authorization, World contexts, kOA-Linux/Koali Spaces admission, SemantiK RuntimeSet and Spek output, portable read models, public editorial approval.
 
-**P2:** Konductor mediated agent requests, MediKristal clinical safety governance, Karacter/Kolor licensed pack import, owner incident/correlation requirements.
+**P2:** Konductor mediated agent requests, Klinik clinical safety governance, Karacter/Kolor licensed pack import, owner incident/correlation requirements.
 
 Each task requires exact owner code versions, intended schema, valid/invalid fixtures, denied effect, rollback evidence, an owner report and upstream/downstream handoff before C0 claims an adopted contract.
 

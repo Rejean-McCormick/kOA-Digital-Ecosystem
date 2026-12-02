@@ -180,3 +180,7 @@ See the [two language working contexts and owner reconciliation](docs/2-Technica
 ## Katalyse — 2026-11-30 coordination supplement
 
 Katalyse is a stable-core appendix to Keen Konnect; see the dated C0 coordination supplement. [C0 return loop](docs/2-Technical-Reference/40-integration/katalyse/README.md).
+
+## Klinik — medical-domain application (2026-12-02)
+
+[Klinik](https://github.com/Rejean-McCormick/Klinik) replaces the former medical-domain application in the active 55-owner inventory. It is designed for cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization. Kristal Pathologie belongs to the public Kristal collection and is an intended read-only reference. See the [Klinik wiki](https://github.com/Rejean-McCormick/Klinik/wiki) and [repository transition](docs/inventory/KLINIK_TRANSITION.md). Integration and clinical qualification remain pending.

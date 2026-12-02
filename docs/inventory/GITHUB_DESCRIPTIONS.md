@@ -22,3 +22,7 @@ Machine-readable source: [`apps-skope-ekole.json`](apps-skope-ekole.json).
 | kOA Doc Server | Local-first documentation workspace for the kOA ecosystem. Browse repositories and wikis, read AI documentation and RepoSurveyor profiles, export provenance-aware ZIP packages, and inspect diagnostics without modifying source repositories or promoting evidence. | 261 |
 
 These descriptions are text proposals only. The exact GitHub repositories for the two companion tools were **not verified** by the accompanying source snapshot. See [companion-tool registry](ECOSYSTEM_TOOLING.md).
+
+## Klinik
+
+Klinik is a clinical reasoning platform designed to reduce diagnostic uncertainty through cumulative patient overlays, logical pruning, and probabilistic inference. Intended to consume Kristal Pathologie and use Konstellation to visualize the progressive narrowing of diagnostic possibilities.

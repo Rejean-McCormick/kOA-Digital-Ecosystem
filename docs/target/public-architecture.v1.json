@@ -1,10 +1,10 @@
 {
   "format": "koa.public-architecture.v1",
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-02",
   "classification": "PUBLIC_DESIGN_METADATA_ONLY",
   "status": "TARGET_DESIGN_NOT_DEPLOYMENT_EVIDENCE",
   "source": "kOA-Digital-Ecosystem/docs/target",
-  "source_sha256": "8eaff88ad8f0e52ac7e0cd2d7948bc2f14453b4073ed56098405a60c3e881442",
+  "source_sha256": "a998c76783605c317785a05efdf1aa0f0cc2c5a923233121c234d4ce7d655c4b",
   "scope": {
     "chain_count": 24,
     "repository_count": 55,
@@ -166,8 +166,8 @@
     {
       "id": "FC-20",
       "title": "Medical knowledge under separate safety governance",
-      "owners": "MediKristal / MediKristal-LevelUpDiag-",
-      "outcome": "Scoped informational or domain pathway feature subject to clinical/privacy policies",
+      "owners": "Klinik / MediKristal-LevelUpDiag- (legacy engineering verifier; Klinik qualification pending)",
+      "outcome": "An explainable, progressively narrowed set of diagnostic hypotheses subject to clinical/privacy policies",
       "source_path": "docs/target/functional-chains/chains/FC-20-medical-domain.md",
       "state": "target_design_not_qualified"
     },
@@ -269,6 +269,11 @@
       "repository": "Rejean-McCormick/Karacter",
       "family": "creative_tooling",
       "role": "Author-controlled fictional character design and narrative creative studio, not clinical or semantic canon."
+    },
+    {
+      "repository": "Rejean-McCormick/Klinik",
+      "family": "domain_application",
+      "role": "Clinical reasoning through cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization; intended read-only consumption of Kristal Pathologie, subject to independent clinical authorization."
     },
     {
       "repository": "Rejean-McCormick/kOA-Digital-Ecosystem",
@@ -426,14 +431,9 @@
       "role": "Isolated source library instance template using the shared Mediatheque custody engine."
     },
     {
-      "repository": "Rejean-McCormick/MediKristal",
-      "family": "domain_application",
-      "role": "Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization."
-    },
-    {
       "repository": "Rejean-McCormick/MediKristal-LevelUpDiag-",
       "family": "diagnostics",
-      "role": "Engineering verification of MediKristal domain software, not medical certification."
+      "role": "Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification."
     },
     {
       "repository": "Rejean-McCormick/Orgo",

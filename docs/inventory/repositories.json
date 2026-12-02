@@ -72,7 +72,7 @@
     "github_url": "https://github.com/Rejean-McCormick/Iconik",
     "local_root": "C:\\mycode\\Iconik\\Iconik",
     "scope": "PUBLIC",
-    "status": "user_declared_identity_snapshot_observed"
+    "status": "github_and_local_remote_verified"
   },
   {
     "github_repo": "Rejean-McCormick/initkoa-docs",
@@ -94,6 +94,22 @@
     "local_root": "C:\\mycode\\Ekole\\Karacter",
     "scope": "PUBLIC",
     "status": "local_git_marker_seen"
+  },
+  {
+    "github_repo": "Rejean-McCormick/Klinik",
+    "github_url": "https://github.com/Rejean-McCormick/Klinik",
+    "local_root": "C:\\mycode\\Klinik\\Klinik",
+    "local_git_marker": "C:\\mycode\\Klinik\\Klinik\\.git",
+    "scope": "PUBLIC",
+    "status": "github_verified_local_origin_unverified",
+    "github_identity_verified_on": "2026-12-02",
+    "wiki": {
+      "local_root": "C:\\mycode\\Klinik\\Klinik.wiki",
+      "local_home": "C:\\mycode\\Klinik\\Klinik.wiki\\Home.md",
+      "github_url": "https://github.com/Rejean-McCormick/Klinik/wiki",
+      "clone_url": "https://github.com/Rejean-McCormick/Klinik.wiki.git",
+      "status": "user_reported_path_remote_unverified"
+    }
   },
   {
     "github_repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
@@ -314,13 +330,6 @@
     "github_repo": "Rejean-McCormick/Mediatheque-blank",
     "github_url": "https://github.com/Rejean-McCormick/Mediatheque-blank",
     "local_root": "C:\\mycode\\kOA_Mediatheque\\mediatheque-blank",
-    "scope": "PUBLIC",
-    "status": "local_git_marker_seen"
-  },
-  {
-    "github_repo": "Rejean-McCormick/MediKristal",
-    "github_url": "https://github.com/Rejean-McCormick/MediKristal",
-    "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal",
     "scope": "PUBLIC",
     "status": "local_git_marker_seen"
   },

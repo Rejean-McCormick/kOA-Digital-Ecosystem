@@ -48,8 +48,8 @@
 | `LevelUpDiag_SemantiK-Architect` | [FC-18](chains/FC-18-diagnostics-and-audit.md), [FC-12](chains/FC-12-language-runtime.md) | Independent tests and language-runtime qualification for SemantiK Architect profiles. |
 | `Mediatheque` | [FC-02](chains/FC-02-source-custody.md), [FC-11](chains/FC-11-learning-delivery.md) | Durable source, snapshot, representation and file custody with instance-scoped source receipts. |
 | `Mediatheque-blank` | [FC-02](chains/FC-02-source-custody.md) | Isolated source library instance template using the shared Mediatheque custody engine. |
-| `MediKristal` | [FC-20](chains/FC-20-medical-domain.md) | Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization. |
-| `MediKristal-LevelUpDiag-` | [FC-18](chains/FC-18-diagnostics-and-audit.md), [FC-20](chains/FC-20-medical-domain.md) | Engineering verification of MediKristal domain software, not medical certification. |
+| `Klinik` | [FC-20](chains/FC-20-medical-domain.md) | Clinical reasoning through cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization; intended read-only consumption of Kristal Pathologie, subject to independent clinical authorization. |
+| `MediKristal-LevelUpDiag-` | [FC-18](chains/FC-18-diagnostics-and-audit.md), [FC-20](chains/FC-20-medical-domain.md) | Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification. |
 | `Orgo` | [FC-08](chains/FC-08-governed-execution.md), [FC-24](chains/FC-24-operations-and-recovery.md) | Durable operational Signals, Workflows, Cases, Tasks, outbox, real effects and terminal reconciliation. |
 | `Orgo-Worlds` | [FC-09](chains/FC-09-world-contexts.md), [FC-08](chains/FC-08-governed-execution.md) | Operational World context and release definitions under the Orgo domain owner. |
 | `SemantiK-Architect` | [FC-12](chains/FC-12-language-runtime.md), [FC-13](chains/FC-13-editorial-publishing.md) | Typed semantic-to-language planning and faithful grammatical realization under pinned runtime sets. |
