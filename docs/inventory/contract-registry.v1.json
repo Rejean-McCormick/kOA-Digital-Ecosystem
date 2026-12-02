@@ -1,0 +1,891 @@
+{
+  "format": "koa.contract-registry.v1",
+  "classification": "OBSERVED_SNAPSHOT_CANDIDATE",
+  "coverage": "PARTIAL",
+  "qualification": "NOT_EVALUATED",
+  "contracts": [
+    {
+      "id": "c0.reference:build-record.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": "2",
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/build-record.schema.json",
+          "sha256": "5b48f869802243cb135188d19c2751245fe75ab685d5f4ae3b91fc54a07309e4"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "c0.reference:konnaxion-state.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": null,
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/konnaxion-state.schema.json",
+          "sha256": "d3a5051da230e2908ff43ca6c9b5da92ebe1f8ec892717191c811d148237ab95"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "c0.reference:mandate-bundle.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": "1.0.0",
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/mandate-bundle.schema.json",
+          "sha256": "9ec386d707002938d44ed5767d13606a4626c8ba91993668422f396670c95540"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "c0.reference:orgo-case.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": null,
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/orgo-case.schema.json",
+          "sha256": "44d1625d88b9818ed4f48b80ba6632f0455384793db25b5ed7a63afcf9a22d98"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "c0.reference:orgo-task.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": null,
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/orgo-task.schema.json",
+          "sha256": "bd0ae9206189c5f1e8a7811b370a1fc4459d3473dd28755a6157f619a74559f0"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "c0.reference:release-record.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": "2",
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/release-record.schema.json",
+          "sha256": "ba31b07b6c99da5bc8fec2f523248092baf0e57aa8ef71116b6a908ef876a981"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "c0.reference:runtime-activation-state.schema",
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "family": "GOVERNANCE_REFERENCE",
+      "version": "1",
+      "state": "DOCUMENTARY_REFERENCE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+          "path": "docs/2-Technical-Reference/30-artifacts/schemas/runtime-activation-state.schema.json",
+          "sha256": "578bb0da640453d77a81efd8c58fa4d48fcd4cee1231b28af8468fccdb65ad3f"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:adapter-manifest.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": "0.1.0-prototype",
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/daat/adapter-manifest.schema.json",
+          "sha256": "d6bf60fa5a485de91bbbd70cfee9cf0ce75cb159cd40fccac671ab011ca5fa8f"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/daat/adapter-manifest.schema.json",
+          "sha256": "d6bf60fa5a485de91bbbd70cfee9cf0ce75cb159cd40fccac671ab011ca5fa8f",
+          "of_path": "contracts/daat/adapter-manifest.schema.json",
+          "pin_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "daat.schema:context-bundle.example.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": null,
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/daat/context-bundle.example.schema.json",
+          "sha256": "63fb2fc54bf2e87ed2ef5230b0f97532eb882beae754153307e3d427ca633ebb"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:kristal-review-handoff.prototype.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": "0.1.0",
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/daat/kristal-review-handoff.prototype.schema.json",
+          "sha256": "8342334a8f43ad835b19fb2fd6501a03a4a46c6565f521d421ebfd1744868eff"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "daat.schema:mapping-profile.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": "0.2.0-draft",
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/daat/mapping-profile.schema.json",
+          "sha256": "acf5b4f7a4a365c7fd2e1c5a5b9bb832450e04d00893e649984a88d3951c3f12"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/daat/mapping-profile.schema.json",
+          "sha256": "acf5b4f7a4a365c7fd2e1c5a5b9bb832450e04d00893e649984a88d3951c3f12",
+          "of_path": "contracts/daat/mapping-profile.schema.json",
+          "pin_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "daat.schema:source-job.schema",
+      "owner": "Rejean-McCormick/Daat",
+      "family": "EXTERNAL_INTEGRATION",
+      "version": null,
+      "state": "LOCAL_DRAFT_OR_PROTOTYPE",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/daat/source-job.schema.json",
+          "sha256": "e13c31eec00bb09dd71784a7eb22610725d85b85434153f425ef5713a591662a"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "ik.lock:kristal-v6",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "UPSTREAM_PIN",
+      "version": "6.0.0",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "adapters/daat/kristal.lock.json",
+          "sha256": "da0c55ba7e49ded0f8dd0892be85bcd23bc040e1386b0b7395c3e1c53b92c368"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/kristal.lock.json",
+          "sha256": "da0c55ba7e49ded0f8dd0892be85bcd23bc040e1386b0b7395c3e1c53b92c368",
+          "of_path": "adapters/daat/kristal.lock.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/kristal.lock.json",
+          "sha256": "da0c55ba7e49ded0f8dd0892be85bcd23bc040e1386b0b7395c3e1c53b92c368",
+          "of_path": "adapters/daat/kristal.lock.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    },
+    {
+      "id": "ik.profile:accountability.impact.publish/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-orgo/accountability.impact.publish/1.0.0/profile.json",
+          "sha256": "c6d63b950bed916fe7b720516c298bb17f58b700a1aff1bc6dd8359c537d06d1"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-orgo/accountability.impact.publish/1.0.0/payload.schema.json",
+          "sha256": "7dacb9e343e50214883b043e27face6162552c6a5720d0025555da34b9c4fbdd"
+        }
+      ],
+      "declared_sources": [
+        "orgo"
+      ],
+      "declared_targets": [
+        "konnaxion"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:governance.decision.execute/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-orgo/governance.decision.execute/1.0.0/profile.json",
+          "sha256": "6115cdb41434b3507e891e91b04e8f78c2f2fcdb2364122c9972f03a696ef463"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-orgo/governance.decision.execute/1.0.0/payload.schema.json",
+          "sha256": "b3a5464b3aa8542ba1cf11957f9519272d92c36e5fd4fa66b0f1d78a7441e685"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion"
+      ],
+      "declared_targets": [
+        "orgo"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:knowledge.distribution.request/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/knowledge.distribution.request/1.0.0/profile.json",
+          "sha256": "1f4c592fd3ff2d2cab6d476cb232d7dfbc140df5428ba9fccb99047353178ff5"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/knowledge.distribution.request/1.0.0/payload.schema.json",
+          "sha256": "ee55ecb88d958489937a6e42146b4611e5508e0da566bdc26c566c79ec88c0b5"
+        }
+      ],
+      "declared_sources": [
+        "orgo",
+        "konnaxion"
+      ],
+      "declared_targets": [
+        "konnaxion",
+        "koa-linux"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.artifact.ready/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "NOT_IN_ACTIVE_INDEX",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.artifact.ready/1.0.0/profile.json",
+          "sha256": "bf4d43e9623c7f9a2eaa4611eebb29578e8a7510cf8963ada120c32f1fb2ef3f"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.artifact.ready/1.0.0/payload.schema.json",
+          "sha256": "2cafa8dd0b5de0048513a9366fffcdd7e23876be464cc3f957a866159fe4d7bb"
+        }
+      ],
+      "declared_sources": [
+        "daat"
+      ],
+      "declared_targets": [
+        "konnaxion",
+        "orgo"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.artifact.ready/2.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "2.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/profile.json",
+          "sha256": "465ec4208ba38780dc6ad19d0726f896cfa9326dabfd1c6c5a9ed81c3a74542b"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/payload.schema.json",
+          "sha256": "6bfe4b7cdc22cbf87f03fccb674d0d659782d15407e91ef6e402ed368b56ecee"
+        }
+      ],
+      "declared_sources": [
+        "daat"
+      ],
+      "declared_targets": [
+        "konnaxion",
+        "orgo"
+      ],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/profiles/kristal/kristal.artifact.ready/2.0.0/payload.schema.json",
+          "sha256": "6bfe4b7cdc22cbf87f03fccb674d0d659782d15407e91ef6e402ed368b56ecee",
+          "of_path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/payload.schema.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/profiles/kristal/kristal.artifact.ready/2.0.0/profile.json",
+          "sha256": "465ec4208ba38780dc6ad19d0726f896cfa9326dabfd1c6c5a9ed81c3a74542b",
+          "of_path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/profile.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/profiles/kristal/kristal.artifact.ready/2.0.0/payload.schema.json",
+          "sha256": "6bfe4b7cdc22cbf87f03fccb674d0d659782d15407e91ef6e402ed368b56ecee",
+          "of_path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/payload.schema.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/profiles/kristal/kristal.artifact.ready/2.0.0/profile.json",
+          "sha256": "465ec4208ba38780dc6ad19d0726f896cfa9326dabfd1c6c5a9ed81c3a74542b",
+          "of_path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/profile.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    },
+    {
+      "id": "ik.profile:kristal.build.request/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "NOT_IN_ACTIVE_INDEX",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.build.request/1.0.0/profile.json",
+          "sha256": "776d192b1baae235da4735db9ea5882959989f4c864996875d7cb97fe463902b"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.build.request/1.0.0/payload.schema.json",
+          "sha256": "93d6f254e8b4c87333accddc5f460ba87bc6e7aba0c2f3c8ef0b192596b2c1a4"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion",
+        "orgo"
+      ],
+      "declared_targets": [
+        "daat"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.build.request/2.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "2.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.build.request/2.0.0/profile.json",
+          "sha256": "a7db0dab9e3833958419047196c5c72d65104f7db3c65ce4834823072299a946"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.build.request/2.0.0/payload.schema.json",
+          "sha256": "b489fa0107abacc98c386b4dccd5269ef18217e27444873021ea90644f42704f"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion",
+        "orgo"
+      ],
+      "declared_targets": [
+        "daat"
+      ],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/profiles/kristal/kristal.build.request/2.0.0/payload.schema.json",
+          "sha256": "b489fa0107abacc98c386b4dccd5269ef18217e27444873021ea90644f42704f",
+          "of_path": "contracts/profiles/kristal/kristal.build.request/2.0.0/payload.schema.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/profiles/kristal/kristal.build.request/2.0.0/profile.json",
+          "sha256": "a7db0dab9e3833958419047196c5c72d65104f7db3c65ce4834823072299a946",
+          "of_path": "contracts/profiles/kristal/kristal.build.request/2.0.0/profile.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/profiles/kristal/kristal.build.request/2.0.0/payload.schema.json",
+          "sha256": "b489fa0107abacc98c386b4dccd5269ef18217e27444873021ea90644f42704f",
+          "of_path": "contracts/profiles/kristal/kristal.build.request/2.0.0/payload.schema.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/profiles/kristal/kristal.build.request/2.0.0/profile.json",
+          "sha256": "a7db0dab9e3833958419047196c5c72d65104f7db3c65ce4834823072299a946",
+          "of_path": "contracts/profiles/kristal/kristal.build.request/2.0.0/profile.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    },
+    {
+      "id": "ik.profile:kristal.publication.available/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.available/1.0.0/profile.json",
+          "sha256": "2c5594bc13123bfbde6ff834cd4240fe15663a569d7b74b8e2af634eb94a5abb"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.available/1.0.0/payload.schema.json",
+          "sha256": "864eef192ccfbb67b7a2bd93601088041a0f2d5ded65ea5274b7db606d16e41d"
+        }
+      ],
+      "declared_sources": [
+        "uckk"
+      ],
+      "declared_targets": [
+        "daat"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.publication.request/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.request/1.0.0/profile.json",
+          "sha256": "7078f2a9bc120ac4b2440328148741980eeaff5657d3b3014274c353e6f79dfb"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.request/1.0.0/payload.schema.json",
+          "sha256": "a8f5f8fd0262e0332a1159342f0081ff0407b30cc372f78280638e48800ea5c1"
+        }
+      ],
+      "declared_sources": [
+        "daat"
+      ],
+      "declared_targets": [
+        "uckk"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.publication.revoke.request/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.revoke.request/1.0.0/profile.json",
+          "sha256": "9ef56afc631c7e140ea8196d3040d56435e9ce409531b3193d01541a4ca07c26"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.revoke.request/1.0.0/payload.schema.json",
+          "sha256": "793e51bfd7d6ec0c92cb52d8c15038948dc449e89e4264f99e7f62c9ad5b0847"
+        }
+      ],
+      "declared_sources": [
+        "daat"
+      ],
+      "declared_targets": [
+        "uckk"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.publication.revoked/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.revoked/1.0.0/profile.json",
+          "sha256": "c2e31ae81030072089ca685ca00fe82647650992a632181d6680da6cc04bfbe6"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.publication.revoked/1.0.0/payload.schema.json",
+          "sha256": "6710b746eab6025c9f0ce159c4a90229c21a0dc387b7a34204747931948b499d"
+        }
+      ],
+      "declared_sources": [
+        "uckk"
+      ],
+      "declared_targets": [
+        "daat"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.revision.request/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "NOT_IN_ACTIVE_INDEX",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.revision.request/1.0.0/profile.json",
+          "sha256": "1cedcdccc325e5016f1a7fed758a4535962614c1b1423ff6d6af83bcfad5821c"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.revision.request/1.0.0/payload.schema.json",
+          "sha256": "cefcce39c2c0d99a7dc92682fa4bf7af1cc013938c5c2ea69f8061a0f73324e3"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion",
+        "orgo"
+      ],
+      "declared_targets": [
+        "daat"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:kristal.revision.request/2.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "2.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.revision.request/2.0.0/profile.json",
+          "sha256": "8f9e197b3712a8ba2e95bb1c204cc96c648e5f73fb6945d88c489cc52d8177e9"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/kristal/kristal.revision.request/2.0.0/payload.schema.json",
+          "sha256": "5e64307579f36370b8fe89b81b2f3a0437469611ce34cffe2c0ae91758eab836"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion",
+        "orgo"
+      ],
+      "declared_targets": [
+        "daat"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:operational.reconsideration.recommended/1.0.0",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0",
+      "state": "INDEXED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-orgo/operational.reconsideration.recommended/1.0.0/profile.json",
+          "sha256": "e20a37ff621ae0ae41be28c7e1d89aee5e64a774f2fab4cc5ce9330e84791c46"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-orgo/operational.reconsideration.recommended/1.0.0/payload.schema.json",
+          "sha256": "590e592d62e08a53e4de8700aca23cd72351a649c53f94c321768ff3c7693ae8"
+        }
+      ],
+      "declared_sources": [
+        "orgo"
+      ],
+      "declared_targets": [
+        "konnaxion"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.schema:artifact-ref.schema",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.1",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/schemas/artifact-ref.schema.json",
+          "sha256": "e423bbf0cb20c7c464f41cb22308bfd23a231c251a4c276ad10b0b2649c82369"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/artifact-ref.schema.json",
+          "sha256": "e423bbf0cb20c7c464f41cb22308bfd23a231c251a4c276ad10b0b2649c82369",
+          "of_path": "contracts/schemas/artifact-ref.schema.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/artifact-ref.schema.json",
+          "sha256": "e423bbf0cb20c7c464f41cb22308bfd23a231c251a4c276ad10b0b2649c82369",
+          "of_path": "contracts/schemas/artifact-ref.schema.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    },
+    {
+      "id": "ik.schema:envelope.schema",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.1",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/schemas/envelope.schema.json",
+          "sha256": "1584ab44ec27e8a99fa64927a0cd72d520d0fe6a12df3ceac43001cf818b7d9e"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/envelope.schema.json",
+          "sha256": "1584ab44ec27e8a99fa64927a0cd72d520d0fe6a12df3ceac43001cf818b7d9e",
+          "of_path": "contracts/schemas/envelope.schema.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/envelope.schema.json",
+          "sha256": "1584ab44ec27e8a99fa64927a0cd72d520d0fe6a12df3ceac43001cf818b7d9e",
+          "of_path": "contracts/schemas/envelope.schema.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    },
+    {
+      "id": "ik.schema:export-manifest.schema",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.1",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/schemas/export-manifest.schema.json",
+          "sha256": "d49729d03fbf4d8d16f4ef25e3a0595be3d0acc7664c3eb767ea462d70dba789"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/export-manifest.schema.json",
+          "sha256": "d49729d03fbf4d8d16f4ef25e3a0595be3d0acc7664c3eb767ea462d70dba789",
+          "of_path": "contracts/schemas/export-manifest.schema.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/export-manifest.schema.json",
+          "sha256": "d49729d03fbf4d8d16f4ef25e3a0595be3d0acc7664c3eb767ea462d70dba789",
+          "of_path": "contracts/schemas/export-manifest.schema.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    },
+    {
+      "id": "ik.schema:profile.schema",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.1",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/schemas/profile.schema.json",
+          "sha256": "5d0e1a7edb62eb8020683b3789bfe3f96c14db80edcf796f67b31005b20187af"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "ik.schema:query-result.schema",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.1",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/schemas/query-result.schema.json",
+          "sha256": "749f9707d820870d52ab2ad17ea7c077e33183d685308ead28b39127af96f47e"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": []
+    },
+    {
+      "id": "ik.schema:receipt.schema",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.1",
+      "state": "OBSERVED",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/schemas/receipt.schema.json",
+          "sha256": "f3abe499b1cc5cb847afab55adb05966693d3cd230f6450727b9ed0a0ee39e26"
+        }
+      ],
+      "declared_sources": [],
+      "declared_targets": [],
+      "copies": [
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "contracts/owners/ik/receipt.schema.json",
+          "sha256": "f3abe499b1cc5cb847afab55adb05966693d3cd230f6450727b9ed0a0ee39e26",
+          "of_path": "contracts/schemas/receipt.schema.json",
+          "pin_manifest": "contracts/owners/ik/SHA256SUMS.json"
+        },
+        {
+          "repo": "Rejean-McCormick/Daat",
+          "path": "src/daat/resources/contracts/owners/ik/receipt.schema.json",
+          "sha256": "f3abe499b1cc5cb847afab55adb05966693d3cd230f6450727b9ed0a0ee39e26",
+          "of_path": "contracts/schemas/receipt.schema.json",
+          "pin_manifest": "src/daat/resources/contracts/owners/ik/SHA256SUMS.json"
+        }
+      ]
+    }
+  ],
+  "owner_catalogs": [
+    {
+      "repo": "Rejean-McCormick/Interaction-Kernel",
+      "path": "contracts/contract-catalog.a11.json",
+      "sha256": "b4e291dea91bed8fe89beaa41db3a25dbc389e086989d609e8e9283b945a00b4"
+    },
+    {
+      "repo": "Rejean-McCormick/Daat",
+      "path": "contracts/contract-catalog.a11.json",
+      "sha256": "9f97c78ae9740d167684b1524e63dd71d8fbfef22295d064b7b785a918932a8f"
+    }
+  ],
+  "references": [
+    {
+      "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "path": "docs/2-Technical-Reference/40-integration/contract-map.md",
+      "sha256": "ba9510b54f497512f76b7739c87b44cbc8f82351e3ad7eb1a9b0b97c4c5f7d9d"
+    },
+    {
+      "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "path": "docs/2-Technical-Reference/40-integration/orchestration-c0/interfaces.json",
+      "sha256": "3e925e02214f574b243de412c1e0186c8cc6f395d355e01ff0e896cfdded0e8f"
+    },
+    {
+      "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "path": "docs/2-Technical-Reference/40-integration/knowledge-projection-contract-set.json",
+      "sha256": "f8e8eab78eb6811db06394541c058931cc2fc04c792150bf92fe795ed18fc003"
+    },
+    {
+      "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "path": "docs/2-Technical-Reference/90-reference/adr/adr-0010-interaction-kernel-boundary.md",
+      "sha256": "b347adc84834cf46e8d624beadcbae61577cded44fb3d3e4c1146218e30e92ff"
+    },
+    {
+      "repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "path": "docs/2-Technical-Reference/10-system/authority-map.md",
+      "sha256": "5044cf04b7f25ca2b20907cd0db8a563f5da34781e760d4876c6f02d690644db"
+    }
+  ]
+}

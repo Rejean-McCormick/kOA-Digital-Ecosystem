@@ -1,0 +1,42 @@
+# C0 contract catalogue — A11 candidate
+
+C0 is the single discovery point, not the sole contract authority. The initial
+catalogue is derived from the six user-supplied snapshots dated 2026-12-01.
+It is partial and has no independent qualification. Exact Git revisions and
+owner adoption must be established separately. The `owner` field identifies
+the repository hosting the reference, not an assignment of all business rights.
+C0-hosted artifact schemas are documentary coordination references.
+
+- IK: internal cross-product interactions, selected profiles and generic wire
+  protocol, with explicit owner-specific adoption. Preserve ADR-0010 and the
+  existing kOA-Linux platform contracts. `INDEXED` means listed in IK's active
+  profile index, not an integrated deployment or receiver adoption.
+- DaaT: external integration, local mapping/admission, rights and provenance;
+  external source and domain owners retain authority. Its own prototypes are
+  marked as such. No generic external ingress profile or semantic authority is
+  implied; the existing portable v6 IK profiles retain their exact scope.
+- Domain and platform owners retain their contracts. Other owners are not
+  exhaustively inventoried by these snapshots.
+- DaaT's two sets of IK pinned files remain derived artifacts; the catalogue
+  maps each to its actual IK file. The Kristal v6 lock is an upstream pin,
+  not an IK-owned Kristal standard. Native hashes remain exact bytes.
+- The historic C0 interface registry and local kOADiag flow decisions remain
+  separate. A directional flow is not evidence of a software dependency.
+
+The catalogue records the snapshot SHA-256 of each reference. An owner change
+requires an explicit review of the authoritative contract, its new version,
+consumer obligations, and positive/negative native evidence. Do not change a
+pin merely to silence a warning. Unknown version is represented by null, never
+an invented product version. The owner catalogues are initial reference exports;
+changes to them are review triggers, not automatic approval or adoption.
+
+To add another domain owner, review its actual canonical files, repository ID,
+version and declared consumers, then extend the catalogue and its owner export.
+Preserve old revisions and historical flows. A11 does not automatically crawl
+unregistered owner files. kOADiag observes only declared references, and Audit
+receives only metadata with explicit separate private consent.
+
+DaAT_Diag remains the specialized DaaT verifier: its signed owner claims, trust
+anchors, positive and negative fixtures, expiry and exact revisions cannot be
+replaced by this catalogue's static checksum observations. No new trust anchor,
+release permission, Git operation or Pages publication is created here.

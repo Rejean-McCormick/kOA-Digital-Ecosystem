@@ -103,3 +103,10 @@ See [owner handoffs and negative gates](multilingual/chains.md). These are docum
 ## Katalyse — 2026-11-30 coordination supplement
 
 Katalyse context and return interfaces are proposed, not adopted profiles. Reuse existing owner contracts first. [C0 return loop](katalyse/README.md).
+
+## A11 catalogue of owner references (candidate)
+
+The machine-readable [central contract catalogue](../../inventory/contract-registry.v1.json)
+indexes observed owner references without relocating or duplicating normative schemas.
+See [catalogue governance](../../inventory/CONTRACT_REGISTRY_A11.md). Historical
+qualifications above retain their original scope; A11 does not re-certify them.
