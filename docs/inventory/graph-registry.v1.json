@@ -4,20 +4,7 @@
   "owner_repository": "Rejean-McCormick/kOA-Digital-Ecosystem",
   "reference_inventory": "docs/inventory/repositories.json",
   "reference_count": 55,
-  "additional_repositories": [
-    {
-      "github_repo": "Rejean-McCormick/Kolor",
-      "admission": "discovered_not_admitted",
-      "evidence_state": "github_repository_observed",
-      "role": "not_yet_mapped"
-    },
-    {
-      "github_repo": "Rejean-McCormick/Karacter",
-      "admission": "discovered_not_admitted",
-      "evidence_state": "github_repository_observed",
-      "role": "not_yet_mapped"
-    }
-  ],
+  "additional_repositories": [],
   "systems": [
     {
       "id": "konnaxion",

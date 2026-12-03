@@ -1,64 +1,28 @@
-# A12 — Découverte contractuelle / Contract discovery
+# A12 — Contract discovery and owner review
 
-**Autorité** : C0 coordonne le registre, IK possède les protocoles transversaux
-internes, Daat les protocoles d’intégration externe, les propriétaires métier
-et plateforme leurs propres contrats. ADR-0010 reste applicable. Aucun transfert
-d’autorité ni changement de version produit. Les 33 entrées A11 restent intactes.
+C0 coordinates the catalogue. IK owns internal cross-product protocols; Daat external integration protocols; domain and platform owners retain their contracts. ADR-0010 still applies. The initial 33 A11 entries remain intact.
 
-## Déclaration propriétaire
+An owner can provide `contracts/contract-catalog.v1.json` in a registered checkout. Format `koa.owner-contract-catalog.v1` and fallback `contracts/contract-catalog.a11.json` remain supported. The [schema](owner-contract-catalog.v1.schema.json) describes shape; actual files, exact SHA-256, safe paths, copy relations and pin manifests, collisions and authorities require verification too. Unknown version is `null`. The [policy](contract-discovery-policy.v1.json) recognizes UCKK as a logical participant rather than a Git repository. Other identities remain open to review.
 
-Un propriétaire peut fournir `contracts/contract-catalog.v1.json` dans son
-checkout enregistré. Le format A11 `koa.owner-contract-catalog.v1` reste
-compatible; `contracts/contract-catalog.a11.json` est le repli existant. Le fichier
-`owner-contract-catalog.v1.schema.json` documente la forme commune. Les fichiers
-réels, SHA-256 exacts, relations de copie et manifeste de pin, chemins sûrs,
-collisions et autorités doivent aussi être vérifiés par kOADiag; le schéma JSON
-seul ne suffit pas. Une version inconnue est `null`. Aucun identifiant externe
-n'est automatiquement associé à un dépôt. C0 `contract-discovery-policy.v1.json`
-définit les autorités de protocole et identifie UCKK comme participant logique,
-non comme un dépôt Git unique. Les autres identités restent ouvertes à revue.
+## Review workflow
 
-## Revue C0
+1. In kOADiag A14 select Contracts, load the correct root and use discovery's explicit Observe repositories action. Review coverage, candidates and declarations.
+2. Discovered files are not authority evidence. Verified conflict-free owner declarations may produce `NEW_REVIEW` or `CHANGE_REVIEW`. Removal is review, never automatic deletion.
+3. Select proposal rows and prepare the private C0 proposal. It binds the base catalogue and policy SHA-256, selected IDs and candidate registry. Source bytes/proposals are rechecked; stale input is refused.
+4. Owner and C0 review authority, versions, consumer obligations and positive/negative native evidence before adoption. Preserve prior revisions, historical decisions and existing copy obligations. A12 does not write the canonical registry, commit or release.
 
-1. Dans kOADiag, Contrats C0 → Découverte et matrice A12. Observer tous les dépôts
-   enregistrés, examiner la couverture, les fichiers candidats et les déclarations.
-2. Les fichiers découverts ne constituent pas une preuve d’autorité. Seuls les
-   exports propriétaires déclarés, vérifiés et sans conflit génèrent NEW_REVIEW
-   ou CHANGE_REVIEW. Un retrait est toujours une revue, jamais une suppression.
-3. Sélectionner les lignes à revoir puis Préparer proposition C0 (sélection).
-   La proposition privée inclut le SHA-256 de base C0, le SHA-256 de politique,
-   les identifiants choisis et le registre candidat. Les octets et propositions
-   sont relus; si la source a changé, l'opération est refusée.
-4. Le propriétaire et C0 doivent revoir l’autorité, le versionnement, les
-   obligations et preuves positives/négatives avant adoption. A12 ne modifie
-   pas automatiquement `contract-registry.v1.json`. Conserver les révisions et
-   décisions historiques. Le dossier ne constitue pas un commit ni une release.
+## Matrix, limits and evidence
 
-## Matrice et couverture
+Roles OWNER/SOURCE/TARGET/COPY represent existing C0 references, distinct from dependency edges. `INDEXED` is not adoption or deployment. Exact historic flow matching requires the declared pair and profile name/version; pair-only matches are suggestions. Rejected flows remain rejected. Unknown endpoints remain unknown.
 
-La matrice représente les rôles OWNER/SOURCE/TARGET/COPY des références C0
-existantes, par famille et version, distincts des dépendances logicielles. Un
-profil INDEXED ne prouve pas le déploiement ou l’adoption. Les propositions
-non adoptées sont affichées séparément. Un rapprochement historique exact
-exige la paire déclarée et le nom/version du profil; une paire seule n'est
-qu'une suggestion. Les flux rejetés ne sont pas réactivés. UCKK reste logique,
-les liens non résolus restent inconnus. Les décisions historiques ne changent pas.
+Discovery is bounded to descriptor names (JSON Schema, OpenAPI, AsyncAPI, profiles, protobuf/Avro and contract manifests). Only explicit JSON version fields are read; other formats are not assigned invented versions. Technical, archive, backup, test, example and nested-repository paths are excluded. Limits remain visible. No network crawl or owner execution. Candidate files are never presumed canonical.
 
-La recherche est bornée à des noms de descripteurs (JSON Schema, OpenAPI,
-AsyncAPI, profils, protobuf/Avro et manifestes contractuels). Les versions sont
-lues uniquement dans des champs explicites de JSON; YAML et autres formats
-restent sans version déduite. Les répertoires techniques, sauvegardes, archives,
-tests, exemples et dépôts imbriqués sont écartés; limites et lacunes restent
-visibles. Aucun crawl réseau, aucune exécution de code propriétaire. Les
-fichiers candidats ne sont jamais présumés canoniques.
+Private dossiers and generic AI mandates enumerate sources, hashes and native proof requests. They do not authenticate signed DaAT_Diag or other specialist evidence; trust anchors and attestation import are separate work. A7 and owner diagnostics remain independent. A12 metadata handoff requires separate private consent from A9/A11; no contract bodies, mandates, Git or public Pages writes. Coverage remains PARTIAL, qualification NOT_EVALUATED. See [current companion workflow](KOADIAG_OPERATIONS.md).
 
-## Preuves et observatoire
+## A16 consolidation (consumer workflow)
 
-Le dossier et les mandats IA génériques restent privés dans kOADiag. Ils
-énumèrent les sources, empreintes et demandes de tests natifs. Ils ne valident
-pas les preuves signées de DaAT_Diag ni d’autres diagnostics spécialisés:
-l’authentification, les ancrages de confiance et l’import d’attestations restent
-un chantier séparé. A7 et les diagnostics propriétaires restent inchangés.
-Le transfert A12 nécessite un consentement distinct A9/A11; seules les
-métadonnées passent à l’observatoire local. Aucun contenu de contrat, mandat,
-publication Pages ou modification Git. Couverture PARTIAL, NOT_EVALUATED.
+The diagnostic groups observations by raw SHA-256 and retains all paths, potential baseline references and coverage gaps. Identical bytes do not establish ownership, copy direction or compatibility. The owner review campaign is private, dated and requires confirmation; it does not change the canonical registry or historical decisions. Owner returns must use native authority, the existing catalogue schema and exact current proof; no new adoption is implied.
+
+A17 consumes A16 owner campaign packets and stores signed returns in kOADiag for independent local review. No automatic adoption or change to this policy, catalogue, historical decisions or Audit projection. See [current companion operations](KOADIAG_OPERATIONS.md).
+
+A18 adds an explicit qualification-readiness assessment of current versions, contract references, directed flows and owner-context-bound signed returns. READY_FOR_E2E is a blue readiness state, not independent E2E or compatibility. A separately confirmed minimal Audit projection remains private. C0 catalogue and authority policy are unchanged. See [qualification readiness guide](https://github.com/Rejean-McCormick/kOADiag/blob/main/docs/en/QUALIFICATION_READINESS.md).

@@ -4,6 +4,10 @@
 
 # kOA Digital Ecosystem — Agent / contributor guidance
 
+## A19.2 stabilization and AI pilot policy
+
+Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. The operator explicitly deferred the two old Daat flows in kOADiag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](docs/inventory/KOADIAG_OPERATIONS.md) for the current scope and kOADiag runbook. No automatic qualification, publication or Git operations.
+
 <!-- kOA-multilingual-resume-20261128:begin -->
 ## Multilingual production — resume first (2026-11-28)
 

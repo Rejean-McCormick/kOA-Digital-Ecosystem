@@ -184,3 +184,7 @@ Katalyse is a stable-core appendix to Keen Konnect; see the dated C0 coordinatio
 ## Klinik — medical-domain application (2026-12-02)
 
 [Klinik](https://github.com/Rejean-McCormick/Klinik) replaces the former medical-domain application in the active 55-owner inventory. It is designed for cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization. Kristal Pathologie belongs to the public Kristal collection and is an intended read-only reference. See the [Klinik wiki](https://github.com/Rejean-McCormick/Klinik/wiki) and [repository transition](docs/inventory/KLINIK_TRANSITION.md). Integration and clinical qualification remain pending.
+
+## Current kOADiag companion workflow
+
+See [kOADiag operations (6.0.3/A14–A15)](docs/inventory/KOADIAG_OPERATIONS.md) for the current local-first alignment and contract discovery workflow. The owner registry and qualification boundaries remain unchanged.

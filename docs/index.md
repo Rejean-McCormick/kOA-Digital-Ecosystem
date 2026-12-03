@@ -71,3 +71,8 @@ The pinned Kristal v6 projection above remains the **frozen historical lane**. F
 ## Newer Kristal v10 alignment and Konstellation fleet navigation
 
 The [v10 alignment pages](2-Technical-Reference/40-integration/kristal-v10-alignment/README.md) document owner responsibilities, current snapshot gaps, the proposed My Kristals navigation, and nonpublication gates. The historical v6 baseline above remains unchanged by design.
+
+## Current diagnostics navigation
+
+- [kOADiag companion operations](inventory/KOADIAG_OPERATIONS.md)
+- [Contract catalogue](inventory/CONTRACT_REGISTRY_A11.md) and [owner discovery/review](inventory/CONTRACT_DISCOVERY_A12.md)

@@ -5,6 +5,10 @@
 <!-- kOA Doc Server · Docs IA · lot 01 · source datée, non-certifiante -->
 # Documentation IA — kOA Digital Ecosystem (coordination C0)
 
+## A19.2 stabilization and AI pilot policy
+
+Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. The operator explicitly deferred the two old Daat flows in kOADiag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current scope and kOADiag runbook. No automatic qualification, publication or Git operations.
+
 > **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](../2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
 
@@ -61,3 +65,7 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 ## Multilingual work context (2026-11-26)
 
 Start with [C0 multilingual coordination](../../docs/2-Technical-Reference/40-integration/multilingual/README.md). Use the owner exact contract and source evidence before changing code. Scope counts are not language certification.
+
+## kOADiag current companion context
+
+For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.

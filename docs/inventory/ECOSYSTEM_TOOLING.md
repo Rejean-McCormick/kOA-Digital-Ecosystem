@@ -7,7 +7,7 @@ This page groups the **documentation and observability hinge repositories** used
 | Tool | Observed local root | What it helps explain | Current evidence |
 |---|---|---|---|
 | **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)** | `C:\mycode\DocServer\kOA-Doc-Server` (Git checkout); `C:\mycode\DocServer\kOA-Doc-Server-1.3.0` (installed app) | Cross-repository document navigation, AI documentation, RepoSurveyor profiles, wiki reading and provenance-aware ZIP export | GitHub repository identity verified; local checkout marker reported; **local `origin` and current HEAD not independently checked** |
-| **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** | `C:\mycode\kOA_Digital_Ecosystem\kOADiag` (Git checkout) | Passive cross-repository boundary checks, C0 service ports, IK contracts, traces and scoped E2E evidence | GitHub repository identity verified; v5.7.0 source snapshot; **local `origin` and current HEAD not independently checked** |
+| **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** | `C:\mycode\kOA_Digital_Ecosystem\kOADiag` (Git checkout) | Passive cross-repository boundary checks, C0 service ports, IK contracts, traces and scoped E2E evidence | GitHub repository identity verified; 6.0.3/A14 source snapshot (2026-12-02); **local `origin` and current HEAD not independently checked** |
 | **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)** · [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/) | `C:\mycode\kOA-Digital-Ecosystem-GitHub-Audit\kOA-D-E-GitHub-Audit` (operator-reported working root) | Local static observations, remote read-only GitHub observation and explicitly authorized aggregate publication | [2026-11-28 operating evidence](GITHUB_AUDIT.md); local `origin` and exact HEAD not independently checked |
 
 The GitHub hyperlinks above resolve to verified repository identities. The Windows paths and `.git` markers were reported by the user, not independently inspected; neither local `origin` nor exact HEAD is verified. A repository link is **not** GitSink authorization or evidence of live integration. None of these tools is a source of canonical product state.
@@ -56,3 +56,7 @@ The Doc Server and kOADiag GitHub identities were checked on 2026-11-22. GitHub 
 ## Domain diagnostics — Kristal (2026-12-01)
 
 [KristalDiag](https://github.com/Rejean-McCormick/KristalDiag) is the existing independent Kristal conformity examiner (C1), not another cross-cutting companion. The historical LevelUpDiag-Kristal 0.6.0 harness was consolidated into KristalDiag from v7. The separate local LevelUpDiag-Kristal-Navigation observes collection integrity and the Light reader without C1 authority. See the [diagnostic lifecycle and authority note](KRISTAL_DIAGNOSTICS.md) and the [documentary source registry](documentary-sources.v1.json). kOADiag remains a cross-repository observation tool; none of these observations grants publication or activation.
+
+## Current kOADiag workflow
+
+See [kOADiag operations and contract discovery](KOADIAG_OPERATIONS.md). A9–A14 private alignment/contract projections are distinct from public Audit observation. The central catalogue and owner boundaries remain unchanged.

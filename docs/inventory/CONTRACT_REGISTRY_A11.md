@@ -46,3 +46,7 @@ release permission, Git operation or Pages publication is created here.
 See [A12 contract discovery and owner review](CONTRACT_DISCOVERY_A12.md).
 A12 scans for candidates, verifies owner declarations and produces private
 registry proposals; the A11 baseline remains unchanged until explicit review.
+
+## Current operator route
+
+Use the [A14/A15 companion guide](KOADIAG_OPERATIONS.md) for direct Contracts, Mandates, Matrices and Private reports navigation. This does not change registry bytes or qualification.
