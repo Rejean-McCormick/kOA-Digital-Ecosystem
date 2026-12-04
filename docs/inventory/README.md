@@ -21,7 +21,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 
 The [Ekole ownership map](../1-Overview/Components-Skope-and-Ekole.md#ekole) links Ekole Core to its two independent content repositories. The November 12 registration records a user-reported local Git marker for Ekole-Quebec. Its GitHub identity was checked separately.
 
-[Atelier Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images) is registered under its GitHub name, `Ekole-Atelier-Images`. The documented Windows installation is `C:\mycode\Ekole\Atelier-Images`. GitHub identity was checked separately. The local `origin` and an exact source revision remain unverified.
+[Iconik](https://github.com/Rejean-McCormick/Iconik) is the independent visual asset studio. Its local checkout and recorded identity status are maintained in the canonical inventory. See the [Iconik integration reference](../2-Technical-Reference/40-integration/iconik/index.md) for asset ownership, interfaces and qualification limits.
 
 **[LattiK](https://github.com/Rejean-McCormick/LattiK) (30 November 2026):** registered as an additional owner repository with its [Wiki](https://github.com/Rejean-McCormick/LattiK/wiki). GitHub identity checked; local Git origin, revision and Wiki remote remain unverified. See [LattiK coordination](../2-Technical-Reference/40-integration/lattik/README.md). The 55-role baseline and historical evidence remain unchanged.
 

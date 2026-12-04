@@ -20,9 +20,8 @@ The central ZIP's README, tests and scripts referenced `docs/target/` but the ZI
 
 The original 53-entry ledger remains the November 9 baseline. The portfolio adds Ekole-Quebec with a separate README fingerprint from the November 12 archive. The GitHub identity and the reported Windows checkout are recorded separately from the archive evidence.
 
-## Atelier Images repository identity (2026-11-12)
+## Visual asset studio evidence
 
-[Ekole-Atelier-Images](https://github.com/Rejean-McCormick/Ekole-Atelier-Images) was verified as a GitHub repository. The supplied snapshots contain no owner source for this project. The [creative-assets role](functional-chains/chains/FC-21-creative-assets.md) reflects the documented project workflow. Exact source and cross-owner verification remain open.
 
 ## Source classes and limits
 
@@ -35,3 +34,5 @@ The original 53-entry ledger remains the November 9 baseline. The portfolio adds
 | Measured host receipt | Exact target environment reached a reported state | Universal production maturity |
 
 The final functional architecture is summarized in [its index](functional-chains/README.md). Historical dated versions of contract material remain preserved under `docs/2-Technical-Reference/40-integration/` and are not silently reclassified as final standard.
+
+Iconik has no exact owner README evidence pointer in the target portfolio; the independently recorded Iconik snapshot and identity status remain separate from runtime qualification.

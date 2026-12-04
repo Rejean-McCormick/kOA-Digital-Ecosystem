@@ -1,10 +1,10 @@
 {
   "format": "koa.public-architecture.v1",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "classification": "PUBLIC_DESIGN_METADATA_ONLY",
   "status": "TARGET_DESIGN_NOT_DEPLOYMENT_EVIDENCE",
   "source": "kOA-Digital-Ecosystem/docs/target",
-  "source_sha256": "a998c76783605c317785a05efdf1aa0f0cc2c5a923233121c234d4ce7d655c4b",
+  "source_sha256": "4c5f0ec700fb3a1f3c4cb51a682a70e2766cd73b941ac58fe7f30f743893475c",
   "scope": {
     "chain_count": 24,
     "repository_count": 55,
@@ -174,7 +174,7 @@
     {
       "id": "FC-21",
       "title": "Licensed characters, palettes and educational media",
-      "owners": "Karacter / Kolor / Ekole-Atelier-Images / UCKK-Assets",
+      "owners": "Karacter / Kolor / Iconik / UCKK-Assets",
       "outcome": "Versioned attributable media with reviewed rights and optional content-pack reference",
       "source_path": "docs/target/functional-chains/chains/FC-21-creative-assets.md",
       "state": "target_design_not_qualified"
@@ -231,11 +231,6 @@
       "role": "Curriculum-neutral learning engine and student/teacher experience; institution and Moodle data stay separate."
     },
     {
-      "repository": "Rejean-McCormick/Ekole-Atelier-Images",
-      "family": "creative_tooling",
-      "role": "Educational illustration studio for prompt and palette preparation, batch generation, review, and export of media for Ekole content packs."
-    },
-    {
       "repository": "Rejean-McCormick/Ekole-Pastorale",
       "family": "education",
       "role": "Independent pastoral content pack and learning material consumed by the neutral Ekole engine."
@@ -254,6 +249,11 @@
       "repository": "Rejean-McCormick/HomePage-initkoa.org",
       "family": "public_presence",
       "role": "Public initiative website and editorial discovery routes; no normative authority over product software."
+    },
+    {
+      "repository": "Rejean-McCormick/Iconik",
+      "family": "creative_tooling",
+      "role": "Independent visual asset studio for project concept catalogs, art direction, editable compositions, image import and generation, review, approval and derived WebP exports; supports Konstellation, Ekole and generic Encyk workflows without owning canonical data or publication authority."
     },
     {
       "repository": "Rejean-McCormick/initkoa-docs",

@@ -50,7 +50,7 @@ class TargetArchitectureTests(unittest.TestCase):
     def test_sources_absent_are_explicit(self):
         missing = {r['repository'].split('/')[-1] for r in self.target['repositories']
                    if r['evidence'] == 'source_absent'}
-        self.assertEqual(missing, {'Ekole-Atelier-Images'})
+        self.assertEqual(missing, {'Iconik'})
         for r in self.target['repositories']:
             if r['evidence'] == 'source_absent':
                 self.assertIsNone(r['source_member'])

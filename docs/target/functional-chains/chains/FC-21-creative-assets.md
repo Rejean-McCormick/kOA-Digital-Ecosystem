@@ -6,7 +6,7 @@
 
 ## Functional promise
 
-**Owner(s):** Karacter / Kolor / Ekole-Atelier-Images / UCKK-Assets.
+**Owner(s):** Karacter / Kolor / Iconik / UCKK-Assets.
 
 **Initiator:** An author creates fictional narrative or visual assets for approved educational reuse.
 
@@ -24,7 +24,7 @@
 
 ## Interfaces and authority gates
 
-Atelier Images prepares prompts and palettes, runs image batches, and lets authors compare and approve outputs. Exported images are candidates for inclusion in an Ekole content pack. The receiving pack owner decides which images become course assets and records their provenance and usage rights. The workflow is documented from project history. A versioned handoff and exact source revision remain unverified.
+Iconik is the independent visual asset owner; see the current integration reference for evidence and limits.
 
 **Target boundary references:** TBD; no adopted cross-studio API. These identify candidate or scoped adopted contracts; they do not certify complete multi-owner deployment. Producer disclosure and receiving-owner admission are separate decisions.
 
@@ -44,7 +44,7 @@ To qualify the full chain, pin both producer and consumer revisions and execute 
 
 ## Required code and contract alignment
 
-Agree creative manifest and safe content-pack import with Kontexte/Ekole owners. For Atelier Images, verify export and import against pinned revisions and check that drafts require review before admission.
+Agree creative manifest and safe content-pack import with Kontexte/Ekole owners. For Iconik, verify export and import against pinned revisions and check that drafts require review before admission.
 
 ## Source anchors and verification boundary
 

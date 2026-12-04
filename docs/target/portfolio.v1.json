@@ -2,7 +2,7 @@
   "format": "koa.target-portfolio.v1",
   "intent": "final_system_design_non_normative_coordination",
   "inventory": "docs/inventory/repositories.json",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_bundle": "SmartDump_20261109_113255(2).zip",
   "code_snapshot_ledger": "docs/inventory/code-snapshots-53.v1.json",
   "repositories": [
@@ -52,15 +52,6 @@
       "target_state": "design_intent_not_a_deployment_claim"
     },
     {
-      "repository": "Rejean-McCormick/Ekole-Atelier-Images",
-      "family": "creative_tooling",
-      "target_role": "Educational illustration studio for prompt and palette preparation, batch generation, review, and export of media for Ekole content packs.",
-      "source_member": null,
-      "source_sha256": null,
-      "evidence": "source_absent",
-      "target_state": "design_intent_not_a_deployment_claim"
-    },
-    {
       "repository": "Rejean-McCormick/Ekole-Pastorale",
       "family": "education",
       "target_role": "Independent pastoral content pack and learning material consumed by the neutral Ekole engine.",
@@ -94,6 +85,15 @@
       "source_member": "SmartDump_20261109_113255(2).zip::SmartDump_20261109_113255/HomePage_Code_snapshot.zip::package.json",
       "source_sha256": "36aeeeb43404fc15de67ab602e4914b7e655a88321040241e26988375731586c",
       "evidence": "owner_snapshot",
+      "target_state": "design_intent_not_a_deployment_claim"
+    },
+    {
+      "repository": "Rejean-McCormick/Iconik",
+      "family": "creative_tooling",
+      "target_role": "Independent visual asset studio for project concept catalogs, art direction, editable compositions, image import and generation, review, approval and derived WebP exports; supports Konstellation, Ekole and generic Encyk workflows without owning canonical data or publication authority.",
+      "source_member": null,
+      "source_sha256": null,
+      "evidence": "source_absent",
       "target_state": "design_intent_not_a_deployment_claim"
     },
     {

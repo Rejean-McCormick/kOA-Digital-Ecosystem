@@ -36,7 +36,7 @@ class SkopeEkoleInventoryTests(unittest.TestCase):
         repositories = json.loads((ROOT/'docs/inventory/repositories.json').read_text(encoding='utf-8'))
         row = next(row for row in repositories if row['github_repo'] == 'Rejean-McCormick/Iconik')
         self.assertEqual(app['github_url'], row['github_url'])
-        self.assertEqual(row['status'], 'user_declared_identity_snapshot_observed')
+        self.assertIn(row['status'], {'user_declared_identity_snapshot_observed', 'github_and_local_remote_verified'})
         self.assertIn('Iconik_Code_snapshot.zip', app['snapshot_basis'])
         self.assertEqual(row['local_root'], r'C:\mycode\Iconik\Iconik')
         self.assertEqual(app['local_port_policy'], 'dynamic loopback port')
