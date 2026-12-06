@@ -7,7 +7,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 - [`GRAPH_FOCUS.md`](GRAPH_FOCUS.md) — guide to focused graph views.
 - [`graph-focus.v1.json`](graph-focus.v1.json) — typed focused paths, branches, contracts, documentary evidence, and maturity levels (separate from application qualification).
 - [`repositories.json`](repositories.json) — **Canonical machine-readable inventory**, 55 registered repositories.
-- [`additional-repositories.v1.json`](additional-repositories.v1.json) — registered additional owner repositories and associated wiki checkouts (Kin-City, Katalyse and LattiK); shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
+- [`additional-repositories.v1.json`](additional-repositories.v1.json) — registered additional owner repositories and associated wiki checkouts (Kin-City, Katalyse, LattiK and kOA-UI_Design-Definition); shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
 - [**Key ecosystem repositories and tooling**](ECOSYSTEM_TOOLING.md) and [`companion-tools.v1.json`](companion-tools.v1.json) — verified GitHub links for **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)**, declared local checkouts, and their hinge roles. These companion tools do not change the 55-entry canonical inventory.
 - [**GitHub Audit operations and evidence**](GITHUB_AUDIT.md) — [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/), local scan and weekly GitHub observation.
 - [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json) — SHA-256 ledger for 53 offline code archives, with audit status `NOT_EVALUATED`.
@@ -80,3 +80,7 @@ The [diagnostic lifecycle and authority note](KRISTAL_DIAGNOSTICS.md) corrects t
 ## Klinik — active medical-domain owner (2026-12-02)
 
 [Klinik](https://github.com/Rejean-McCormick/Klinik) and its [wiki](https://github.com/Rejean-McCormick/Klinik/wiki) replace the former medical application in the 55-entry canonical register. See the [transition and authority note](KLINIK_TRANSITION.md). Historical ledgers and the separate legacy engineering verifier retain their original identities.
+
+## kOA UI Design Definition — 2026-12-05
+
+[kOA-UI_Design-Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition) is registered as an additional owner repository for the shared UI design language, centralized appearance and technology registries, and cross-framework integration guidance. Its public GitHub identity was confirmed on 2026-12-05. The reported repository root is `C:\mycode\kOA_Digital_Ecosystem\kOA-UI_Design-Definition`; the reported [Wiki](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition/wiki) root is `C:\mycode\kOA_Digital_Ecosystem\kOA-UI_Design-Definition.wiki`. Local Git origins, revisions and the Wiki remote remain unverified. The 55-role canonical baseline, historical evidence and GitSink enrollment remain unchanged. Registration does not establish application conformance, architectural admission or publication authorization.

@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-05",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification.",
   "repositories": [
     {
@@ -51,6 +51,21 @@
         "local_home": "C:\\mycode\\Kristal\\LattiK.wiki\\Home.md",
         "github_url": "https://github.com/Rejean-McCormick/LattiK/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/LattiK.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-UI_Design-Definition",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-UI_Design-Definition",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-UI_Design-Definition",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-05",
+      "role": "Framework-independent UI design definition, centralized appearance and technology registries, and integration guidance for kOA interfaces",
+      "wiki": {
+        "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-UI_Design-Definition.wiki",
+        "github_url": "https://github.com/Rejean-McCormick/kOA-UI_Design-Definition/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-UI_Design-Definition.wiki.git",
         "status": "user_reported_path_remote_unverified"
       }
     }

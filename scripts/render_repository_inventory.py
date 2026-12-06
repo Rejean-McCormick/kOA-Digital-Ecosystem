@@ -55,7 +55,7 @@ def render(root: Path = ROOT) -> str:
             '', '## Additional registered repositories and wiki checkouts', '',
             'These identities are recorded separately from the current 55-role target baseline; no GitSink enrollment or architectural admission follows.', '',
             'Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).', '',
-            '| Repository | Reported local checkout root | Wiki / reported local home | Verification |',
+            '| Repository | Reported local checkout root | Wiki / reported local path | Verification |',
             '|---|---|---|---|',
         ]
         for row in sorted(additional, key=lambda x: x['github_repo'].lower()):
@@ -64,7 +64,7 @@ def render(root: Path = ROOT) -> str:
                 raise ValueError('Duplicate repository identity across inventories: ' + row['github_repo'])
             seen.add(key)
             wiki = row.get('wiki')
-            wiki_cell = f'[{row["github_repo"].split("/")[-1]}.wiki]({wiki["github_url"]}) · `{wiki["local_home"]}`' if wiki else '—'
+            wiki_cell = f'[{row["github_repo"].split("/")[-1]}.wiki]({wiki["github_url"]}) · `{wiki.get("local_home") or wiki["local_root"]}`' if wiki else '—'
             status = f'`{row["status"]}`' + (f'; wiki: `{wiki["status"]}`' if wiki else '')
             lines.append(f'| [{row["github_repo"].split("/")[-1]}]({row["github_url"]}) | `{row["local_root"]}` | {wiki_cell} | {status} |')
     lines += [
