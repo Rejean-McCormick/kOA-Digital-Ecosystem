@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "profile": "ecosystem",
+  "authority": "Rejean-McCormick/kOA-UI_Design-Definition",
+  "selectedDesign": "Facet",
+  "selectedVisualVersion": "0.8.0",
+  "designPackage": "0.9.1",
+  "designRevision": null,
+  "activation": "staging-only",
+  "publication": {
+    "enabled": false,
+    "mode": "pending-visibility-and-pages-review"
+  }
+}

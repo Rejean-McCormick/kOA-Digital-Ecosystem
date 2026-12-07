@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification.",
   "repositories": [
     {
@@ -66,6 +66,23 @@
         "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-UI_Design-Definition.wiki",
         "github_url": "https://github.com/Rejean-McCormick/kOA-UI_Design-Definition/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/kOA-UI_Design-Definition.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/Khorus",
+      "github_url": "https://github.com/Rejean-McCormick/Khorus",
+      "local_root": "C:\\mycode\\Ekole\\Khorus\\Khorus",
+      "local_git_marker": "C:\\mycode\\Ekole\\Khorus\\Khorus\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-06",
+      "role": "Independent local-first singing coach and vocal pitch analysis application",
+      "wiki": {
+        "local_root": "C:\\mycode\\Ekole\\Khorus\\Khorus.wiki",
+        "local_home": "C:\\mycode\\Ekole\\Khorus\\Khorus.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/Khorus/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Khorus.wiki.git",
         "status": "user_reported_path_remote_unverified"
       }
     }

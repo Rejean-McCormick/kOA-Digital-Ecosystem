@@ -188,3 +188,7 @@ Katalyse is a stable-core appendix to Keen Konnect; see the dated C0 coordinatio
 ## Current kOADiag companion workflow
 
 See [kOADiag operations (6.0.3/A14–A15)](docs/inventory/KOADIAG_OPERATIONS.md) for the current local-first alignment and contract discovery workflow. The owner registry and qualification boundaries remain unchanged.
+
+## Shared presentation authority
+
+[Facet design authority and adoption boundary](docs/inventory/FACET_DESIGN_AUTHORITY.md) · [Central Design Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition).
