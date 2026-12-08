@@ -9,6 +9,8 @@
 | [Kamel](https://github.com/Rejean-McCormick/Kamel) | User-declared identity; December 8 source snapshot. GitHub lookup returned 404; visibility, remote revision and local origin unverified. |
 | [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) / [Wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki) | Public repository identity verified December 8; code publication and local origin not established. Wiki URL supplied by owner; wiki content not independently verified. Aligned local 0.1.0 archive is the documentation source. |
 
+The owner reports local Git markers `C:\mycode\Kamel\Kamel\.git` and `C:\mycode\Ekole\Inkuisite\.git` on December 8. Their parent directories are recorded as checkout roots for local source capture. This is a user-reported location, not an independent verification of either remote, HEAD, visibility or wiki checkout.
+
 Both identities are registered in the [additional repository inventory](../../../inventory/additional-repositories.v1.json). Keep the existing 55-owner / 24-chain / 26-boundary baseline until its portfolio, boundaries, chain coverage and generated views can be revised together. Registration does not enroll GitSink or confer release authority.
 
 ## Kamel — modular cards and decks

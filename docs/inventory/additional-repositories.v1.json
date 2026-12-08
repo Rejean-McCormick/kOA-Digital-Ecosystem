@@ -89,7 +89,8 @@
     {
       "github_repo": "Rejean-McCormick/Kamel",
       "github_url": "https://github.com/Rejean-McCormick/Kamel",
-      "local_root": "Unknown",
+      "local_root": "C:\\mycode\\Kamel\\Kamel",
+      "local_git_marker": "C:\\mycode\\Kamel\\Kamel\\.git",
       "scope": "UNKNOWN",
       "status": "user_declared_identity_snapshot_observed",
       "role": "Independent modular card, inventory, deck and pathway composition for human understanding and action"
@@ -97,7 +98,8 @@
     {
       "github_repo": "Rejean-McCormick/Inkuisite",
       "github_url": "https://github.com/Rejean-McCormick/Inkuisite",
-      "local_root": "Unknown",
+      "local_root": "C:\\mycode\\Ekole\\Inkuisite",
+      "local_git_marker": "C:\\mycode\\Ekole\\Inkuisite\\.git",
       "scope": "PUBLIC",
       "status": "github_verified_local_origin_unverified",
       "github_identity_verified_on": "2026-12-08",
