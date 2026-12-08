@@ -63,3 +63,7 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 ## kOADiag current companion context
 
 For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.
+
+## Additional application coordination (2026-12-08)
+
+Read the [Kamel and Inkuisite supplement](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md) before designing card/deck adoption or competency assessment handoffs. Preserve standalone Inkui, source/registry authority separation and multisource CertifiKation ingestion. Do not invent wire contracts or change the canonical owner baseline without coordinated review.

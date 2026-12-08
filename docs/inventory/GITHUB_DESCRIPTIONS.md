@@ -26,3 +26,12 @@ These descriptions are text proposals only. The exact GitHub repositories for th
 ## Klinik
 
 Klinik is a clinical reasoning platform designed to reduce diagnostic uncertainty through cumulative patient overlays, logical pruning, and probabilistic inference. Intended to consume Kristal Pathologie and use Konstellation to visualize the progressive narrowing of diagnostic possibilities.
+
+## Kamel and Inkuisite — proposed descriptions
+
+| Repository | Description |
+|---|---|
+| [Kamel](https://github.com/Rejean-McCormick/Kamel) | Independent modular card and deck composition system for understanding complex topics, roles, inventories and situations. Supports governed content, reusable modules, transparent assembly, rendering and traceable exports for human judgment and action. |
+| [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | Inkuisite (Inkui) is an independent competency examination engine within the kOA Digital Ecosystem. Originally designed for Ekole, it supports standalone use, exam authoring, grading, human review, and traceable results, with planned UCKK integration and interoperable result exchange with CertifiKation. |
+
+These are documentation proposals, not GitHub metadata updates.

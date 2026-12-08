@@ -192,3 +192,10 @@ See [kOADiag operations (6.0.3/A14–A15)](docs/inventory/KOADIAG_OPERATIONS.md)
 ## Shared presentation authority
 
 [Facet design authority and adoption boundary](docs/inventory/FACET_DESIGN_AUTHORITY.md) · [Central Design Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition).
+
+## Kamel and Inkuisite — ecosystem registration (2026-12-08)
+
+- **[Kamel](https://github.com/Rejean-McCormick/Kamel)** transforms complex subjects, roles, inventories and situations into manipulable cards and modular decks for understanding and human action. Its owner retains card, assembly, rendering and export contracts.
+- **[Inkuisite](https://github.com/Rejean-McCormick/Inkuisite)** ([Wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki)) is an independent competency examination engine originally designed for Ekole, intended for future UCKK integration and standalone use. In connected deployments, CertifiKation is the target registry for accepted results from Inkui and other producers.
+
+See the [C0 coordination supplement](docs/2-Technical-Reference/40-integration/kamel-inkuisite/README.md) and [additional repository inventory](docs/inventory/additional-repositories.v1.json). This records the owner-directed direction without changing the current 55-role target baseline, qualifying a runtime handoff or enrolling a repository in GitSink.

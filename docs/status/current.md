@@ -123,3 +123,7 @@ The earlier v6 table is a **frozen historical knowledge projection**, not a clai
 | Historical register | Kollection has legacy registry and UCKK stubs | Crosswalk before deprecation, no data deletion |
 
 Track the source facts and required receipts under the [C0 v10 readiness ledger](../2-Technical-Reference/40-integration/kristal-v10-alignment/readiness.md).
+
+## Additional owner registration — 2026-12-08
+
+[Kamel and Inkuisite](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md) are recorded separately from the 55-role target baseline. Kamel is snapshot-observed; Inkuisite has a verified repository identity and a documented local examination engine. Cross-owner adoption, result ingestion and deployment remain unqualified.

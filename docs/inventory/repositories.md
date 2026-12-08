@@ -74,6 +74,8 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 
 | Repository | Reported local checkout root | Wiki / reported local path | Verification |
 |---|---|---|---|
+| [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | `Unknown` | [Inkuisite.wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki) · `Unknown` | `github_verified_local_origin_unverified`; wiki: `user_supplied_url_remote_unverified` |
+| [Kamel](https://github.com/Rejean-McCormick/Kamel) | `Unknown` | — | `user_declared_identity_snapshot_observed` |
 | [Katalyse](https://github.com/Rejean-McCormick/Katalyse) | `C:\mycode\Katalyse\Katalyse` | [Katalyse.wiki](https://github.com/Rejean-McCormick/Katalyse/wiki) · `C:\mycode\Katalyse\Katalyse.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [Khorus](https://github.com/Rejean-McCormick/Khorus) | `C:\mycode\Ekole\Khorus\Khorus` | [Khorus.wiki](https://github.com/Rejean-McCormick/Khorus/wiki) · `C:\mycode\Ekole\Khorus\Khorus.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [Kin-City](https://github.com/Rejean-McCormick/Kin-City) | `C:\mycode\Kin_City\Kin-City` | [Kin-City.wiki](https://github.com/Rejean-McCormick/Kin-City/wiki) · `C:\mycode\Kin_City\Kin-City.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |

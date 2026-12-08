@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-08",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification.",
   "repositories": [
     {
@@ -84,6 +84,29 @@
         "github_url": "https://github.com/Rejean-McCormick/Khorus/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/Khorus.wiki.git",
         "status": "user_reported_path_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kamel",
+      "github_url": "https://github.com/Rejean-McCormick/Kamel",
+      "local_root": "Unknown",
+      "scope": "UNKNOWN",
+      "status": "user_declared_identity_snapshot_observed",
+      "role": "Independent modular card, inventory, deck and pathway composition for human understanding and action"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Inkuisite",
+      "github_url": "https://github.com/Rejean-McCormick/Inkuisite",
+      "local_root": "Unknown",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-08",
+      "role": "Independent competency examination engine, Ekole-first, future UCKK host and standalone use; authorized results to CertifiKation in connected deployments",
+      "wiki": {
+        "local_root": "Unknown",
+        "github_url": "https://github.com/Rejean-McCormick/Inkuisite/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Inkuisite.wiki.git",
+        "status": "user_supplied_url_remote_unverified"
       }
     }
   ]

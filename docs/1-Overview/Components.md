@@ -74,3 +74,12 @@ The internal priority remains the reviewed Konnaxion–Orgo IK roundtrip. Recomp
 A18 and A19 after any boundary decision; prior reports remain historical. The
 product version stays 6.0.3; neither an internal nor a global qualification is
 asserted.
+
+## Kamel and Inkuisite — additional applications
+
+| Application | Owns | Does not own |
+|---|---|---|
+| Kamel | Card definitions and editions, inventories, modular deck assembly, build/render/export | Kristal canonical knowledge, human decisions, receiving-owner admission |
+| Inkuisite | Competency examination instruments, grading, review, source results and feedback | Curriculum, official connected registry records, certification or EkoH reputation |
+
+See the [coordination supplement](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md). These are additional owner identities; no deployed interaction or target-baseline revision is asserted.
