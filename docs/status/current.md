@@ -127,3 +127,14 @@ Track the source facts and required receipts under the [C0 v10 readiness ledger]
 ## Additional owner registration — 2026-12-08
 
 [Kamel and Inkuisite](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md) are recorded separately from the 55-role target baseline. Kamel is snapshot-observed; Inkuisite has a verified repository identity and a documented local examination engine. Cross-owner adoption, result ingestion and deployment remain unqualified.
+
+## Katalyse — 2026-12-11
+
+Operator-reported FakePlant development return and native diagnostic: PASS.
+IK draft.1 profiles are documented, not activated. Cross-owner production
+qualification remains pending. See [Katalyse evidence and admission](../2-Technical-Reference/40-integration/katalyse/README.md).
+
+
+## FakePlant IK development roundtrip — 2026-12-11
+
+Operator report: PASS for intake, return, feedback, author review denial, tampered MAC rejection, exact replay and expired lane denial. The native diagnostic reads the historical packet/receipt structures, durable Katalyse records and live Konnaxion owner records. It does not reauthenticate destroyed ephemeral MAC keys or recreate proposals. No production activation, acceptance or independent qualification.

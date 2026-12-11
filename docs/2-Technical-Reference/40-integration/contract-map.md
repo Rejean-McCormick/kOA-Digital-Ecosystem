@@ -110,3 +110,11 @@ The machine-readable [central contract catalogue](../../inventory/contract-regis
 indexes observed owner references without relocating or duplicating normative schemas.
 See [catalogue governance](../../inventory/CONTRACT_REGISTRY_A11.md). Historical
 qualifications above retain their original scope; A11 does not re-certify them.
+
+### Katalyse — 2026-12-11 update
+
+The operator-mediated development roundtrip and native diagnostic passed.
+Three IK draft.1 profile contracts are indexed as inactive candidates in
+the existing contract registry, with exact owner-file fingerprints.
+See the dated [Katalyse coordination supplement](katalyse/README.md).
+Live owner adoption and independent qualification remain pending.
