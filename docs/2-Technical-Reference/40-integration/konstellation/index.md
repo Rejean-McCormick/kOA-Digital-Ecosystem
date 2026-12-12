@@ -25,3 +25,7 @@ Local reading does not require a new Interaction Kernel bus. HTTP connections ar
 ## Later C0 / v10 coordination
 
 The v6 reader-profile mapping above is a preserved **versioned integration view**. The later [v10 harmonization](../kristal-v10-alignment/README.md) separately describes Konstellation as a navigator of Kristal fleets and concepts, while Manager owns the real instance registry and publication/read-surface synchronization. Neither this view nor the v10 proposal verifies a live fleet integration.
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Owner-supplied KU1–KU9 private qualification evidence; no global contract adoption or public-release authorization. [Read the dated qualification record](../../../status/2026-12-11-knowledge-update-ku9.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->

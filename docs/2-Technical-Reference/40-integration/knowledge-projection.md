@@ -92,3 +92,7 @@ IK transport              ≠ participant state
 ## Note de coexistence — interface EncyK v2 et hébergement Kristal v10 (2026-10-08)
 
 The `Current contract set` above is the **frozen v6 knowledge projection** and its own historical EncyK handoff reference. EncyKlopedia 0.12.0 separately provides `encyk.source-evidence-handoff/2.0.0` to Médiathèque kOA. The latter interface targets `koa.source-catalog/2.0.0` and currently awaits a qualified receiving adapter; no drop-in compatibility with `encyklopedia.corpus-harvest-handoff/1.0.0` is asserted. The separate Kristal v10 GitHub read/sync/index path preserves v9 identity and requires independent qualification before public publication. See [C0](orchestration-c0/README.md).
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Owner-supplied KU1–KU9 private qualification evidence; no global contract adoption or public-release authorization. [Read the dated qualification record](../../status/2026-12-11-knowledge-update-ku9.md). This dated evidence supplement does not change the frozen v6 contract baseline.
+<!-- koa-knowledge-update-ku9-20261211:end -->

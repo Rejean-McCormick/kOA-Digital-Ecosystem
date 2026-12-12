@@ -42,3 +42,7 @@ Read `docs/2-Technical-Reference/40-integration/multilingual/README.md` and its 
 ## Katalyse — 2026-11-30 coordination supplement
 
 Preserve Keen Konnect as stable core; Katalyse is a recursive knowledge transformation appendix. Do not refactor the core or promote return candidates to owner outcomes. [C0 return loop](docs/2-Technical-Reference/40-integration/katalyse/README.md).
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Owner-supplied KU1–KU9 private qualification evidence; no global contract adoption or public-release authorization. [Read the dated qualification record](docs/status/2026-12-11-knowledge-update-ku9.md). Reuse qualified generations; do not rebuild or publish automatically. Owner contracts and existing normative instructions retain precedence.
+<!-- koa-knowledge-update-ku9-20261211:end -->

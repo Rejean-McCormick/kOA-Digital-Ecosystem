@@ -65,3 +65,7 @@ IK build/artifact         2.0.0 / 2.0.0
 ```
 
 See [knowledge-projection.md](../2-Technical-Reference/40-integration/knowledge-projection.md).
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **KU9 private qualification — 2026-12-11:** Owner-supplied KU1–KU9 private qualification evidence; no global contract adoption or public-release authorization. [Read the dated qualification record](../status/2026-12-11-knowledge-update-ku9.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->

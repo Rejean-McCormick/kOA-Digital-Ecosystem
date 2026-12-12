@@ -1,0 +1,366 @@
+{
+  "format": "koa.knowledge-update-documentary-evidence/1",
+  "date": "2026-12-11",
+  "status": "PRIVATE_KNOWLEDGE_FINAL_QUALIFICATION_READY",
+  "classification": "OWNER_SUPPLIED_LOCAL_EXECUTION_REPORTS",
+  "publication_authorized": false,
+  "public_release_qualified": false,
+  "canonical_mutation": false,
+  "reports": [
+    {
+      "archive": "KOA-KNOWLEDGE-RAPPORT-20261207-192757-bb20ea80.zip",
+      "member": "RAPPORT.json",
+      "sha256": "98e53c4358d9a655400b31766ddbf378117fc97c853e68ce9e977fcf8ed05139",
+      "format": "koa.knowledge-coverage/1",
+      "status": "REPORT_WITHOUT_STATUS_FIELD",
+      "stage": "KU1",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KNOWLEDGE-V2-RAPPORT-20261207-195543-72e8b82b.zip",
+      "member": "RAPPORT.json",
+      "sha256": "c1818b8703f5a8825d1ca7b35c89b5bf95ef7d51738dcb481dcd542f81c6eeeb",
+      "format": "koa.knowledge-native-audit/1",
+      "status": "REPORT_WITHOUT_STATUS_FIELD",
+      "stage": "KU2",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KNOWLEDGE-V3-RAPPORT-20261207-204421-f51d09d5.zip",
+      "member": "RAPPORT.json",
+      "sha256": "163eec0051f83c60c286930e35b6fd6a5b164e52c79e612664e53f5e0136a67a",
+      "format": "koa.knowledge-search-report/1",
+      "status": "REPORT_WITHOUT_STATUS_FIELD",
+      "stage": "KU3",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU4A-RAPPORT-20261208-092024-0f514bac.zip",
+      "member": "RAPPORT.json",
+      "sha256": "52e10e19cb87262f90364f3c8d60c147a7d61a0904a5a2e615fb9bb5a32aed0e",
+      "format": "koa.ku4-a/1",
+      "status": "QUALIFIED_FOR_PATCH",
+      "stage": "KU4A",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU4B-RAPPORT-20261208-104019-c85971c5.zip",
+      "member": "KOA-KU4B-RAPPORT-20261208-104019-c85971c5.json",
+      "sha256": "0eb036087e58560adccef485e5d37e1de0cb77b65163ebffcc5216b0f0d5afab",
+      "format": "koa.ku4b-report/1",
+      "status": "FULL_SCOPE_PROJECTIONS_READY",
+      "stage": "KU4B",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU4C-RAPPORT-20261208-113029-0a04985b.zip",
+      "member": "RAPPORT.json",
+      "sha256": "de42eee8e422a7a47b8750f083c5ec84ecff0d91cc4adb1eedd6e52543525e74",
+      "format": "koa.ku4c-report/1",
+      "status": "LEXICAL_PROJECTIONS_READY",
+      "stage": "KU4C",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU4D1-RAPPORT-20261208-142041-003071a0.zip",
+      "member": "RAPPORT.json",
+      "sha256": "dcfb80918594b7b825bd3a2901c3e38f4efc5374bc3d05ae3e7a2e6fa91e8d3a",
+      "format": "koa.ku4d1/1",
+      "status": "TARGETED_ACCESS_REPORT_READY",
+      "stage": "KU4D1",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU4D2-RAPPORT-20261208-160555-83705ad7.zip",
+      "member": "KOA-KU4D2-RAPPORT-20261208-160555-83705ad7.json",
+      "sha256": "f840e613462082baccab4e522746f68e10b321a5feca78f37300c7d39c7d8bc3",
+      "format": "koa.ku4d2/2",
+      "status": "KAIKKI_CANDIDATE_PROJECTIONS_READY_WITH_REJECTIONS",
+      "stage": "KU4D2",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU4D3-RAPPORT-20261208-172003-6337ba7d.zip",
+      "member": "KOA-KU4D3-RAPPORT-20261208-172003-6337ba7d.json",
+      "sha256": "2ce6538dabdb90e4b254555b04ca74853397e007b692e1837c7f08bb2e7b6bec",
+      "format": "koa.ku4d3/1",
+      "status": "KAIKKI_REVIEW_PROJECTIONS_READY",
+      "stage": "KU4D3",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU5A-RAPPORT-20261208-191150-a8e719ac.zip",
+      "member": "KOA-KU5A-RAPPORT-20261208-191150-a8e719ac.json",
+      "sha256": "9d91bb0c24fcf29ed124b0e18a0fd555eaadf6977da480ba39621e09320967d9",
+      "format": "koa.ku5a-report/1",
+      "status": "DIK_PRIVATE_LEXICAL_CONSULTATION_READY",
+      "stage": "KU5A",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU5B-RAPPORT-20261209-091438-d7bfef90.zip",
+      "member": "KOA-KU5B-RAPPORT-20261209-091438-d7bfef90.json",
+      "sha256": "e9dc8f7920c9f75b7051d41fe50bc4d430f08074cbffdf4790f930f4aa12229b",
+      "format": "koa.ku5b-report/1",
+      "status": "PRIVATE_KNOWLEDGE_COMPOSER_READY",
+      "stage": "KU5B",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU5C-RAPPORT-20261209-105018-f85571c2.zip",
+      "member": "KOA-KU5C-RAPPORT-20261209-105018-f85571c2.json",
+      "sha256": "a15355762fbe77517265543869745e42b3467a521a5586973ddb68cc4a3d3880",
+      "format": "koa.ku5c-report/1",
+      "status": "PRIVATE_CONTEXTUAL_IDENTITY_RESOLVER_READY",
+      "stage": "KU5C",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU5D-RAPPORT-20261209-124640-a7acdb12.zip",
+      "member": "KOA-KU5D-RAPPORT-20261209-124640-a7acdb12.json",
+      "sha256": "a850ec71ef13e2a8aaf42a8ad948f90c47c120bb65d6cd02bd6c1bbe2bea71b9",
+      "format": "koa.ku5d-report/1",
+      "status": "PRIVATE_ENRICHED_KNOWLEDGE_SEARCH_READY",
+      "stage": "KU5D",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU5E-RAPPORT-20261209-171530-db892f86.zip",
+      "member": "KOA-KU5E-RAPPORT-20261209-171530-db892f86.json",
+      "sha256": "0c99d3bb8365e8df5ba1bb6edf5cadac97b4f95aa3932e28319aa587a8475209",
+      "format": "koa.ku5e-report/1",
+      "status": "PRIVATE_KNOWLEDGE_GATEWAY_READY",
+      "stage": "KU5E",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU5F-RAPPORT-20261210-082526-9c69bf4e.zip",
+      "member": "KOA-KU5F-RAPPORT-20261210-082526-9c69bf4e.json",
+      "sha256": "9a96a5a5fddf086277da86bfdc46ebd7761e591ed29563850054e4d416b32e92",
+      "format": "koa.ku5f-report/1",
+      "status": "PRIVATE_READER_KNOWLEDGE_CONNECTION_READY",
+      "stage": "KU5F",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU6A-RAPPORT-20261210-120521-4d9ac2cf.zip",
+      "member": "KOA-KU6A-RAPPORT-20261210-120521-4d9ac2cf.json",
+      "sha256": "df47e87b358b8e5432d82ff652084101f489fd5f799c7a09ddcb16590c403fb3",
+      "format": "koa.ku6a-report/1",
+      "status": "PRIVATE_KNOWLEDGE_PRESENTATION_PLAN_READY",
+      "stage": "KU6A",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU6B-RAPPORT-20261210-125552-624736a6.zip",
+      "member": "KOA-KU6B-RAPPORT-20261210-125552-624736a6.json",
+      "sha256": "5f60411409dd9a7c893f116d7d067a4a44b822d24c2c9ab3d8b03c239e7093ae",
+      "format": "koa.ku6b-report/1",
+      "status": "PRIVATE_KNOWLEDGE_PRESENTATION_MODEL_READY",
+      "stage": "KU6B",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU6C-RAPPORT-20261210-130806-78527c93.zip",
+      "member": "KOA-KU6C-RAPPORT-20261210-130806-78527c93.json",
+      "sha256": "c263445d0ce4ff98ffacbe7216cc4ea4cd762b472e8cd643228c5fc565e9093b",
+      "format": "koa.ku6c-report/1",
+      "status": "PRIVATE_KNOWLEDGE_SOURCE_PRESENTATION_READY",
+      "stage": "KU6C",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU6D-RAPPORT-20261210-134818-edd48361.zip",
+      "member": "KOA-KU6D-RAPPORT-20261210-134818-edd48361.json",
+      "sha256": "0b0b20808751a467871aff1ecf9cd29fc067689429282c1334aa46b94b57e7bd",
+      "format": "koa.ku6d-report/1",
+      "status": "PRIVATE_KNOWLEDGE_LOCALIZATION_READY",
+      "stage": "KU6D",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU6E-RAPPORT-20261210-141813-7cf61731.zip",
+      "member": "KOA-KU6E-RAPPORT-20261210-141813-7cf61731.json",
+      "sha256": "148f6c193cd9040ede931ad60dee7c9af8a9ac5a15b2a01a2327853dfcc9d93f",
+      "format": "koa.ku6e-report/1",
+      "status": "PRIVATE_KNOWLEDGE_READER_PRESENTATION_READY",
+      "stage": "KU6E",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU6F-RAPPORT-20261210-153052-179c119a.zip",
+      "member": "KOA-KU6F-RAPPORT-20261210-153052-179c119a.json",
+      "sha256": "43d61d1f3122c241971167888eee8867eb3e588c78e26aea1b71dc0ee19fda6d",
+      "format": "koa.ku6f-report/1",
+      "status": "PRIVATE_KNOWLEDGE_BROWSER_QUALIFICATION_READY",
+      "stage": "KU6F",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU7A-RAPPORT-20261211-092735-5b59ae1b.zip",
+      "member": "KOA-KU7A-RAPPORT-20261211-092735-5b59ae1b.json",
+      "sha256": "ed8469d0cb291becfb7675d08914ec7d2154f125df356b38356f9f0bbf3fc0a1",
+      "format": "koa.ku7a-report/1",
+      "status": "PRIVATE_NATIVE_GRAPH_KNOWLEDGE_SYNC_READY",
+      "stage": "KU7A",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU7B-RAPPORT-20261211-121545-aba5965d.zip",
+      "member": "KOA-KU7B-RAPPORT-20261211-121545-aba5965d.json",
+      "sha256": "4661144a402f1addf0e328994b462e00d12986bb37baaf7ca3d85fc7401ffcf2",
+      "format": "koa.ku7b-report/1",
+      "status": "PRIVATE_NATIVE_UNDERSTAND_PRESENTATION_READY",
+      "stage": "KU7B",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU7C-RAPPORT-20261211-125106-dfba5c6b.zip",
+      "member": "KOA-KU7C-RAPPORT-20261211-125106-dfba5c6b.json",
+      "sha256": "30ad12b1f0a709600ded013d0a44388572c69348a0af138ace190b0899607a7c",
+      "format": "koa.ku7c-report/1",
+      "status": "PRIVATE_NATIVE_EXPLORE_PRESENTATION_READY",
+      "stage": "KU7C",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU7D-RAPPORT-20261211-133545-255b760d.zip",
+      "member": "KOA-KU7D-RAPPORT-20261211-133545-255b760d.json",
+      "sha256": "9931cee6dc1091d92b8930fad968352cfaa398555b9b4e475f3caa3ec03fee34",
+      "format": "koa.ku7d-report/1",
+      "status": "PRIVATE_NATIVE_SOURCES_PRESENTATION_READY",
+      "stage": "KU7D",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU7E-RAPPORT-20261211-140646-4b7ee3a7.zip",
+      "member": "KOA-KU7E-RAPPORT-20261211-140646-4b7ee3a7.json",
+      "sha256": "80c8f2570f8aed02d418eba519d23edff22748a760f8816490d2111c878a8fd4",
+      "format": "koa.ku7e-report/1",
+      "status": "PRIVATE_NATIVE_UNIVERSAL_NAVIGATION_READY",
+      "stage": "KU7E",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU7F-RAPPORT-20261211-152022-ace8a8a4.zip",
+      "member": "KOA-KU7F-RAPPORT-20261211-152022-ace8a8a4.json",
+      "sha256": "d6bbd733ffa55975f1adbd08f4b2fbf09f7450b657891784b6bb5aed7f119fbd",
+      "format": "koa.ku7f-report/1",
+      "status": "PRIVATE_NATIVE_INSPECTOR_QUALIFICATION_READY",
+      "stage": "KU7F",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU8A-RAPPORT-20261211-153016-4cff13c7.zip",
+      "member": "KOA-KU8A-RAPPORT-20261211-153016-4cff13c7.json",
+      "sha256": "89ba389364a836e46acd9ab7230088caed45313b62576e9bd544dddc7944cf26",
+      "format": "koa.ku8a-report/1",
+      "status": "PRIVATE_GENERATION_CATALOG_READY",
+      "stage": "KU8A",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU8B-RAPPORT-20261211-154706-b8a74c66.zip",
+      "member": "KOA-KU8B-RAPPORT-20261211-154706-b8a74c66.json",
+      "sha256": "3c7dbe2ff5f3787747383299d0534b84eb48def5a34cb7be389402a0b58f51b8",
+      "format": "koa.ku8b-report/1",
+      "status": "PRIVATE_DEPENDENCY_IMPACT_PLAN_READY",
+      "stage": "KU8B",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU8C-RAPPORT-20261211-155439-2f5a6e3b.zip",
+      "member": "KOA-KU8C-RAPPORT-20261211-155439-2f5a6e3b.json",
+      "sha256": "67e08504042eb596fadbb13e239e0116b874f438e012a74b166ef950641bfa2e",
+      "format": "koa.ku8c-report/1",
+      "status": "PRIVATE_INCREMENTAL_SEARCH_RECONSTRUCTION_READY",
+      "stage": "KU8C",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU8D-RAPPORT-20261211-164733-61515373.zip",
+      "member": "KOA-KU8D-RAPPORT-20261211-164733-61515373.json",
+      "sha256": "0a9e35f6bc951302ebe838ab4dee75efc096539abad239553a177f60b786ed1a",
+      "format": "koa.ku8d-report/1",
+      "status": "PRIVATE_TARGETED_STARTUP_OPTIMIZATION_READY",
+      "stage": "KU8D",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU8E-RAPPORT-20261211-182038-6ee57d00.zip",
+      "member": "KOA-KU8E-RAPPORT-20261211-182038-6ee57d00.json",
+      "sha256": "5580c66e27b020337d30dda70a6f394d54b9fd87b2ac44b3b803b08c5b8e9911",
+      "format": "koa.ku8e-report/1",
+      "status": "PRIVATE_NATIVE_ERGONOMICS_READY",
+      "stage": "KU8E",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU8F-RAPPORT-20261211-183055-4d804f35.zip",
+      "member": "KOA-KU8F-RAPPORT-20261211-183055-4d804f35.json",
+      "sha256": "5ec0bc36d1900933a4b4c90ee52ca557655121f5b676cb971d15a6baef74862b",
+      "format": "koa.ku8f-report/1",
+      "status": "PRIVATE_INDUSTRIAL_CONSOLIDATION_READY",
+      "stage": "KU8F",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    },
+    {
+      "archive": "KOA-KU9-RAPPORT-20261211-191451-54e9d31b.zip",
+      "member": "KOA-KU9-RAPPORT-20261211-191451-54e9d31b.json",
+      "sha256": "78acd262aecc90bfcffd11f50e5180b91585b6290b2ee1afd44f259ef4b0c987",
+      "format": "koa.ku9-report/1",
+      "status": "BLOCKED",
+      "stage": "KU9-V2",
+      "use": "AUDIT_REPLAY_ONLY_REUSED"
+    },
+    {
+      "archive": "KOA-KU9-RAPPORT-20261211-195702-c0b9954f.zip",
+      "member": "KOA-KU9-RAPPORT-20261211-195702-c0b9954f.json",
+      "sha256": "b6cd4764955c775329cf4573cc1d0ed142a0d831680318cd8df35e1b91b711c6",
+      "format": "koa.ku9-report/1",
+      "status": "PRIVATE_KNOWLEDGE_FINAL_QUALIFICATION_READY",
+      "stage": "KU9",
+      "use": "HISTORICAL_PREREQUISITE_OR_FINAL"
+    }
+  ],
+  "final": {
+    "verified_references": 2060,
+    "before_after": "NO_CHANGE",
+    "actions": {
+      "audit": "PASS",
+      "kon": "PASS",
+      "kon-cible": "PASS",
+      "light": "PASS",
+      "replay": "PASS"
+    },
+    "browser_scope": "FRENCH_SMOKE_PER_ACTION_WITH_INHERITED_12_LOCALE_FLOWS",
+    "inherited": {
+      "keyboard_activations": 72,
+      "keyboard_focus_losses": 0,
+      "ku7_functional_locale_flows": 12,
+      "ku8e_locale_flows": 12,
+      "proof": "EXACT_PINNED_PREVIOUS_REPORTS",
+      "readers": 2,
+      "sections_per_notion": 13
+    },
+    "scope_counts": {
+      "kon": {
+        "document_only": 0,
+        "document_scope": 0,
+        "notions": 20
+      },
+      "light": {
+        "document_only": 50,
+        "document_scope": 127,
+        "notions": 77
+      }
+    },
+    "sealed_databases": 6,
+    "manifest_sha256": "7adf058f545403aba7af3db208fafde820f4be3ba8248f1321fb0cfaed6ef18a",
+    "launcher_sha256": "a6542dd6abddd5a88448a66141c5c087e9f006eeaf69fc60c7ad7dd8eb95616a",
+    "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+    "upstream_reconstruction": "NOT_IMPLEMENTED",
+    "candidate_discovery": "NOT_IMPLEMENTED",
+    "backup_status": "LOCAL_REFERENCES_ONLY"
+  }
+}
