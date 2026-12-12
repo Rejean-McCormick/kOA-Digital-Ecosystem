@@ -1,4 +1,4 @@
-"""Noncanonical DaAT observation guard: no owner authority inferred from snapshot markers."""
+"""Noncanonical Daat observation guard: no owner authority inferred from snapshot markers."""
 import json
 from pathlib import Path
 import unittest
@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OBS = ROOT / "integrations" / "daat" / "owner-observation.json"
 
 
-class DaATOwnerObservationTests(unittest.TestCase):
+class DaatOwnerObservationTests(unittest.TestCase):
     def test_marker_inventory_is_readonly_and_real(self):
         obj = json.loads(OBS.read_text(encoding="utf-8"))
         self.assertEqual(obj["schema"], "koa.daat-owner-observation/0.1.0-local")

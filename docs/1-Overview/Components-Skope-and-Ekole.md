@@ -7,7 +7,7 @@
 - **Owner:** Skope repository (generic repository `Skope`).
 - **Role:** visually scopes a Wikidata-derived working skeleton for a future Kristal, preserving QIDs/PIDs and source assertions.
 - **Capabilities evidenced:** local Python/SQLite index from supported Wikibase JSON formats, per-branch depth controls, directional/property filters, external convergence candidates with explicit acceptance, offline preview, reproducible *prototype* ZIP export.
-- **Does not own:** EncyKlopedia's acquisition authority, Da’at mapping/ACL, Kristal canonical identity/validation, UCKK pedagogical decisions, publishing.
+- **Does not own:** EncyKlopedia's acquisition authority, Daat mapping/ACL, Kristal canonical identity/validation, UCKK pedagogical decisions, publishing.
 - **State:** operational local prototype with synthetic fixture; the user clone `D:` format and end-to-end v9/v10 qualification are **not established**.
 
 ## Kristal Iroquoiens — independent working model

@@ -12,7 +12,9 @@ External systems integrate through explicit adapters/contracts, source-owned exp
 
 ## Knowledge acquisition
 
-EncyKlopedia is the source-discovery/acquisition boundary for the current knowledge pipeline. It hands immutable evidence and referent candidates to Da’at/Kristal through `encyklopedia.corpus-harvest-handoff/1.0.0`. External providers and identifiers never become the Kristal authority.
+EncyKlopedia is the source-discovery/acquisition boundary. Its historical v6 handoff to Daat/Kristal, `encyklopedia.corpus-harvest-handoff/1.0.0`, is frozen and not active. The current owner-specific acquisition/custody and authoring lanes do not require Daat. External providers and identifiers never become the Kristal authority.
+
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
 
 ## kOA-Linux artifact boundary
 

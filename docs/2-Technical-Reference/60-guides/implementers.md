@@ -18,7 +18,7 @@ Reuse Signal/Workflow/Case/Task and IntegrationOperation/outbox infrastructure. 
 
 Keep source events/readings/DecisionRecord in Konnaxion. Cross-system adapters should use explicit boundaries and must not write Orgo/Kristal/kOA-Linux stores directly.
 
-## Da’at/Kristal implementers
+## Daat/Kristal implementers
 
 Emit Kristal State or explicitly supported Kristal-native inputs. Never treat validation as a universal compile blocker. Keep source artifact status and recognition metadata explicit.
 

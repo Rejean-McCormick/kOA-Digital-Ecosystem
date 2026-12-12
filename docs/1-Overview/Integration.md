@@ -1,5 +1,7 @@
 # Integration
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 kOA integrations preserve owner boundaries and use explicit versioned contracts.
 
 ## Historical pinned integration layers (v6 lane)
@@ -7,7 +9,7 @@ kOA integrations preserve owner boundaries and use explicit versioned contracts.
 - **Owner contracts** remain authoritative inside each product/platform.
 - **Interaction Kernel** carries selected cross-system envelopes/Profiles only where explicitly adopted.
 - **EncyKlopedia** hands off immutable acquisition evidence and referent candidates through `encyklopedia.corpus-harvest-handoff/1.0.0`.
-- **Da’at** maps acquisition/operational inputs into Kristal-native contracts without taking source or Kristal authority.
+- **Daat** maps acquisition/operational inputs into Kristal-native contracts without taking source or Kristal authority.
 - **Kristal** owns referent identity semantics and Kristal v6 knowledge/state artifacts; the active baseline is Standard `6.0.0` + Referent Registry `1.0.0`.
 - **UCKK / Univers-Cité** consumes pinned Kristal artifacts through `uckk.univers-cite-projection/1.0.0`; Moodle/glossary/media views are rebuildable projections.
 - **kOA-Linux Release Sets** coordinate compatible platform artifact versions across release channels.

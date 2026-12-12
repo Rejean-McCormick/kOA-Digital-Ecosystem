@@ -1,5 +1,7 @@
 # kOA Digital Ecosystem — earlier system map
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 > For the **final-system target**, see [architecture and owner roles](../target/architecture.md) and [cross-system journeys](../target/journeys.md). The diagram below is an earlier technical mapping, not the target authority map; in particular modern **EncyKlopedia is read-only**, while Skope integrates the EncyK acquisition engine.
 
 kOA is a system of independently owned systems connected through explicit contracts.
@@ -21,7 +23,7 @@ kOA is a system of independently owned systems connected through explicit contra
                                   │
 Sources/providers                ▼
       │                 ┌──────────────────┐
-      ▼                 │      Da’at       │
+      ▼                 │      Daat       │
 ┌──────────────┐        │ mapping / ACL    │
 │ EncyKlopedia │───────▶└────────┬─────────┘
 │ acquisition  │ handoff          │ Kristal-native contracts
@@ -59,7 +61,7 @@ A kOA-Linux profile may activate only a subset of ecosystem systems. **Platform 
 - **Konnaxion** — civic/public state and finalized DecisionRecords.
 - **Orgo** — workflow/work state and durable external operations.
 - **EncyKlopedia** — source discovery/acquisition, provider resolution and immutable evidence handoff.
-- **Da’at** — mapping/ACL into Kristal-native contracts.
+- **Daat** — mapping/ACL into Kristal-native contracts.
 - **Kristal** — referent semantics, epistemic artifacts, validation/recognition and Runtime Pack semantics.
 - **UCKK / Univers-Cité** — consumer projection choices, Moodle/campus state and institutional learning decisions.
 - **kOA-Linux** — platform profiles, admission, release channels and Release Set coordination.
@@ -104,7 +106,7 @@ Skope (local, offline-capable)
      EncyKlopedia / Médiathèque source custody
                     │
                     ▼
-            Da’at / Authoring Kit
+            Daat / Authoring Kit
                     │ explicit validation & compilation
                     ▼
             Kristal epistemic canon

@@ -2,7 +2,7 @@
 
 **D-001 — Accepted policy (user decision).** After an **initial human authorization for one specific Kristal**, future revisions may publish automatically **within that authorization's explicit public scope**, provided **every revision passes qualification**. This is a policy decision, **not an implemented mechanism**.
 
-**D-002 — Preserve ownership.** EncyK acquires evidence; Médiathèque stores durable sources; Da’at maps/admission where explicitly adopted; Kristal controls semantics; Authoring builds; KristalDiag independently verifies; Manager synchronizes; Bootstrap qualifies/publishes/activates; Konstellation explores; Kompiler compiles read-only context. C0 only coordinates interface evidence.
+**D-002 — Preserve ownership.** EncyK acquires evidence; Médiathèque stores durable sources; Daat maps/admission where explicitly adopted; Kristal controls semantics; Authoring builds; KristalDiag independently verifies; Manager synchronizes; Bootstrap qualifies/publishes/activates; Konstellation explores; Kompiler compiles read-only context. C0 only coordinates interface evidence.
 
 **D-003 — No silent v1/v2, v6/v9/v10 upgrade.** Historical knowledge projection JSON stays frozen. EncyK v2 source-storage handoff is not equivalent to historical v1. v10 hosting is distinct from v9 semantic identity.
 

@@ -5,7 +5,7 @@
 | **Konnaxion** | civic/public state, DecisionRecord, readings, product state | Orgo work state, Kristal State, Runtime Pack active state |
 | **Orgo** | Signal, Workflow, Case, Task, IntegrationOperation, outbox/reconciliation | Konnaxion civic outcomes, Kristal recognition, host privilege |
 | **EncyKlopedia** | source discovery/acquisition, provider resolution, immutable evidence and corpus-harvest handoff | epistemic validation/recognition, Moodle projections |
-| **Da’at** | external integration, mapping and ACL; IK on its internal face | participant state, Kristal core semantics/authority |
+| **Daat** | external integration, mapping and ACL; IK on its internal face | participant state, Kristal core semantics/authority |
 | **Kristal** | Referent Registry semantics, Kristal State, valuations/coordinates/applicability, validation/recognition, Reader Policy, record-role/actionability semantics, derived knowledge-runtime semantics | source acquisition, platform Release Set, Moodle materialization |
 | **UCKK / Univers-Cité** | scoped consumer projections, Moodle/campus state, derived glossary/media presentation, local Assembly decisions | Kristal assertions/referent authority, Konnaxion civic state, host privilege |
 | **kOA-Linux** | platform profiles, trust/policy/resources, artifact admission, release channels, lifecycle contracts | subsystem business semantics |

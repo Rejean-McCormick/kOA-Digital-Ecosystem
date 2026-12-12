@@ -5,7 +5,7 @@
 
 ## Decision
 
-Interaction Kernel (IK) is the target distributed protocol/Profile layer for selected cross-system boundaries, especially Konnaxion↔Orgo and ecosystem↔Da’at.
+Interaction Kernel (IK) is the target distributed protocol/Profile layer for selected cross-system boundaries, especially Konnaxion↔Orgo and ecosystem↔Daat.
 
 However:
 
@@ -18,6 +18,6 @@ However:
 
 - Konnaxion↔Orgo remains direct by default.
 - No forced Kristal hop.
-- Da’at maps IK/ecosystem interactions to Kristal-native contracts.
+- Daat maps IK/ecosystem interactions to Kristal-native contracts.
 - Source-owned artifacts remain source-owned.
 - Durable interactions preserve idempotency and reconciliation.

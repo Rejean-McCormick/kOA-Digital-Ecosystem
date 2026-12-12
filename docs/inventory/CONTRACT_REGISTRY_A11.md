@@ -11,13 +11,13 @@ C0-hosted artifact schemas are documentary coordination references.
   protocol, with explicit owner-specific adoption. Preserve ADR-0010 and the
   existing kOA-Linux platform contracts. `INDEXED` means listed in IK's active
   profile index, not an integrated deployment or receiver adoption.
-- DaaT: external integration, local mapping/admission, rights and provenance;
+- Daat: external integration, local mapping/admission, rights and provenance;
   external source and domain owners retain authority. Its own prototypes are
   marked as such. No generic external ingress profile or semantic authority is
   implied; the existing portable v6 IK profiles retain their exact scope.
 - Domain and platform owners retain their contracts. Other owners are not
   exhaustively inventoried by these snapshots.
-- DaaT's two sets of IK pinned files remain derived artifacts; the catalogue
+- Daat's two sets of IK pinned files remain derived artifacts; the catalogue
   maps each to its actual IK file. The Kristal v6 lock is an upstream pin,
   not an IK-owned Kristal standard. Native hashes remain exact bytes.
 - The historic C0 interface registry and local kOADiag flow decisions remain
@@ -36,7 +36,7 @@ Preserve old revisions and historical flows. A11 does not automatically crawl
 unregistered owner files. kOADiag observes only declared references, and Audit
 receives only metadata with explicit separate private consent.
 
-DaAT_Diag remains the specialized DaaT verifier: its signed owner claims, trust
+Daat_Diag remains the specialized Daat verifier: its signed owner claims, trust
 anchors, positive and negative fixtures, expiry and exact revisions cannot be
 replaced by this catalogue's static checksum observations. No new trust anchor,
 release permission, Git operation or Pages publication is created here.

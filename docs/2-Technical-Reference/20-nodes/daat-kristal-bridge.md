@@ -1,6 +1,8 @@
-# Da’at — ecosystem/IK to Kristal v6 boundary
+# Daat — ecosystem/IK to Kristal v6 boundary
 
-Da’at is the anti-corruption/mapping layer between ecosystem/IK-facing interactions and Kristal-native contracts. Kristal does not parse arbitrary external envelopes directly.
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
+Daat is the anti-corruption/mapping layer between ecosystem/IK-facing interactions and Kristal-native contracts. Kristal does not parse arbitrary external envelopes directly.
 
 ## Current knowledge baseline
 
@@ -10,7 +12,7 @@ Referent Registry        1.0.0
 knowledge-model bundle   sha256:07fe0527ab29a4b40870efdd0c9e0c67c91de919e5428047245b2a2c04f8ea98
 ```
 
-The supplied rc.3 release metadata has an unresolved commit SHA. Da’at must therefore distinguish a frozen contract baseline from an immutable published release claim. Existing downstream locks remain scope-specific until explicitly updated.
+The supplied rc.3 release metadata has an unresolved commit SHA. Daat must therefore distinguish a frozen contract baseline from an immutable published release claim. Existing downstream locks remain scope-specific until explicitly updated.
 
 ## Responsibilities
 
@@ -24,7 +26,7 @@ The supplied rc.3 release metadata has an unresolved commit SHA. Da’at must th
 
 ## Non-responsibilities
 
-Da’at does not:
+Daat does not:
 
 - make acquisition evidence epistemically valid merely by mapping it;
 - add ecosystem-only fields to Kristal core schemas;
@@ -37,4 +39,4 @@ Da’at does not:
 
 See [`../40-integration/knowledge-projection.md`](../40-integration/knowledge-projection.md).
 
-Kristal v6 actionability may guide routing, but Da’at does not execute source-owner mutations or infer authorization from `automatic`.
+Kristal v6 actionability may guide routing, but Daat does not execute source-owner mutations or infer authorization from `automatic`.

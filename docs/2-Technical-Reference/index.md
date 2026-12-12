@@ -7,7 +7,7 @@ This reference defines ecosystem-level mappings, boundaries and coordination rul
 - **Konnaxion** — civic/public domain state.
 - **Orgo** — workflow/work state and durable integration operations.
 - **EncyKlopedia** — source discovery/acquisition evidence and immutable handoff.
-- **Da’at** — mapping/ACL into Kristal-native contracts.
+- **Daat** — mapping/ACL into Kristal-native contracts.
 - **Kristal v6** — referent identity + Kristal State, typed valuations/applicability/roles/actionability, validation/recognition, Reader Policy and derived runtime semantics.
 - **UCKK / Univers-Cité** — consumer projection and local Moodle/campus state.
 - **kOA-Linux** — platform profiles, admission, release channels and Release Sets.

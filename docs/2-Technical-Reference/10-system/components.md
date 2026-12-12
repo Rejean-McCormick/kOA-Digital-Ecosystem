@@ -14,8 +14,8 @@ Owns workflow/operational work and durable IntegrationOperations.
 ## EncyKlopedia
 Owns source discovery/acquisition, provider resolution, lossless evidence/provenance and the immutable corpus-harvest handoff. Referent candidates are not validated Kristal claims.
 
-## Da’at
-Owns the mapping/ACL boundary between ecosystem/IK-facing payloads and Kristal-native contracts. It does not own source operational state or Kristal authority semantics.
+## Daat
+Owns the external-system interoperability boundary and optional contract-specific mapping/ACL. It does not own source operational state or Kristal authority semantics. No connection is active as declared by the operator on 2026-12-12. Internal owner-to-owner exchanges do not require Daat.
 
 ## Kristal
 Owns Referent Registry semantics, Kristal State, typed valuations/coordinates/applicability, validation/recognition, Reader Policy, record-role/actionability semantics and derived runtime projections.

@@ -1,5 +1,7 @@
 # Knowledge acquisition → Kristal v6 canon → consumer/action projection
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 **Status:** current frozen cross-repository contract baseline — 2026-10-01
 
 ## Authority direction
@@ -7,7 +9,7 @@
 ```text
 source acquisition / owner snapshots
     → EncyKlopedia immutable evidence / referent candidates
-    → Da’at mapping / ACL
+    → Daat mapping / ACL
     → Kristal referent identity + Kristal State
     → rebuildable UCKK / runtime projection
     → optional authorized action request through an owner contract
@@ -44,7 +46,7 @@ The boundary now maps knowledge into `kristal_state` rather than v5 Structured E
 
 Owns acquisition evidence, provider/source resolution, immutable harvest handoff and referent candidates. Acquisition is not validation.
 
-### Da’at
+### Daat
 
 Owns mapping/ACL behavior at the boundary. It maps source facts and rules into the declared Kristal v6 semantics without inventing authority or silently converting high valuations into automatic actionability.
 
@@ -64,7 +66,7 @@ Actionability is deliberately **not** a direct actuator:
 Kristal assertion/action candidate
   actionability = automatic
         ↓
-consumer/Da’at chooses the declared owner contract
+consumer/Daat chooses the declared owner contract
         ↓
 IK/profile admission + authority check
         ↓

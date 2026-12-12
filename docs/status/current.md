@@ -36,9 +36,9 @@ specified / architected
 |---|---|---|---|---|
 | **Konnaxion** | Established owner model and product contracts | Implemented; qualification ledger still contains remediation items | Konnaxion↔Orgo IK boundary qualified for `governance.decision.execute/1.0.0` and `accountability.impact.publish/1.0.0` | Do not equate integrated qualification with complete production closure |
 | **Orgo** | Established modular owner model and integration boundaries | Current owner evidence includes full local acceptance across database/deep/browser/acceptance campaigns | Konnaxion↔Orgo IK boundary qualified for decision execution + impact publication | Production-like acceptance is not a claim of real production deployment |
-| **EncyKlopedia** | `encyklopedia.corpus-harvest-handoff/1.0.0` frozen; acquisition/provenance boundary explicit | Acquisition pipeline and handoff contracts are present in owner bundle | Feeds Da’at/Kristal through immutable evidence + referent candidates | Acquisition evidence is not epistemic validation |
-| **Kristal v6** | Standard `6.0.0` + Referent Registry `1.0.0`; manifest and core-schema digests pinned | v6 state/reader contracts and migrated domain packages are available | EncyKlopedia→Da’at→Kristal→UCKK boundary aligned to IK v2 Kristal profiles | Actionability does not transfer execution authority; projections remain derived |
-| **Da’at → Kristal** | Mapping/ACL role explicit | Mapping boundary defined; qualification remains integration-specific | Consumes EncyKlopedia/operational exports and maps to Kristal-native contracts | Da’at does not acquire source or Kristal authority |
+| **EncyKlopedia** | `encyklopedia.corpus-harvest-handoff/1.0.0` frozen; acquisition/provenance boundary explicit | Acquisition pipeline and handoff contracts are present in owner bundle | Historical v6 handoff to Daat/Kristal; not active | Acquisition evidence is not epistemic validation |
+| **Kristal v6** | Standard `6.0.0` + Referent Registry `1.0.0`; manifest and core-schema digests pinned | v6 state/reader contracts and migrated domain packages are available | Frozen historical EncyKlopedia→Daat→Kristal→UCKK reference; not an active Daat route | Actionability does not transfer execution authority; projections remain derived |
+| **Daat → Kristal** | Mapping/ACL role explicit | Mapping boundary defined; qualification remains integration-specific | Historical capability; both old Daat directions deferred and nonmandatory | Daat does not acquire source or Kristal authority |
 | **UCKK / Univers-Cité** | `uckk.univers-cite-projection/1.0.0` frozen; Moodle/campus authority remains local | Projection contract and Moodle/campus documentation supplied | Consumes pinned Kristal artifacts; kOA-Linux also has separate governed UCKK import/publication boundaries | Projection/materialization does not become Kristal canon; external readings do not replace Assembly authority |
 | **kOA-Linux / Koali platform** | Extensive platform contracts, profiles, admission/release and lifecycle governance | Advanced-beta/system-closure work with selected subsystem integration evidence | Operational composition root for profile-selected systems | System-release closure still depends on profile-specific build/qualification evidence |
 | **Koali Spaces** | Generic Surface Layer contracts and authority boundaries established | Generic host core implemented/build-smoked in owner evidence | Real pilot evidence exists; each application still requires explicit admission/onboarding | No blanket production-hosting claim |
@@ -68,7 +68,7 @@ EncyKlopedia
 Interaction Kernel
   kristal.build.request/2.0.0
         ↓
-Da’at → Kristal Standard 6.0.0 / Referent Registry 1.0.0
+Daat → Kristal Standard 6.0.0 / Referent Registry 1.0.0
         ↓
 Interaction Kernel
   kristal.artifact.ready/2.0.0
@@ -138,3 +138,10 @@ qualification remains pending. See [Katalyse evidence and admission](../2-Techni
 ## FakePlant IK development roundtrip — 2026-12-11
 
 Operator report: PASS for intake, return, feedback, author review denial, tampered MAC rejection, exact replay and expired lane denial. The native diagnostic reads the historical packet/receipt structures, durable Katalyse records and live Konnaxion owner records. It does not reauthenticate destroyed ephemeral MAC keys or recreate proposals. No production activation, acceptance or independent qualification.
+
+
+## Daat — operator-declared operational scope (2026-12-12)
+
+Daat is the external-system interoperability boundary. The operator declares that no Daat connection (internal or external) is currently active. Local capabilities, injected ports and frozen v6 contracts remain distinct from deployed integrations. EncyKlopedia → Daat and Daat → Kristal are deferred and are not mandatory for the current operational scope. Reactivation requires explicit owner adoption and exact-scope qualification. The historical contracts remain unchanged.
+
+The canonical display names are **Daat** and **Daat_Diag**. Local checkout paths are operator-confirmed; the local name of Daat_Diag changed on 2026-12-12. This does not establish a GitHub repository rename. Lowercase protocol identifiers and dated evidence filenames remain stable. See [local naming and scope](../inventory/DAAT_LOCAL_NAMING.md).

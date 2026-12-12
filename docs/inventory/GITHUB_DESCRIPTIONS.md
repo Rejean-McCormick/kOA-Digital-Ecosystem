@@ -11,7 +11,7 @@ These are suggested descriptions. They have **not** been written to GitHub setti
 | [Ekole-Pastorale](https://github.com/Rejean-McCormick/Ekole-Pastorale) | An independent Catholic pastoral education content pack for Ekole. Includes French-language courses, pathways, and Kristal sources for Scripture, tradition, saints, virtues, and pastoral practice. | 196 |
 | [`Konstellation-Publisher`](https://github.com/Rejean-McCormick/Konstellation-Publisher) | Safety-first desktop packaging and preflight tool for Konstellation 1.x. Validates local sources and prepares Docker/Compose artifacts. The 0.2.0-alpha.1 candidate blocks remote publication pending independent authorization, release qualification, deployment and rollback gates. | 278 |
 | [Katalyse](https://github.com/Rejean-McCormick/Katalyse) | Katalyse consumes Keen Konnect project contexts, performs iterative scientific and engineering work through open-source Kintsugi assemblies, and returns simplified, structured, traceable results to Konstruct, Stockage and Kompendio without replacing the collaborative core. | 273 |
-| `kOA Digital Ecosystem` | Cross-system architecture and integration map for kOA: ownership, versioned contracts, trust boundaries, maturity and release coordination across Kristal, EncyKlopedia, Da’at, UCKK, Koali and related applications including Skope and Ékole. | 239 |
+| `kOA Digital Ecosystem` | Cross-system architecture and integration map for kOA: ownership, versioned contracts, trust boundaries, maturity and release coordination across Kristal, EncyKlopedia, Daat, UCKK, Koali and related applications including Skope and Ékole. | 238 |
 
 Machine-readable source: [`apps-skope-ekole.json`](apps-skope-ekole.json).
 ## Companion tools (GitHub repository identity pending)

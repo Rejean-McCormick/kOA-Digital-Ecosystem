@@ -353,7 +353,7 @@ What do we know clearly enough to preserve, reuse, compare, or act on?
 * uncertainty
 * validation metadata
 * Runtime Packs
-* Da’at / Kristal bridge
+* Daat / Kristal bridge
 
 ### Inputs
 

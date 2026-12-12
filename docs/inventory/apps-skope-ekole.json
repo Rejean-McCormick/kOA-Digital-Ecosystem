@@ -90,8 +90,8 @@
       "name": "kOA Digital Ecosystem",
       "repo_slug": "kOA-Digital-Ecosystem",
       "github_url": null,
-      "repo_description_en": "Cross-system architecture and integration map for kOA: ownership, versioned contracts, trust boundaries, maturity and release coordination across Kristal, EncyKlopedia, Da’at, UCKK, Koali and related applications including Skope and Ékole.",
-      "description_length": 239,
+      "repo_description_en": "Cross-system architecture and integration map for kOA: ownership, versioned contracts, trust boundaries, maturity and release coordination across Kristal, EncyKlopedia, Daat, UCKK, Koali and related applications including Skope and Ékole.",
+      "description_length": 238,
       "primary_role": "cross-system_owner_boundary_documentation",
       "status": "architecture_reconciliation",
       "snapshot_basis": "Updated two-repo boundary 2026-10-10"

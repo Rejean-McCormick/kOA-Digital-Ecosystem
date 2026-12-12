@@ -191,14 +191,14 @@
             {
               "id": "daat",
               "label": {
-                "fr": "Da’at",
-                "en": "Da’at"
+                "fr": "Daat",
+                "en": "Daat"
               },
               "repo": "Rejean-McCormick/Daat",
               "kind": "application",
               "description": {
-                "fr": "Da’at",
-                "en": "Da’at"
+                "fr": "Daat",
+                "en": "Daat"
               }
             },
             {
@@ -229,8 +229,8 @@
             }
           ],
           "description": {
-            "fr": "Orgo émet build/revision.request via IK vers Da’at; le retour est un Signal Orgo. Pas d’exécution automatique autorisée.",
-            "en": "Orgo emits build/revision.request via IK to Da’at; the return is an Orgo Signal. No automatic execution authority."
+            "fr": "Parcours historique v6 : Orgo peut adresser une requête via IK selon un contrat adopté. Aucun parcours Daat actif déclaré; aucune exécution automatique autorisée.",
+            "en": "Historical v6 route: Orgo may send an IK request under an adopted contract. No active Daat route is declared; no automatic execution authority."
           },
           "contract": "kristal.build.request/2.0.0 · kristal.artifact.ready/2.0.0",
           "evidence": {
@@ -382,8 +382,8 @@
         {
           "id": "daat",
           "label": {
-            "fr": "Da’at",
-            "en": "Da’at"
+            "fr": "Daat",
+            "en": "Daat"
           },
           "repo": "Rejean-McCormick/Daat",
           "kind": "application",

@@ -58,7 +58,7 @@ This repository answers four questions without becoming a competing product auth
 | **Skope / integrated EncyK** | local research, source acquisition and noncanonical candidate/evidence intake |
 | **Médiathèque** | durable source, snapshot and representation custody, with independent instance data |
 | **EncyKlopedia** | read-only multilingual encyclopedia and public knowledge presentation |
-| **Da’at** | mapping/ACL boundary into Kristal-native contracts |
+| **Daat** | external-system interoperability boundary; optional mapping/ACL under an adopted contract; no active connection declared (2026-12-12) |
 | **Kristal** | referent identity semantics, Kristal State, typed valuations/coordinates/applicability, validation/recognition, Reader Policy, record-role/actionability semantics and knowledge-runtime projection semantics |
 | **UCKK / Univers-Cité** | scoped consumer projections, Moodle materialization, derived glossaries, campus/learning state and institutional decisions |
 | **kOA-Linux** | platform profiles, trust/policy/resources, artifact admission, release channels and Release Sets |
@@ -98,7 +98,7 @@ Konnaxion finalized DecisionRecord
 ```text
 Skope / integrated EncyK — reviewed research and acquisition candidates
     → Médiathèque — durable source/snapshot/representation receipt
-    → DaaT, diK or Kristalizer — explicit mapping/review boundary where adopted
+    → diK or Kristalizer — explicit mapping/review boundary where adopted; Daat only for an explicitly adopted external-system connection
     → Framework + Authoring Kit — canonical identity and validated local build
     → independent qualification and owner authorization
     → immutable publication / derived read surface (optional)

@@ -1,5 +1,7 @@
 # Lifecycle
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 kOA coordinates several independent lifecycles.
 
 ## Cross-system interaction
@@ -32,7 +34,7 @@ Konnaxion deliberation/readings
 source/provider discovery
 → EncyKlopedia acquisition evidence + referent candidates
 → encyklopedia.corpus-harvest-handoff/1.0.0
-→ Da’at mapping / ACL
+→ Daat mapping / ACL
 → Kristal Referent Registry + Kristal State
 → Working Exchange
 → validation / authority recognition as applicable

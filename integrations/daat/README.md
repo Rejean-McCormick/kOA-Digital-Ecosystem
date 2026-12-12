@@ -1,4 +1,4 @@
-# DaAT 0.4.3 — snapshot owner interface observation (2026-11-14)
+# Daat 0.4.3 — snapshot owner interface observation (2026-11-14)
 
 **Status: `OBSERVED_SNAPSHOT` / not an adopted wire contract.** The corresponding machine-readable checklist is `owner-observation.json`. This addition is read-only, does not change normative schemas, does not make a canonical Kristal, and does not authorize publication.
 
@@ -20,7 +20,7 @@ This is an observational registry, not a transport hub, GitHub publisher or auth
 
 ## Next independent proof
 
-1. Name an owner-ratified, versioned producer/consumer contract and exact revisions; the DaAT `daat.kristal-review-handoff/0.1.0-prototype` is **not** that contract.
+1. Name an owner-ratified, versioned producer/consumer contract and exact revisions; the Daat `daat.kristal-review-handoff/0.1.0-prototype` is **not** that contract.
 2. Check exact source rights, reviewer authentication, provenance and semantic identity decisions where applicable.
 3. Run positive and negative bilateral tests with each owner, including truncated inputs, changed bytes, duplicate IDs and denied permissions. Store exact versions and outcomes; an SHA-256 is not a digital signature.
 4. Keep authoring, publication and activation separate and off by default.

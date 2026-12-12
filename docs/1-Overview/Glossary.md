@@ -9,7 +9,7 @@ Kristal v6 scoped recognition decision, distinct from signature and validation.
 ## Build Record
 Optional Digital Ecosystem correlation/reproducibility evidence referencing owner artifacts.
 
-## Da’at
+## Daat
 Mapping/ACL boundary between ecosystem-facing integration and Kristal-native contracts.
 
 ## DecisionRecord

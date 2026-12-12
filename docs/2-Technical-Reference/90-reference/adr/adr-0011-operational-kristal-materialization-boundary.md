@@ -15,7 +15,7 @@ Without an explicit boundary, implementations could drift toward dual writes, bi
 1. **Product operational state remains product-owned.** Orgo, Konnaxion and other systems keep mutable transactional/domain state in their own authoritative stores.
 2. **No cross-system dual-write authority.** A product does not make the same live domain record authoritative in both its operational database and Kristal.
 3. **Kristal ingestion is artifact-based.** Knowledge compilation consumes immutable source-owned exports/snapshots or explicitly referenced source artifacts with revision/digest and provenance.
-4. **Da’at is the mapping boundary.** Da’at maps source artifacts into Kristal-native epistemic structures; Interaction Kernel may transport the request, references and resulting events/receipts but owns neither database nor Kristal storage.
+4. **Daat is the mapping boundary.** Daat maps source artifacts into Kristal-native epistemic structures; Interaction Kernel may transport the request, references and resulting events/receipts but owns neither database nor Kristal storage.
 5. **The resulting Kristal artifact is distinct from its source record.** It may assert knowledge derived from that record and preserve lineage to it, but does not transfer ownership of the live record.
 6. **Runtime/query stores are derived materializations.** A Runtime Pack may contain deterministic tables, indexes, columnar data or a profile-defined read-only database representation for efficient consumption.
 7. **A materialization is never authoritative.** For a given build identity it is immutable, tied to the source Kristal artifact, and deterministically rebuildable from declared inputs. Removing/rebuilding it must not change authoritative knowledge state.
@@ -30,7 +30,7 @@ Operational DB / product state
         │
         │ immutable export/snapshot + provenance
         ▼
-Da’at mapping boundary
+Daat mapping boundary
         ▼
 Kristal Exchange / epistemic artifacts
   content-addressed + epistemic + Kristal-owned

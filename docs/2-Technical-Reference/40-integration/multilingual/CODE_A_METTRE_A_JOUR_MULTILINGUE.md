@@ -95,7 +95,7 @@ Inventaire de vérifications et travaux, pas un audit de code. Chaque dépôt co
 2. Konstellation, Publisher, Light, kristal-public : projections, navigation et droits.
 3. SemantiK, GF/WordBench, Defluens, Arketype, Spek : chaîne de réalisation, composition et publication.
 4. EncyKlopedia, Skope, Médiathèque : fédération et provenance.
-5. IK/DaaT, Koali, produits spécialisés et diagnostics : propagation des contrats et qualification.
+5. IK/Daat, Koali, produits spécialisés et diagnostics : propagation des contrats et qualification.
 
 ## Limites du corpus
 

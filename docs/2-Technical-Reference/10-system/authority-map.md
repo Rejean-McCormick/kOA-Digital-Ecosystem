@@ -1,5 +1,7 @@
 # Ecosystem authority map
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 **Status:** coordination reference with dated implementation lanes; the [final-system target authority model](../../target/architecture.md) is the primary design view
 
 This page answers one question: **where does authoritative state live?** It is an index, not a competing source of truth.
@@ -13,7 +15,7 @@ This page answers one question: **where does authoritative state live?** It is a
 | Scope discovery, source acquisition and noncanonical evidence intake | **Skope / integrated EncyK** | Médiathèque and approved mapping consumers may accept explicit exports | Research candidates never validate semantic truth or acquire Moodle authority |
 | Durable source, snapshot, representation and physical file custody | **Médiathèque** | Accepted immutable source references may support semantic authoring | Custody does not own KQ/KP identity or learning decisions |
 | Multilingual read-only encyclopedia/articles | **EncyKlopedia** | Admitted derived read surfaces supply searchable presentation | EncyKlopedia does not acquire raw sources or approve semantic truth |
-| Ecosystem/IK-facing mapping into Kristal-native contracts | **Da’at** | Maps/adapts payloads under ACL while preserving provenance | Da’at owns neither source state nor Kristal authority semantics |
+| Ecosystem/IK-facing mapping into Kristal-native contracts | **Daat** | Maps/adapts payloads under ACL while preserving provenance | Daat owns neither source state nor Kristal authority semantics |
 | Referent Registry semantics, Kristal State, typed valuations/coordinates/applicability, validation/recognition, Reader Policy, record-role/actionability semantics and derived runtime projections | **Kristal** | Consumers derive read/projection/runtime materializations | Kristal is not source acquisition, a live app DB, or UCKK presentation state |
 | Univers-Cité scope/projection configuration, Moodle/campus state, derived glossary/media presentation, local Assembly decisions | **UCKK / Univers-Cité** | Consumes pinned Kristal artifacts and optional external readings | UCKK does not own Kristal assertions/referents or Konnaxion civic decisions |
 | Platform profiles, trust/policy/resources, artifact admission, release channels and Release Sets | **kOA-Linux** | Admits/co-ordinates product artifacts under platform policy | Product apps do not acquire platform release authority |
@@ -50,7 +52,7 @@ accepted                 != succeeded
 source/provider
     → Skope / EncyK acquisition candidates
     → Médiathèque accepted source evidence
-    → DaaT mapping/ACL
+    → Daat mapping/ACL
     → Kristal-owned referent/Kristal State artifact
     → derived Runtime Pack or UCKK projection
 ```
@@ -67,7 +69,7 @@ No step silently transfers ownership of the upstream state.
 
 ## Kristal v6 actionability invariant
 
-Actionability classification is knowledge/policy metadata. It does not transfer execution authority from an operational owner to Kristal, Da’at or a consumer projection.
+Actionability classification is knowledge/policy metadata. It does not transfer execution authority from an operational owner to Kristal, Daat or a consumer projection.
 
 ## C0 ownership supplement — GitHub Kristal v10 (2026-10-08)
 

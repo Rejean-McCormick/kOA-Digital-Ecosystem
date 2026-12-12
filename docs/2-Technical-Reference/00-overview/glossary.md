@@ -2,7 +2,7 @@
 
 **EncyKlopedia** — source discovery/acquisition system owning provider resolution, evidence/provenance and immutable corpus-harvest handoff.
 
-**Da’at** — mapping/ACL boundary into Kristal-native contracts; not a second owner of source or Kristal state.
+**Daat** — mapping/ACL boundary into Kristal-native contracts; not a second owner of source or Kristal state.
 
 **Referent Registry** — Kristal domain-neutral referent identity layer; current knowledge baseline uses `kristal.referent-registry/1.0.0`.
 

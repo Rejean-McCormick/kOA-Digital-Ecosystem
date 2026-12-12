@@ -1,5 +1,7 @@
 # Integration — Interaction Kernel
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 Interaction Kernel (IK) is the **selectively adopted system-of-systems protocol/Profile layer** for explicit cross-product boundaries. IK owns transport/profile semantics, not participant databases or epistemic state.
 
 ## Adoption rule
@@ -26,12 +28,12 @@ The current frozen knowledge-contract baseline uses:
 - `kristal.build.request/2.0.0`;
 - `kristal.artifact.ready/2.0.0`.
 
-These profiles connect EncyKlopedia/Da’at/Kristal/UCKK contract surfaces. Their use does not transfer acquisition, epistemic or projection authority to IK.
+These profiles connect EncyKlopedia/Daat/Kristal/UCKK contract surfaces. Their use does not transfer acquisition, epistemic or projection authority to IK.
 
 ## Rules
 
 - Konnaxion↔Orgo is direct by default; no forced Kristal hop.
-- Da’at remains the mapping/ACL boundary for IK-facing Kristal work.
+- Daat remains the mapping/ACL boundary for IK-facing Kristal work.
 - Profile admission does not imply Kristal validation/recognition.
 - Source-owned artifacts remain source-owned; ArtifactRefs identify immutable boundary artifacts without moving the live database record.
 - IK must not create a distributed transaction spanning participant databases.

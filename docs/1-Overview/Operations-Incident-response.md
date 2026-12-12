@@ -4,7 +4,7 @@ Incidents are handled by the owner of the affected state.
 
 - **Konnaxion:** civic/governance state and DecisionRecords.
 - **Orgo:** workflow/work state, IntegrationOperations, outbox/retries.
-- **Kristal/Da’at:** epistemic artifacts, validation/recognition/reference semantics and mapping boundary.
+- **Kristal/Daat:** epistemic artifacts, validation/recognition/reference semantics and mapping boundary.
 - **kristal_runtime:** Runtime Pack verification/compatibility, active Runtime Pack state, activation/rollback receipts and runtime health.
 - **kOA Node Agent:** privileged node-local lifecycle operation failures/receipts.
 - **kOA-Linux Release Set/channels:** release compatibility/admission failures.

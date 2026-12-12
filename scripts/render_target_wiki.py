@@ -42,6 +42,10 @@ def page_name(relative: Path) -> str:
         return base
     if s.startswith("docs/target/functional-chains/"):
         return "Functional-" + base
+    if s.startswith("docs/target/daat/"):
+        # Daat is a target-document family, not an application qualification.
+        # Include nested relative components; build_map still rejects collisions.
+        return "Daat-" + "-".join(relative.relative_to("docs/target/daat").with_suffix("").parts)
     raise ValueError(f"Not a wiki mirror source: {s}")
 
 

@@ -1,8 +1,10 @@
-# Kristal, Da’at and the knowledge boundary
+# Kristal, Daat and the knowledge boundary
 
-Kristal is the ecosystem's portable structured knowledge/state layer. Da’at is the anti-corruption/mapping boundary used to enter Kristal-native contracts. EncyKlopedia and UCKK sit on opposite sides of this boundary with different responsibilities.
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
 
-## Current authority flow
+Kristal is the ecosystem's portable structured knowledge/state layer. Daat is the anti-corruption/mapping boundary used to enter Kristal-native contracts. EncyKlopedia and UCKK sit on opposite sides of this boundary with different responsibilities.
+
+## Historical v6 authority flow (not an active connection)
 
 ```text
 source/provider discovery
@@ -10,7 +12,7 @@ source/provider discovery
 EncyKlopedia
     acquisition evidence + referent candidates
     ↓ encyklopedia.corpus-harvest-handoff/1.0.0
-Da’at
+Daat
     mapping / ACL / contract adaptation
     ↓ kristal.build.request/2.0.0
 Kristal v6
@@ -37,7 +39,7 @@ Validation, recognition and `artifact_status` remain separate. A reference statu
 
 ## Actionability boundary
 
-Kristal v6 can state that an action is eligible for automation or requires a human review/decision. This does not make Kristal or Da’at an execution owner. Cross-system effects still require the explicit receiving contract and authority. This preserves the ecosystem rule that automation reduces friction without bypassing human or institutional responsibility.
+Kristal v6 can state that an action is eligible for automation or requires a human review/decision. This does not make Kristal or Daat an execution owner. Cross-system effects still require the explicit receiving contract and authority. This preserves the ecosystem rule that automation reduces friction without bypassing human or institutional responsibility.
 
 ## Referent identity
 
@@ -47,15 +49,15 @@ Referent Registry `1.0.0` remains the ecosystem's current domain-neutral identit
 
 EncyKlopedia owns source discovery/acquisition, provider resolution, lossless evidence/provenance, source snapshots/exports, referent candidates and the immutable corpus-harvest handoff. Acquisition alone does not validate knowledge.
 
-## Da’at responsibilities
+## Daat responsibilities
 
-Da’at maps source/IK-facing payloads into Kristal-native v6 contracts, preserves source identity/provenance/roles, enforces mapping/ACL boundaries and does not acquire source or Kristal authority. It must not infer `automatic` from a high valuation: actionability is a separate policy statement.
+Daat maps source/IK-facing payloads into Kristal-native v6 contracts, preserves source identity/provenance/roles, enforces mapping/ACL boundaries and does not acquire source or Kristal authority. It must not infer `automatic` from a high valuation: actionability is a separate policy statement.
 
 ## UCKK / Univers-Cité responsibilities
 
 UCKK owns consumer projection choices such as applicability/view configuration, primary view, derived glossary, Moodle materialization and media-library presentation. The projection is rebuildable from a pinned Kristal State and does not become Kristal canon.
 
-## Current baseline
+## Frozen historical v6 baseline
 
 ```text
 Kristal Standard          6.0.0

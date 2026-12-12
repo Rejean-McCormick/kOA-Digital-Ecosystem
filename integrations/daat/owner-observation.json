@@ -1,6 +1,6 @@
 {
   "schema": "koa.daat-owner-observation/0.1.0-local",
-  "subject": "DaAT 0.4.3 local review-handoff (not an owner-adopted profile)",
+  "subject": "Daat 0.4.3 local review-handoff (not an owner-adopted profile)",
   "repository": "kOA_Digital_Ecosystem",
   "role": "c0",
   "authority": "coordination, target architecture and evidence status",

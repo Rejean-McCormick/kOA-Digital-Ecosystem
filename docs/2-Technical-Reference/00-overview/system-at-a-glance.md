@@ -7,7 +7,7 @@ kOA is a system of independently owned systems and platform components.
 | civic/public source state | Konnaxion |
 | workflow/work state | Orgo |
 | source discovery/acquisition evidence | EncyKlopedia |
-| ecosystem→Kristal mapping / ACL | Da’at |
+| ecosystem→Kristal mapping / ACL | Daat |
 | referent + epistemic artifacts | Kristal |
 | Univers-Cité/Moodle consumer projection + local campus decisions | UCKK / Univers-Cité |
 | platform/release-channel contracts | kOA-Linux |

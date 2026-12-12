@@ -44,7 +44,7 @@ La matrice est une spécification de frontières, non une liste de connexions d�
 | Grammatical-Framework-audit | Audit GF | GF, WordBench, Defluens, SemantiK |
 | HomePage-initkoa.org | Communication publique | Spek, Konstellation-Light, diK via projection |
 | initkoa-docs | Documentation publique | C0, Spek, Konstellation-Light |
-| Interaction-Kernel | Transport typé | DaaT, applications propriétaires, diK |
+| Interaction-Kernel | Transport typé | Daat, applications propriétaires, diK |
 | Karacter | Personnages narratifs | Kontexte, Ekole, diK, Spek |
 | kOA-Digital-Ecosystem | Coordination C0 | Tous les produits propriétaires |
 | kOA-Digital-Ecosystem-GitHub-Audit | Diagnostic et preuves | dépôts et preuves publiques kOA |

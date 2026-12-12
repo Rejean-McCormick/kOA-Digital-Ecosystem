@@ -6,7 +6,7 @@
 ## Decision
 
 1. EncyKlopedia owns source discovery/acquisition and immutable evidence handoff.
-2. Da’at owns mapping/ACL at the Kristal boundary.
+2. Daat owns mapping/ACL at the Kristal boundary.
 3. Kristal owns referent identity semantics, assertions, evidence/provenance, validation/recognition and canonical epistemic artifacts.
 4. UCKK/Univers-Cité owns consumer projection choices: scope membership, primary navigation view, derived glossary, Moodle materialization and media-library presentation.
 5. A consumer projection is rebuildable and never becomes the Kristal source of truth.

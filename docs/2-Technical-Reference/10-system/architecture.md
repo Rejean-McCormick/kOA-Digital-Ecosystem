@@ -20,17 +20,19 @@ kOA is a system of independently owned systems and platform components. Integrat
 | narrow privileged node-local lifecycle transition | kOA Node Agent |
 | presentation composition and Space lifecycle | Koali Spaces |
 | target cross-system protocol/Profile semantics | Interaction Kernel, where explicitly adopted |
-| ecosystem-to-Kristal mapping/ACL | Da’at |
+| external-system interoperability and optional mapping/ACL | Daat |
 
 ## State and artifact planes
 
-kOA separates mutable operational state, epistemic artifacts and runtime/query materializations:
+kOA separates mutable operational state, epistemic artifacts and runtime/query materializations. The diagram below records the historical v6 mapping lane, not an active Daat dependency:
+
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
 
 ```text
 Operational state (product-owned, mutable, transactional)
         │ immutable export/snapshot + digest/revision
         ▼
-Da’at mapping / ACL boundary
+Daat mapping / ACL boundary
         ▼
 Kristal knowledge artifact (content-addressed epistemic state/Exchange)
         │ deterministic build

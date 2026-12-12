@@ -8,7 +8,7 @@ Keep compilation, validation, recognition, publication and activation separate. 
 
 ## Operational ownership and ingestion
 
-Under the kOA profile, Orgo/Konnaxion/other owner databases remain authoritative for mutable product state. Kristal ingestion uses immutable source-owned exports/snapshots or explicitly referenced source artifacts with revision/digest and provenance. Da’at performs the mapping into Kristal-native semantics.
+Under the kOA profile, Orgo/Konnaxion/other owner databases remain authoritative for mutable product state. Kristal ingestion uses immutable source-owned exports/snapshots or explicitly referenced source artifacts with revision/digest and provenance. Daat performs the mapping into Kristal-native semantics.
 
 The profile does not define operational-DB↔Kristal bidirectional synchronization and does not require a distributed transaction across those owners. Products consume returned ArtifactRefs, events and derived projections without transferring ownership of their live domain records.
 
@@ -37,6 +37,6 @@ When a Kristal Runtime Pack is adopted by kOA-Linux:
 
 Reader Policy is part of the consumption contract. Consumers preserve labels needed to distinguish source status, certainty, validation, recognition and dispute/rejection state.
 
-## Da’at
+## Daat
 
-Ecosystem/IK-facing Kristal requests route through Da’at or another explicitly adopted anti-corruption/mapping boundary. Da’at verifies the pinned dependency, applies versioned mappings and preserves Kristal-owned semantics.
+Ecosystem/IK-facing Kristal requests route through Daat or another explicitly adopted anti-corruption/mapping boundary. Daat verifies the pinned dependency, applies versioned mappings and preserves Kristal-owned semantics.

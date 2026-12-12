@@ -5,7 +5,7 @@
 | Source and receiving owners | Functional chains | Supplied evidence / code opportunity | Unresolved gate |
 |---|---|---|---|
 | Skope → Médiathèque instance | FC-01/02 | v2 source-evidence schema parity, local synthetic producer/receiver and receipt correlation | Signed actor/source and stored-byte proof, instance ACL, real corpus |
-| Médiathèque → DaaT → Kit | FC-02/03/04 | Custody references and DaaT review boundary | Actual versioned receiver and Kit staging contract, owner review and PEP |
+| Médiathèque → Daat → Kit | FC-02/03/04 | Custody references and Daat review boundary | Actual versioned receiver and Kit staging contract, owner review and PEP |
 | Framework ↔ diK ↔ Kristalizer ↔ Kit | FC-03/04 | Draft.4 source pin, 11-schema byte parity and opt-in empty authoring | Approved semantic compatibility profile, real reviewed import, full TCK |
 | Kit → Manager → KristalDiag → public publisher | FC-04/05/18 | Exact-input gates, diagnostic and publication tools | Explicit per-release content grant, immutable destination and rollback |
 | Framework/Pack → Kompiler/EncyKlopedia | FC-06 | Local derived-only read preflight and source/schema checks | Consumer-specific authorization and public release, privacy gate |

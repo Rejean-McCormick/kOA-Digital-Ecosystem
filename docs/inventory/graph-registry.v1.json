@@ -35,9 +35,9 @@
     },
     {
       "id": "daat",
-      "label": "Da’at",
+      "label": "Daat",
       "github_repo": "Rejean-McCormick/Daat",
-      "responsibility": "Mapping / ACL",
+      "responsibility": "External interoperability / optional mapping and ACL (no active connection declared)",
       "group": "knowledge",
       "evidence_state": "documented_responsibility",
       "source": "docs/1-Overview/Components.md"

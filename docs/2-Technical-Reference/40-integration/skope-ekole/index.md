@@ -1,5 +1,7 @@
 # Skope ↔ kOA ↔ Ékole — integration boundary
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 **Classification:** current documentary mapping; adapter/handoff **proposed**, not qualified. Owner repositories are authoritative for product logic. The supplied snapshots are the evidence baseline.
 
 ## Data flow (current vs target)
@@ -13,7 +15,7 @@ Skope (generic tool): external project recipe + QID -> typed scope -> approved c
     +-- CURRENT: working ZIP + recipe + entity JSON + selection report
     +-- PROJECT OWNER: Kristal-Iroquoiens-Working (own seed, recipe and working storage)
     |
-    +-- PROPOSED: source-custody handoff -> Da’at mapping/ACL -> Kristal Authoring Kit
+    +-- PROPOSED: source-custody handoff -> Daat mapping/ACL -> Kristal Authoring Kit
                                                 -> Kristal owner validation/qualification
                                                 -> consumer read surface (Ékole / UCKK / Konstellation)
 ```
@@ -28,7 +30,7 @@ No endpoint/API contract between Skope and Ékole is implemented or accepted mer
 | Project recipe → Skope | project repository | `--db` + `--recipe` / `GET /api/config` | Skope UI / engine | **Implemented in separated Skope prototype; domain repo owns recipe** |
 | Skope → working export | Skope | `scope.recipe.json`, `scope.report.json`, `skeleton.graph.json`, entity JSON, snapshot manifest | offline local reader / human | **Implemented prototype; not Framework-v5 normative recipe** |
 | Skope → source acquisition/custody | Skope / origin source | pin + digest + scope + raw evidence | EncyKlopedia / Médiathèque (according to adopted owner contract) | **Proposed; receiving adapter/receipts not qualified** |
-| Skope → semantic compilation | reviewed working export | approved candidate mappings and sources | Da’at / Authoring Kit / Kristal | **Proposed; not qualified** |
+| Skope → semantic compilation | reviewed working export | approved candidate mappings and sources | Daat / Authoring Kit / Kristal | **Proposed; not qualified** |
 | Qualified Kristal → Ékole/UCKK | Kristal owner | pinned, qualified semantic/read artifact | Ékole-derived pedagogical projection; UCKK/Moodle | **No Skope-specific or Ékole-v10 E2E qualification** |
 | Ékole → Moodle | Ékole | `moodle-plan` / explicit bindings | Moodle `local_uckk` candidate | **Dry-run only; no confirmed live write** |
 

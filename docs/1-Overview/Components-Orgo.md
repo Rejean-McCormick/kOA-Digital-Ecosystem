@@ -1,5 +1,7 @@
 # Orgo
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 Orgo is the **operational/workflow system** of the kOA ecosystem. It owns work represented inside Orgo: Signals, WorkflowVersions, Cases, Tasks, IntegrationOperations and its outbox/retry state.
 
 It is not a global ecosystem control plane. Konnaxion retains civic/governance state, Kristal retains epistemic artifacts and policies, and kOA-Linux retains local host activation when deployed.
@@ -18,7 +20,7 @@ The target ecosystem protocol is Interaction Kernel (IK).
 
 - `governance.decision.execute/1.0.0`: Konnaxion DecisionRecord/authority context -> Orgo governed-work input;
 - `accountability.impact.publish/1.0.0`: Orgo execution impact -> Konnaxion accountability/read model;
-- Kristal-related work uses IK Profiles toward Da'at; Da'at translates at the Kristal boundary.
+- Kristal-related work uses IK Profiles toward Daat; Daat translates at the Kristal boundary.
 
 The current Orgo documentation defines a generic Orgo-owned integration bridge. That bridge is compatible with the architecture, but its existence does **not** by itself prove that a native Konnaxion or Kristal adapter is implemented or conformant.
 

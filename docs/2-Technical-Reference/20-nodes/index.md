@@ -7,7 +7,7 @@ Current authorities include:
 - Konnaxion — civic/public state;
 - Orgo — workflow/work state;
 - EncyKlopedia — source acquisition/evidence;
-- Da’at — mapping/ACL into Kristal;
+- Daat — mapping/ACL into Kristal;
 - Kristal — referent + epistemic artifacts;
 - UCKK / Univers-Cité — consumer projection/campus state;
 - kOA-Linux — platform composition/release contracts;

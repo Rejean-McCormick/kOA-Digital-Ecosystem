@@ -17,7 +17,7 @@ Roles OWNER/SOURCE/TARGET/COPY represent existing C0 references, distinct from d
 
 Discovery is bounded to descriptor names (JSON Schema, OpenAPI, AsyncAPI, profiles, protobuf/Avro and contract manifests). Only explicit JSON version fields are read; other formats are not assigned invented versions. Technical, archive, backup, test, example and nested-repository paths are excluded. Limits remain visible. No network crawl or owner execution. Candidate files are never presumed canonical.
 
-Private dossiers and generic AI mandates enumerate sources, hashes and native proof requests. They do not authenticate signed DaAT_Diag or other specialist evidence; trust anchors and attestation import are separate work. A7 and owner diagnostics remain independent. A12 metadata handoff requires separate private consent from A9/A11; no contract bodies, mandates, Git or public Pages writes. Coverage remains PARTIAL, qualification NOT_EVALUATED. See [current companion workflow](KOADIAG_OPERATIONS.md).
+Private dossiers and generic AI mandates enumerate sources, hashes and native proof requests. They do not authenticate signed Daat_Diag or other specialist evidence; trust anchors and attestation import are separate work. A7 and owner diagnostics remain independent. A12 metadata handoff requires separate private consent from A9/A11; no contract bodies, mandates, Git or public Pages writes. Coverage remains PARTIAL, qualification NOT_EVALUATED. See [current companion workflow](KOADIAG_OPERATIONS.md).
 
 ## A16 consolidation (consumer workflow)
 

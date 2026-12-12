@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Read-only DaAT 0.4.3 cross-owner snapshot observer.
+"""Read-only Daat 0.4.3 cross-owner snapshot observer.
 
 No owner CLI is executed, source bytes are never exported, and hashes are
-local consistency evidence only. NEVER turns a DaAT prototype into an IK/Kit
+local consistency evidence only. NEVER turns a Daat prototype into an IK/Kit
 profile, reviewer approval, a canonical Kristal or publication permission.
 """
 from __future__ import annotations
@@ -109,7 +109,7 @@ def _repo_paths(inventory: Path, workspace: Path | None, snapshot_root: Path | N
         if snapshot_root:
             path = snapshot_root / snapshot_name
             if role == 'daat' and not path.is_dir():
-                path = snapshot_root / 'Daat'  # optional DaAT snapshot
+                path = snapshot_root / 'Daat'  # optional Daat snapshot
         else:
             declared = found[0].get('local_root')
             parts = PureWindowsPath(declared).parts if isinstance(declared, str) else ()
@@ -257,7 +257,7 @@ def main(argv=None):
         else:
             print(payload, end='')
     except (ObservationError, OSError, AttributeError, TypeError) as exc:
-        ap.exit(2, 'DaAT owner readiness REFUSED: ' + str(exc) + '\n')
+        ap.exit(2, 'Daat owner readiness REFUSED: ' + str(exc) + '\n')
     return 0
 
 

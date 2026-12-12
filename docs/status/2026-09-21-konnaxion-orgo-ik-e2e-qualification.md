@@ -129,7 +129,7 @@ This report proves the selected application-level IK boundary in the tested loca
 - load, soak, failover, or multi-node high-availability characteristics;
 - kOA-Linux system-image or Release Set qualification;
 - IK adoption by unrelated subsystem boundaries;
-- Kristal/Da’at IK Profile conformance.
+- Kristal/Daat IK Profile conformance.
 
 Those remain separate owner-specific qualification concerns.
 

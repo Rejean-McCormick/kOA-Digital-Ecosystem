@@ -1,5 +1,7 @@
 # Operational integration artifacts
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 Operational state is mutable, transactional state owned by the product/component responsible for the domain. It remains outside Kristal even when knowledge is derived from it.
 
 Examples include Orgo Signal/WorkflowVersion/Case/Task/IntegrationOperation state, Konnaxion consultations/participants/votes/DecisionRecords, product identity/session state, outbox/retry/idempotency state and local activation/job state.
@@ -16,7 +18,7 @@ It should keep independent statuses for compilation, validation, recognition, pu
 
 An operational owner may publish an immutable export/snapshot for knowledge compilation or cross-system processing. The export remains evidence of source state at a declared revision/digest; it does not transfer ownership of the live source record.
 
-Da’at may transform such an export into Kristal State or another explicitly supported Kristal-native input. The resulting Kristal artifact is a new knowledge artifact with provenance back to the source export, not a replacement operational record.
+Daat may transform such an export into Kristal State or another explicitly supported Kristal-native input. The resulting Kristal artifact is a new knowledge artifact with provenance back to the source export, not a replacement operational record.
 
 ## kOA-Linux Release Set
 

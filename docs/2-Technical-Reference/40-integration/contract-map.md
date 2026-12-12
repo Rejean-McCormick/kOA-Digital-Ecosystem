@@ -1,5 +1,7 @@
 # Ecosystem contract map
 
+**Current scope (2026-12-12, operator-declared):** Daat is the external-system interoperability boundary. No Daat connection is currently active. Internal owner-to-owner interactions use explicitly adopted contracts and IK where applicable; Daat is not a mandatory internal intermediary. Historical v6 routes and local adapter capabilities are retained as references, not as deployed connections or qualified integrations. See the current status record.
+
 **Status:** current ecosystem-level reference map
 
 This page maps important **cross-owner boundaries**. It does not duplicate owner contracts.
@@ -12,9 +14,9 @@ This page maps important **cross-owner boundaries**. It does not duplicate owner
 |---|---|---|---|---|---|
 | Civic decision → governed work | Konnaxion / eThikos | `governance.decision.execute/1.0.0` via IK | Orgo | Konnaxion owns DecisionRecord; Orgo owns resulting work state | **QUALIFIED** integrated local runtime |
 | Durable work impact → civic/accountability state | Orgo | `accountability.impact.publish/1.0.0` via IK | Konnaxion | Orgo owns delivery state; Konnaxion owns accepted impact/accountability state | **QUALIFIED**, including replay protections |
-| Acquired corpus evidence → epistemic build | EncyKlopedia | `encyklopedia.corpus-harvest-handoff/1.0.0` + IK `kristal.build.request/2.0.0` | Da’at → Kristal | EncyKlopedia owns acquisition evidence; Kristal owns resulting Kristal State artifacts | **Frozen contract baseline** |
-| Operational owner snapshot → Kristal State artifact | Orgo / Konnaxion / other owner | source-owned immutable export + provenance; Da’at mapping | Da’at → Kristal | Source owner retains live state; Kristal owns mapped Kristal State artifact | **Selective / owner-specific** |
-| Kristal artifact → Univers-Cité projection | Kristal / Da’at | IK `kristal.artifact.ready/2.0.0` + `uckk.univers-cite-projection/1.0.0` | UCKK / Univers-Cité | Kristal owns Kristal State; UCKK owns rebuildable presentation/projection state | **Frozen contract baseline** |
+| Acquired corpus evidence → epistemic build | EncyKlopedia | `encyklopedia.corpus-harvest-handoff/1.0.0` + IK `kristal.build.request/2.0.0` | Daat → Kristal | EncyKlopedia owns acquisition evidence; Kristal owns resulting Kristal State artifacts | **Frozen contract baseline** |
+| Operational owner snapshot → Kristal State artifact | Orgo / Konnaxion / other owner | source-owned immutable export + provenance; Daat mapping | Daat → Kristal | Source owner retains live state; Kristal owns mapped Kristal State artifact | **Selective / owner-specific** |
+| Kristal artifact → Univers-Cité projection | Kristal / Daat | IK `kristal.artifact.ready/2.0.0` + `uckk.univers-cite-projection/1.0.0` | UCKK / Univers-Cité | Kristal owns Kristal State; UCKK owns rebuildable presentation/projection state | **Frozen contract baseline** |
 | Kristal artifact → deployable knowledge runtime | Kristal | Runtime Pack semantics / source artifact status | kOA-Linux knowledge channel / Release Set | Kristal owns Kristal knowledge semantics; platform owns admission/compatibility | **Specified; release identity must be pinned per artifact** |
 | Admitted Runtime Pack → active runtime state | kOA-Linux platform coordination | kOA-Linux artifact/release contracts | `kristal_runtime` | `kristal_runtime` owns verification/active-state/receipts | platform contract |
 | Required privileged host transition | `kristal_runtime` / authorized platform flow | kOA-Linux node-local authorized operation | kOA Node Agent | Node Agent performs only the narrow privileged transition | platform-internal |
@@ -73,7 +75,7 @@ The following are **candidate or local-prototype boundaries only**; they do not 
 | Boundary | Producer | Consumer | Status / authority |
 | --- | --- | --- | --- |
 | Local Wikidata data → scoped working material | supported dump / Skope | Skope local UI / export | Implemented local prototype; **not** canon |
-| Reviewed Skope export → acquisition/mapping | Skope working snapshot | EncyKlopedia/Médiathèque, then Da’at/Authoring Kit as adopted | **Not integrated or qualified** |
+| Reviewed Skope export → acquisition/mapping | Skope working snapshot | EncyKlopedia/Médiathèque, then Daat/Authoring Kit as adopted | **Not integrated or qualified** |
 | Kristal artifacts → Ékole learning surfaces | Kristal owner | Ékole / UCKK | **Candidate;** workspaces are authoring stubs, v9/v10 E2E unqualified |
 | Ékole Moodle plan → Moodle | Ékole | local_uckk candidate | Dry run only; no confirmed Moodle writes |
 
