@@ -204,3 +204,7 @@ See [kOADiag operations (6.0.3/A14–A15)](docs/inventory/KOADIAG_OPERATIONS.md)
 - **[Inkuisite](https://github.com/Rejean-McCormick/Inkuisite)** ([Wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki)) is an independent competency examination engine originally designed for Ekole, intended for future UCKK integration and standalone use. In connected deployments, CertifiKation is the target registry for accepted results from Inkui and other producers.
 
 See the [C0 coordination supplement](docs/2-Technical-Reference/40-integration/kamel-inkuisite/README.md) and [additional repository inventory](docs/inventory/additional-repositories.v1.json). This records the owner-directed direction without changing the current 55-role target baseline, qualifying a runtime handoff or enrolling a repository in GitSink.
+
+
+<!-- ekoh-cloture-20261215 -->
+- [EkoH/FakePlant — état de qualification du 15 décembre 2026](docs/integration/EKOH_KATALYSE_CLOTURE_2026-12-15.md)
