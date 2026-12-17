@@ -1,0 +1,72 @@
+{
+  "format": "koa.keyflow.source-observations.v1",
+  "as_of": "2026-12-16",
+  "classification": "OBSERVED_SNAPSHOT",
+  "previous_scope_observation": "docserver-remote-reconciliation-2026-12-16.v1.json",
+  "observations": [
+    {
+      "status": "OBSERVED_SNAPSHOT",
+      "archive": "KeyFlow_Code_snapshot(1).zip",
+      "archive_sha256": "c34c65c20f77a77635766813efc2be12f98391206686f345bc78f8d582f1f24c",
+      "index": "KeyFlow_Index_Code_snapshot(1).txt",
+      "index_sha256": "a20e4bc311a8cd4528bd92de812d1841f2607e38787aa926d3a27f17211dcc55",
+      "source_root": "C:\\mycode\\KeyFlow\\KeyFlow",
+      "file_count": 32,
+      "snapshot_at": "2026-12-16T22:05:20.563571",
+      "exact_revision_verified": false,
+      "git_origin_verified": false,
+      "github_repo": "Rejean-McCormick/KeyFlow",
+      "github_repository_id": "1234316148",
+      "observed_version": "0.1.0",
+      "scope": "PUBLIC"
+    },
+    {
+      "status": "OBSERVED_SNAPSHOT",
+      "archive": "KeyFlow-Diag_Code_snapshot.zip",
+      "archive_sha256": "a2b014784d3aac9c61a2686ae6e188984b8d1461144ed476b2ac0a28adce7b66",
+      "index": "KeyFlow-Diag_Index_Code_snapshot.txt",
+      "index_sha256": "47f3a8b1c2a4ac16914e5ccab6e7358514d422081240fa86be3c9b287cf3ab3c",
+      "source_root": "C:\\mycode\\KeyFlow\\KeyFlow-Diag",
+      "file_count": 38,
+      "snapshot_at": "2026-12-16T22:05:20.430335",
+      "exact_revision_verified": false,
+      "git_origin_verified": false,
+      "github_repo": "Rejean-McCormick/KeyFlow-Diag",
+      "github_repository_id": "1498352827",
+      "observed_version": "0.1.0",
+      "scope": "PUBLIC"
+    },
+    {
+      "status": "OBSERVED_SNAPSHOT",
+      "archive": "KeyFlow.wiki_Code_snapshot.zip",
+      "archive_sha256": "92dcad6f22fc6ce518bbbf696144ccac50e0309a27c68a798897814dfd41d689",
+      "index": "KeyFlow.wiki_Index_Code_snapshot.txt",
+      "index_sha256": "39400c67eced66b70d96abe944d4fd0d99d2b96e0a4b6a7048266c68da3189b8",
+      "source_root": "C:\\mycode\\KeyFlow\\KeyFlow.wiki",
+      "file_count": 21,
+      "snapshot_at": "2026-12-16T22:05:20.631374",
+      "exact_revision_verified": false,
+      "git_origin_verified": false,
+      "github_wiki": "https://github.com/Rejean-McCormick/KeyFlow/wiki",
+      "kind": "WIKI_SNAPSHOT",
+      "code_authority": false
+    }
+  ],
+  "new_scope": {
+    "canonical": 55,
+    "additional": 19,
+    "companions": 3,
+    "code_roots_expected": 77,
+    "catalogue_projects_expected": 94,
+    "outside_code_expected": 17
+  },
+  "observed_diagnostic_configuration": {
+    "path": "levelupdiag.config.json",
+    "declared_target": "C:\\mycode\\UCKK\\KeyFlow(formulaires)",
+    "current_snapshot_target": "C:\\mycode\\KeyFlow\\KeyFlow",
+    "status": "STALE_DEFAULT_OBSERVED",
+    "note": "Diagnostic owner code was not changed; operator may select current root."
+  },
+  "qualification_authority": false,
+  "publication_authority": false
+}

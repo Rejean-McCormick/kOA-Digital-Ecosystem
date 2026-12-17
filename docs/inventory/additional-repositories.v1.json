@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility.",
   "repositories": [
     {
@@ -335,6 +335,70 @@
       "verified_remote_aliases": [
         "Rejean-McCormick/UCKK-Moodle"
       ]
+    },
+    {
+      "github_repo": "Rejean-McCormick/KeyFlow",
+      "github_url": "https://github.com/Rejean-McCormick/KeyFlow",
+      "local_root": "C:\\mycode\\KeyFlow\\KeyFlow",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1234316148",
+      "observed_version": "0.1.0",
+      "role": "Declarative multilingual form blueprints, reusable blocks, field identifiers, validation and local web preview; no production or integration qualification inferred.",
+      "source_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/keyflow-source-observations-2026-12-16.v1.json"
+      },
+      "qualification_authority": false,
+      "publication_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\KeyFlow\\KeyFlow.wiki",
+        "local_home": "C:\\mycode\\KeyFlow\\KeyFlow.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/KeyFlow/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/KeyFlow.wiki.git",
+        "status": "owner_snapshot_root_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/KeyFlow-Diag",
+      "github_url": "https://github.com/Rejean-McCormick/KeyFlow-Diag",
+      "local_root": "C:\\mycode\\KeyFlow\\KeyFlow-Diag",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1498352827",
+      "observed_version": "0.1.0",
+      "role": "Separate external-target diagnostic suite for KeyFlow; evidence and local smoke tests, no product or release authority.",
+      "source_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/keyflow-source-observations-2026-12-16.v1.json"
+      },
+      "qualification_authority": false,
+      "publication_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/Rejean-McCormick",
+      "github_url": "https://github.com/Rejean-McCormick/Rejean-McCormick",
+      "local_root": "C:\\mycode\\Rejean-McCormick",
+      "local_git_marker": "C:\\mycode\\Rejean-McCormick\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-17",
+      "github_repository_id": "1097711881",
+      "role": "Public GitHub profile and ecosystem atlas; navigation across registered, additional, companion and independent public repositories. Documentary and source capture only; no architecture, product state, contract, publication or qualification authority.",
+      "repository_relationship": "owner_namespace_local_checkout",
+      "local_origin_observation": {
+        "status": "OPERATOR_REPORTED_INSTALLER_CHECK",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/profile-source-observation-2026-12-17.v1.json",
+        "exact_checkout_reported": true,
+        "git_head": "UNKNOWN"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
     }
   ]
 }

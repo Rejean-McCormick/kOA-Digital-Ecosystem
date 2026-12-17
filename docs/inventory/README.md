@@ -7,7 +7,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 - [`GRAPH_FOCUS.md`](GRAPH_FOCUS.md) — guide to focused graph views.
 - [`graph-focus.v1.json`](graph-focus.v1.json) — typed focused paths, branches, contracts, documentary evidence, and maturity levels (separate from application qualification).
 - [`repositories.json`](repositories.json) — **Canonical machine-readable inventory**, 55 registered repositories.
-- [`additional-repositories.v1.json`](additional-repositories.v1.json) — registered additional owner repositories and associated wiki checkouts (Kin-City, Katalyse, LattiK, kOA-UI_Design-Definition, Khorus, Kamel and Inkuisite); shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
+- [`additional-repositories.v1.json`](additional-repositories.v1.json) — additional registered owner repositories, selected external references and associated documentation checkouts; shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
 - [**Key ecosystem repositories and tooling**](ECOSYSTEM_TOOLING.md) and [`companion-tools.v1.json`](companion-tools.v1.json) — verified GitHub links for **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)**, declared local checkouts, and their hinge roles. These companion tools do not change the 55-entry canonical inventory.
 - [**GitHub Audit operations and evidence**](GITHUB_AUDIT.md) — [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/), local scan and weekly GitHub observation.
 - [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json) — SHA-256 ledger for 53 offline code archives, with audit status `NOT_EVALUATED`.
@@ -105,3 +105,17 @@ The four MA-Gustave repositories are external public reference checkouts explici
 The operator confirms that Ekole-Atelier-Images is retired and superseded by [Iconik](https://github.com/Rejean-McCormick/Iconik), already in the canonical inventory. The old local checkout is retained as historical evidence, not a separate active code or documentary identity; no path deletion or Git origin change follows. The GitHub metadata lookup now confirms [BoKristal](https://github.com/Rejean-McCormick/BoKristal) and [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) as public, with their previously audited local roots unchanged. The earlier 404 and 76-root audit observations remain historical.
 
 Expected active scope: 55 canonical repositories, 17 additional repositories, 3 companion tools (75 code roots), and 93 distinct documentary entries, subject to a new local audit. See [remote reconciliation](docserver-remote-reconciliation-2026-12-16.v1.json). No target role, integration, release, publication or qualification decision is changed.
+
+## KeyFlow source roots — 2026-12-16 (after remote identity reconciliation)
+
+The owner supplied separate snapshots of [KeyFlow](https://github.com/Rejean-McCormick/KeyFlow) 0.1.0, [KeyFlow-Diag](https://github.com/Rejean-McCormick/KeyFlow-Diag) suite 0.1.0, and the KeyFlow wiki. Both repository identities are verified public on GitHub; exact local origins and HEAD remain to be verified. The previous `C:\mycode\KeyFlow` parent observation is historical and is superseded by the precise repository roots `C:\mycode\KeyFlow\KeyFlow` and `C:\mycode\KeyFlow\KeyFlow-Diag`. The wiki at `C:\mycode\KeyFlow\KeyFlow.wiki` belongs to KeyFlow; it is not an independent code identity. No owner source or diagnostic target configuration was changed. See [snapshot evidence and limitations](keyflow-source-observations-2026-12-16.v1.json).
+
+Expected active scope: 55 canonical, 19 additional, 3 companions (77 code roots); 94 distinct documentary identities and 17 outside the code scope, subject to local audit. No architectural admission, publication or qualification follows.
+
+## GitHub profile / ecosystem atlas — 2026-12-17
+
+[Rejean-McCormick/Rejean-McCormick](https://github.com/Rejean-McCormick/Rejean-McCormick) is the public GitHub profile and navigation atlas of the wider initiative, not a C0 architecture owner. The operator reports a successful clone at `C:\mycode\Rejean-McCormick` and a verified local README update. Public repository identity and default branch were checked separately on 2026-12-17; the exact local HEAD, independent local origin check and publication of the revised README remain unverified. See [profile source observation](profile-source-observation-2026-12-17.v1.json).
+
+Register this one checkout in the additional inventory for normal Doc Server source and documentary discovery. Do not create a duplicate local-only, wiki or companion identity. The 55 canonical repositories, 3 companions, prior documentary rules and historical evidence remain unchanged. No integration, GitSink enrollment or publication/qualification authorization follows.
+
+**Expected current scope:** 55 canonical + 20 additional + 3 companions = 78 declared code roots; 95 documentary entries, 17 outside the code scope, subject to a fresh local Doc Server audit. The additional registered profile is independent of the public atlas's broader repository directory.

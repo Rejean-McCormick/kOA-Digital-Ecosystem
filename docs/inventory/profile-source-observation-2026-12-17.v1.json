@@ -1,0 +1,42 @@
+{
+  "format": "koa.profile-source-observation.v1",
+  "as_of": "2026-12-17",
+  "classification": "USER_REPORTED_LOCAL_CHECKOUT",
+  "previous_scope_observation": "keyflow-source-observations-2026-12-16.v1.json",
+  "observation": {
+    "github_repo": "Rejean-McCormick/Rejean-McCormick",
+    "github_url": "https://github.com/Rejean-McCormick/Rejean-McCormick",
+    "github_repository_id": "1097711881",
+    "github_visibility": "PUBLIC",
+    "github_identity_verified_on": "2026-12-17",
+    "github_default_branch": "main",
+    "local_root": "C:\\mycode\\Rejean-McCormick",
+    "local_git_marker": "C:\\mycode\\Rejean-McCormick\\.git",
+    "operator_report": "Successful git clone from the exact HTTPS repository into the reported root, followed by profile-map installer Preview, Install and Verify PASS. The reported installer checks the Git root and origin. README changed locally; push not established by the supplied transcript.",
+    "local_git_origin_independently_verified": false,
+    "exact_revision_verified": false,
+    "remote_readme_publication_verified": false,
+    "wiki_local_root": null,
+    "documentation_selection": "normal additional registry discovery; no duplicate local-only or wiki identity",
+    "role": "Public navigation and documentary atlas outside the 55-role target baseline."
+  },
+  "previous_scope": {
+    "canonical": 55,
+    "additional": 19,
+    "companions": 3,
+    "code_roots_observed": 77,
+    "catalogue_projects_observed": 94,
+    "outside_code_observed": 17
+  },
+  "new_scope": {
+    "canonical": 55,
+    "additional": 20,
+    "companions": 3,
+    "code_roots_expected": 78,
+    "catalogue_projects_expected": 95,
+    "outside_code_expected": 17
+  },
+  "acceptance_gate": "Run a new local Doc Server catalogue audit. Counts are expected, not a live-audit result.",
+  "publication_authority": false,
+  "qualification_authority": false
+}
