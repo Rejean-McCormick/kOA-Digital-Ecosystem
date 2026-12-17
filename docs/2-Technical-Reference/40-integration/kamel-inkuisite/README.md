@@ -73,3 +73,7 @@ Existing CertifiKation `Evaluation` is tied to a numerical score and certificati
 - Konnaxion and Orgo snapshots: CertifiKation/EkoH documentation and Orgo `docs/Technical-Reference/ESCO_WORK_REFERENCES.md`, as reconciled in the Inkui alignment document.
 
 See [FC-11](../../../target/functional-chains/chains/FC-11-learning-delivery.md), [FC-21](../../../target/functional-chains/chains/FC-21-creative-assets.md) and [owner boundaries](../../../target/BOUNDARIES.md) in a complete C0 checkout. The supplied C0 snapshot omits `docs/target/`; this supplement does not overwrite or reconstruct those canonical sources.
+
+## Later source reconciliation — 2026-12-16
+
+The December 16 Inkui snapshot still declares 0.1.0 and contains the executable local engine, 202 draft banks, evaluation artifacts and the November 11 Ekole/Orgo evidence note. The three historical aligned-archive documents `docs/08_ECOSYSTEM_ALIGNMENT.md`, `docs/09_CERTIFIKATION_HANDOFF.md` and `docs/10_ALIGNMENT_VERIFICATION.md` are absent from this newer supplied ZIP. Preserve the December 8 user decisions, but do not infer their implementation. The [dated reconciliation](../kor-khorus-inkuisite/README.md) identifies observed source anchors and receiver gates.

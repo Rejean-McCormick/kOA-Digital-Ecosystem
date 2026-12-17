@@ -300,6 +300,11 @@
       "id": "konnaxion-levelupdiag-backend",
       "target_service": "konnaxion-api",
       "note": "Django runtime probe is not a new service."
+    },
+    {
+      "id": "kor-koali-to-orgo",
+      "target_service": "orgo-koali-api",
+      "note": "Kor koali.integration.json observes Orgo API default 21115; no bilateral deployment or adoption established."
     }
   ],
   "unresolved_observations": [
@@ -308,11 +313,36 @@
       "port": 8011,
       "source": "docs/2-Technical-Reference/40-integration/orgo-konnaxion/uckk-a014-validation-2026-09-12.md",
       "status": "historical-observation-only; owner and target port to confirm"
+    },
+    {
+      "system": "kor-service",
+      "port": 8080,
+      "source": "docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md",
+      "status": "observed standalone CLI default; target TBD; NOT_ALLOCATED"
+    },
+    {
+      "system": "kor-koali-service",
+      "port": 8305,
+      "source": "docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md",
+      "status": "observed Koali launcher default; target TBD; NOT_ALLOCATED"
+    },
+    {
+      "system": "khorus",
+      "port": 4173,
+      "source": "docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md",
+      "status": "observed local web default; possible collision with legacy Koali Spaces 4173; target TBD; NOT_ALLOCATED"
+    },
+    {
+      "system": "inkuisite",
+      "port": 8871,
+      "source": "docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md",
+      "status": "observed local workshop default; target TBD; NOT_ALLOCATED"
     }
   ],
   "evidence": [
     "docs/2-Technical-Reference/40-integration/skope-ekole/local-ports.md",
     "docs/inventory/apps-skope-ekole.json",
-    "docs/2-Technical-Reference/40-integration/orgo-konnaxion/uckk-a014-validation-2026-09-12.md"
+    "docs/2-Technical-Reference/40-integration/orgo-konnaxion/uckk-a014-validation-2026-09-12.md",
+    "docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md"
   ]
 }

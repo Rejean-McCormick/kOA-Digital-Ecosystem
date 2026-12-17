@@ -208,3 +208,9 @@ See the [C0 coordination supplement](docs/2-Technical-Reference/40-integration/k
 
 <!-- ekoh-cloture-20261215 -->
 - [EkoH/FakePlant — état de qualification du 15 décembre 2026](docs/integration/EKOH_KATALYSE_CLOTURE_2026-12-15.md)
+
+## Additional application reconciliation — 2026-12-16
+
+[Kor, Khorus and Inkuisite](docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) — offline owner-source reconciliation, local capabilities, observed contracts and explicit cross-owner gates. The canonical 55-role target and published graph are unchanged; no new deployment or release is claimed.
+
+**Kor identity and KorDiag:** the [Kor](https://github.com/Rejean-McCormick/Kor) public GitHub identity is confirmed on 2026-12-16. KorDiag 1.3.0 is separately recorded under its newly verified public GitHub identity and observed diagnostic snapshot, with [evidence limits](docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).

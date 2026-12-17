@@ -83,3 +83,17 @@ asserted.
 | Inkuisite | Competency examination instruments, grading, review, source results and feedback | Curriculum, official connected registry records, certification or EkoH reputation |
 
 See the [coordination supplement](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md). These are additional owner identities; no deployed interaction or target-baseline revision is asserted.
+
+## Additional applications — 2026-12-16
+
+| Product | Owns | Does not own |
+|---|---|---|
+| Kor | Personal mobile UX, authorized owner-surface rendering, attention, capture, offline queues and delivery | Worlds, civic/work state, owner permission/outcome, canonical IK semantics |
+| Khorus | Local vocal practice, solfege, repertoire, measured pitch/rhythm and profile reports | Curriculum, formal assessment/credential, voice classification or cross-system canon |
+| Inkuisite | Exams, approved items, frozen exam, attempts, grading and review, feedback and source results | Longitudinal learning authority, registry acceptance, certification or inferred mastery |
+
+See the [dated supplement](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).
+
+### KorDiag — independent diagnostic tool
+
+KorDiag observes Kor service, native Android, adaptive surfaces, offline/capture behavior, security and integration/release evidence. It owns its diagnostic campaigns and integrity-linked reports; it cannot confer release/admission authority. See [Kor and KorDiag](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).

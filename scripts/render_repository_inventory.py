@@ -66,7 +66,24 @@ def render(root: Path = ROOT) -> str:
             wiki = row.get('wiki')
             wiki_cell = f'[{row["github_repo"].split("/")[-1]}.wiki]({wiki["github_url"]}) · `{wiki.get("local_home") or wiki["local_root"]}`' if wiki else '—'
             status = f'`{row["status"]}`' + (f'; wiki: `{wiki["status"]}`' if wiki else '')
-            lines.append(f'| [{row["github_repo"].split("/")[-1]}]({row["github_url"]}) | `{row["local_root"]}` | {wiki_cell} | {status} |')
+            if row.get('latest_snapshot_observation'):
+                status += f'; version `{row["observed_version"]}` · {_offline_observation(row)}'
+            label = row["github_repo"].split("/")[-1]
+            link = f'[{label}]({row["github_url"]})' if row.get("github_url") else f'`{label}`'
+            lines.append(f'| {link} | `{row["local_root"]}` | {wiki_cell} | {status} |')
+        local = json.loads(additional_path.read_text(encoding='utf-8')).get('local_snapshot_repositories', [])
+        if local:
+            lines += ['', '### Additional local snapshot identities (remote pending)', '',
+                      'Local-only IDs are not GitHub identities, GitSink entries or canonical roles.', '',
+                      '| Product | Local snapshot ID | Reported source root | Version / evidence |',
+                      '|---|---|---|---|']
+            for row in sorted(local, key=lambda x: x['id'].casefold()):
+                key = row['id'].casefold()
+                if key in seen or row.get('github_repo') is not None or row.get('github_url') is not None:
+                    raise ValueError('Invalid or duplicate local snapshot identity: ' + row['id'])
+                seen.add(key)
+                version = row['observed_version']
+                lines.append(f'| {row["name"]} | `{row["id"]}` | `{row["local_root"]}` | `{version}` · {_offline_observation(row)} |')
     lines += [
         '', '## Interpretation and authority', '',
         '- `source_root_observed_in_smartdump_remote_unverified`: local path recorded by a snapshot, not proof of current GitHub origin or permissions.',

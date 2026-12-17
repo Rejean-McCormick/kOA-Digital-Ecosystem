@@ -7,6 +7,12 @@ on:
       - 'docs/2-Technical-Reference/40-integration/kristal-v10-alignment/**'
       - 'docs/2-Technical-Reference/40-integration/knowledge-projection-contract-set.json'
       - 'docs/2-Technical-Reference/40-integration/contract-map.md'
+      - 'docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/**'
+      - 'docs/inventory/additional-repositories.v1.json'
+      - 'docs/inventory/owner-source-observations-2026-12-16.v1.json'
+      - 'docs/inventory/contract-registry.v1.json'
+      - 'scripts/validate_contract_registry.py'
+      - 'tests/test_additional_applications_20261216.py'
       - 'docs/status/current.md'
       - 'docs/target/**'
       - 'docs/wiki/**'
@@ -66,6 +72,7 @@ jobs:
           python-version: '3.11'
       - run: python scripts/dev_ports.py validate
       - run: python scripts/validate_c0_coordination.py
+      - run: python scripts/validate_contract_registry.py --additional-only
       - run: python scripts/validate_documentation_audit.py
       - run: python scripts/validate_tandem_vps_profile.py
       - run: python scripts/validate_target_architecture.py

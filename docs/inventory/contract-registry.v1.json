@@ -965,5 +965,308 @@
       "path": "docs/2-Technical-Reference/10-system/authority-map.md",
       "sha256": "5044cf04b7f25ca2b20907cd0db8a563f5da34781e760d4876c6f02d690644db"
     }
+  ],
+  "additional_owner_candidates": [
+    {
+      "id": "kor.surface/1.2",
+      "observed_repository": "Rejean-McCormick/Kor",
+      "version": "1.2",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/owner-surface.schema.json",
+          "sha256": "28914aa30964d68dce7f504952e6ef8f809f27e28132bb114e283b3c25f81851"
+        }
+      ],
+      "note": "Supports 1.0, 1.1, 1.2; Konnaxion/Orgo publisher conformance pending."
+    },
+    {
+      "id": "korio/2.0",
+      "observed_repository": "Rejean-McCormick/Kor",
+      "version": "2.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/korio.schema.json",
+          "sha256": "81e532d51261fecb9bc1d015fa947d4a68b8cd49b4206ac873fa1c5d0a6fe46d"
+        }
+      ],
+      "note": "Human projection of IK; not an authority envelope."
+    },
+    {
+      "id": "kor.pending-interaction-schema",
+      "observed_repository": "Rejean-McCormick/Kor",
+      "version": "2.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/pending-interaction.schema.json",
+          "sha256": "a7df863fb79e8a6178b8dbd8e306b1022b6fdcca3ac140f1bfb221cfc91f0b68"
+        }
+      ],
+      "note": "Local complete IK envelope queue; schema ID version 2.0."
+    },
+    {
+      "id": "kor.service.openapi",
+      "observed_repository": "Rejean-McCormick/Kor",
+      "version": "0.7.0",
+      "state": "LOCAL_API_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "openapi/kor-service.openapi.json",
+          "sha256": "584e6bc3273ec3a9c474593a1a70bf078d92063431027baca6b843809e7769e7"
+        }
+      ],
+      "note": "Owner service API; deployed client qualification pending."
+    },
+    {
+      "id": "kor.orgo-binding",
+      "observed_repository": "Rejean-McCormick/Kor",
+      "version": "1.1.0",
+      "state": "PINNED_CONSUMER_COPY_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "deployments/orgo/ik.lock.json",
+          "sha256": "dc1c4ca60048951f1bc1ea647350b746339c4326b209b93940588cffb47218a8"
+        },
+        {
+          "path": "deployments/orgo/profiles/orgo.work.status.submit-1.1.0.profile.json",
+          "sha256": "012bbea372fa8a9542ed3a4a2bbf50cf0581df31ae0467d89904e2f959bb3351"
+        },
+        {
+          "path": "deployments/orgo/profiles/work-status-submit-1.1.0.schema.json",
+          "sha256": "7e3b0d2719b4123c57e16e733a6c344b6aa8855aeba9f630ddf1032daac02b25"
+        }
+      ],
+      "note": "References Orgo-owned orgo.work.status.submit/1.1.0 and IK 1.1; copies held by Kor; no authoritative version/adoption assertion."
+    },
+    {
+      "id": "khorus-song-prototype-1",
+      "observed_repository": "Rejean-McCormick/Khorus",
+      "version": "1",
+      "state": "LOCAL_FORMAT_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "src/song-package.ts",
+          "sha256": "a2e9708a5b3b05642829b86a168f05dda05f38f691d6026195a8c0e4aab24092"
+        }
+      ],
+      "note": "Prototype melody ZIP; local approval required, rights unknown."
+    },
+    {
+      "id": "khorus.voice-range-record",
+      "observed_repository": "Rejean-McCormick/Khorus",
+      "version": "1",
+      "state": "LOCAL_FORMAT_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "src/voice-range.ts",
+          "sha256": "bab0ebee53fb2623b7582770063142aaed633ec22c20bceb12b49d946b96f69a"
+        },
+        {
+          "path": "src/storage.ts",
+          "sha256": "9b6cd1378c8f040a6fcb2d63d0d0a9522874ee5228a2df6bda02399fc037d5d0"
+        }
+      ],
+      "note": "Local optional VoiceRangeRecord v1; not a shared competency exchange."
+    },
+    {
+      "id": "khorus.design-contracts",
+      "observed_repository": "Rejean-McCormick/Khorus",
+      "version": "1",
+      "state": "DESIGN_REFERENCE_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "src/contracts.ts",
+          "sha256": "6553c2c85165399e670ffac4a0ca6657e99cc191ddb80adff7fbb5ec4a76a220"
+        },
+        {
+          "path": "docs/contracts/song-manifest.schema.json",
+          "sha256": "b16ae20feec043eea2d2b5cfc4812341882b1c0abdaad98777618cebcbf8853d"
+        }
+      ],
+      "note": "Design references, not adopted external interface."
+    },
+    {
+      "id": "inkui.bank/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/bank.schema.json",
+          "sha256": "053186d4e572e8e7be343a5246aa49c4c52c98fba3ea437f2dbd769a743de4ae"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "inkui.blueprint/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/blueprint.schema.json",
+          "sha256": "af6575089179d31eed84bfcd2182a616707b04d5dd35b9a1c824de357a004f04"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "inkui.exam-student/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/exam-student.schema.json",
+          "sha256": "8025ba73d983446a4df8ddcb13ad6378880ccb80d9ee1a85e9f978ebff294f7c"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "inkui.exam-private/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/exam-private.schema.json",
+          "sha256": "0cc67119874ee3ea033e735a7f2aaab1fdbca2db136757a4c7f04eacfffd7b5e"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "inkui.attempt/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/attempt.schema.json",
+          "sha256": "52eb34c07d55eb8199e2969fcb979ef13bcbaf644e9934bdc4f748da602efe99"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "inkui.reviews/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/reviews.schema.json",
+          "sha256": "1c77eb59bc4f5d0b3cb36572c90bcbdcf2d8b55195bc8aa9a701064a4bf42daa"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "inkui.result/1.0",
+      "observed_repository": "Rejean-McCormick/Inkuisite",
+      "version": "1.0",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/result.schema.json",
+          "sha256": "01d4241c651be4feb1c217d8801fb4b4f7cca6a6bbde89d36a3d896b553b1c82"
+        }
+      ],
+      "note": "Local owner artifact; no receiver adoption implied."
+    },
+    {
+      "id": "kordiag.report.v1",
+      "observed_repository": "Rejean-McCormick/KorDiag",
+      "version": "1",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/report.schema.json",
+          "sha256": "28431a28d8d96d536464351d05870c1e1f03ca68c5c67ac664345e364f374cb3"
+        }
+      ],
+      "note": "Diagnostic level report; does not authorize release."
+    },
+    {
+      "id": "kordiag.summary.v1",
+      "observed_repository": "Rejean-McCormick/KorDiag",
+      "version": "1",
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/summary.schema.json",
+          "sha256": "2aaa915245866b4730d1b8d5d98e685f4220b0401d8bccdd3ae19be3a4e62a17"
+        }
+      ],
+      "note": "Diagnostic campaign summary; verdict is scoped to the tested subject."
+    },
+    {
+      "id": "kordiag.qualification-binding",
+      "observed_repository": "Rejean-McCormick/KorDiag",
+      "version": null,
+      "state": "OWNER_SCHEMA_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "schemas/qualification.schema.json",
+          "sha256": "cf050f9941095c7c8ae4dce23b145a1a60b177a4b62d7cf5733876382829aa8d"
+        }
+      ],
+      "note": "Owner schema has no explicit version identifier; digest binding is not an independent signature or release authorization."
+    },
+    {
+      "id": "kordiag.local-sha256.v1",
+      "observed_repository": "Rejean-McCormick/KorDiag",
+      "version": "1",
+      "state": "LOCAL_FORMAT_OBSERVED",
+      "qualification": "NOT_EVALUATED",
+      "source_observation": "docs/inventory/owner-source-observations-2026-12-16.v1.json",
+      "files": [
+        {
+          "path": "kordiag_core/evidence_integrity.py",
+          "sha256": "813a0dddd9910cec914379f829c602bf7702823b397d78a2e77e325f6770c9b4"
+        }
+      ],
+      "note": "Local evidence seal and read-only verify-run; external digest anchor or independent signature needed for stronger provenance; historical unsealed runs rejected."
+    }
   ]
 }

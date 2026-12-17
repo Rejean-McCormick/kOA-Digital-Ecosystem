@@ -1,0 +1,326 @@
+{
+  "format": "koa.owner-source-observations.v1",
+  "as_of": "2026-12-16",
+  "classification": "OBSERVED_SNAPSHOT",
+  "scope": "Offline source metadata only; not Git HEAD, local Git origin, admission, release or integration evidence. Capture times are from the supplied external indexes where available; KorDiag has an embedded ZmartZnap source-root index. Separate GitHub identity metadata records repository existence/visibility only.",
+  "canonical_baseline_count": 55,
+  "observations": [
+    {
+      "owner_id": "Rejean-McCormick/Kor",
+      "archive": "kor_Code_snapshot(1).zip",
+      "archive_sha256": "6d69bd1cf8007571345c92d73d2ed3b4678d2dbb9b27a1c0b673e8b95cf765ba",
+      "declared_source_root": "C:\\mycode\\Kor\\kor",
+      "external_index_generated_at_local": "2026-12-16T18:20:44.812992",
+      "observed_version": "0.7.0",
+      "version_source": "pyproject.toml",
+      "status": "OBSERVED_SNAPSHOT",
+      "git_origin": "UNKNOWN",
+      "git_head": "UNKNOWN",
+      "qualification": "NOT_EVALUATED",
+      "source_files": [
+        {
+          "path": "README.md",
+          "sha256": "e9f5d638665360c81a18385f550b9a5806588f1a2736f906fde351c92323761f"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "843c91460769356e890ff3d506a17bd4b70de27660f868d458121366913fbaa7"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "876fbcc1af7183043e3956f8b5c94d4f752697d7d4fc7e8d0fcff3e9add1d88d"
+        },
+        {
+          "path": "VALIDATION.md",
+          "sha256": "dd86577f40d07556eafd35cad5990898637238cc7d64418fd0aef0bbd9d61b62"
+        },
+        {
+          "path": "evidence/release-status.json",
+          "sha256": "96b3ebee666448adc8324493a40a43992fc60391fb382feb60f8948f47c98471"
+        },
+        {
+          "path": "docs/56_INTERACTION_KERNEL_ALIGNMENT.md",
+          "sha256": "2a5855a53574f68738cee9fbc5b68d14173a739628c3a7defe11aacb8fe19498"
+        },
+        {
+          "path": "docs/58_ADAPTIVE_SURFACE_MODEL.md",
+          "sha256": "0b78ddc1459caec17b189e7bbaccf19dbe3cb5b22245f23a31e7211d9dd4c114"
+        },
+        {
+          "path": "docs/59_ATTENTION_AND_INTERRUPTION_POLICY.md",
+          "sha256": "d350fa26da07b666c94126231db870fd29dde8bd40275f926b94e869517b4fc5"
+        },
+        {
+          "path": "koali.integration.json",
+          "sha256": "19dd83c3977f0dfebb5acada3f63a2a1d39931d85a99a1caa46055ef6bdb0716"
+        },
+        {
+          "path": "src/kor_service/cli.py",
+          "sha256": "f012f8b38679aecceff3c50292272d29b52dcb68edf95e738f2b15d62e10131f"
+        },
+        {
+          "path": "deployments/orgo/README.md",
+          "sha256": "2168d0367d6eee56ae59d6993215fe7e3336f146f4f08919873027f23c7c2936"
+        },
+        {
+          "path": "deployments/orgo/ik.lock.json",
+          "sha256": "dc1c4ca60048951f1bc1ea647350b746339c4326b209b93940588cffb47218a8"
+        },
+        {
+          "path": "deployments/orgo/orgo_binding.py",
+          "sha256": "0fbbcd9e8f133914868223baeaa646fac66682bba4ef11c0a63f191daee90098"
+        },
+        {
+          "path": "deployments/orgo/profiles/orgo.work.status.submit-1.1.0.profile.json",
+          "sha256": "012bbea372fa8a9542ed3a4a2bbf50cf0581df31ae0467d89904e2f959bb3351"
+        },
+        {
+          "path": "deployments/orgo/profiles/work-status-submit-1.1.0.schema.json",
+          "sha256": "7e3b0d2719b4123c57e16e733a6c344b6aa8855aeba9f630ddf1032daac02b25"
+        },
+        {
+          "path": "tests/test_orgo_binding.py",
+          "sha256": "5874ece1796ac8145a21338b9fdb661808d43ff525f50bedb6597e88cdb0d132"
+        },
+        {
+          "path": "schemas/owner-surface.schema.json",
+          "sha256": "28914aa30964d68dce7f504952e6ef8f809f27e28132bb114e283b3c25f81851"
+        },
+        {
+          "path": "schemas/korio.schema.json",
+          "sha256": "81e532d51261fecb9bc1d015fa947d4a68b8cd49b4206ac873fa1c5d0a6fe46d"
+        },
+        {
+          "path": "schemas/pending-interaction.schema.json",
+          "sha256": "a7df863fb79e8a6178b8dbd8e306b1022b6fdcca3ac140f1bfb221cfc91f0b68"
+        },
+        {
+          "path": "openapi/kor-service.openapi.json",
+          "sha256": "584e6bc3273ec3a9c474593a1a70bf078d92063431027baca6b843809e7769e7"
+        }
+      ],
+      "previous_observation_owner_id": "LocalSnapshot/kor",
+      "github_identity": {
+        "status": "VERIFIED_PUBLIC_REPOSITORY",
+        "verified_on": "2026-12-16",
+        "github_url": "https://github.com/Rejean-McCormick/Kor",
+        "repository_id": 1499927944,
+        "source": "GitHub REST repository metadata; distinct from checkout verification"
+      },
+      "local_git_marker_reported_by_owner": "C:\\mycode\\Kor\\kor\\.git"
+    },
+    {
+      "owner_id": "Rejean-McCormick/Khorus",
+      "archive": "Khorus_Code_snapshot(1).zip",
+      "archive_sha256": "7a7c0a377931b14363866b85758d24801d6af8525fd535a3cabbc96dfd45e73a",
+      "declared_source_root": "C:\\mycode\\Ekole\\Khorus\\Khorus",
+      "external_index_generated_at_local": "2026-12-16T18:20:43.600660",
+      "observed_version": "0.6.4+range.1",
+      "version_source": "package.json",
+      "status": "OBSERVED_SNAPSHOT",
+      "git_origin": "UNKNOWN",
+      "git_head": "UNKNOWN",
+      "qualification": "NOT_EVALUATED",
+      "source_files": [
+        {
+          "path": "README.md",
+          "sha256": "53af94b3f85110f77b9326595d81cd23bf481d5702f58a488bb1d85f0bd7b0dd"
+        },
+        {
+          "path": "package.json",
+          "sha256": "9adda6b28ebb0439a3782ed512d0298a9299b31e6e5a3c2e107166a994ac3ea5"
+        },
+        {
+          "path": "docs/35-RELEASE-v0.6.4-solfege.3.md",
+          "sha256": "01c4d6c00d0ce8839623052c66d5dea08a1314084cb1ef562ce4bf9421cd39e0"
+        },
+        {
+          "path": "docs/36-RELEASE-v0.6.4-range.1.md",
+          "sha256": "ac8569b79bf1bf8f77d6afbe7c1a185a80082d7233f8fb303caf79109fcd88c0"
+        },
+        {
+          "path": "src/song-package.ts",
+          "sha256": "a2e9708a5b3b05642829b86a168f05dda05f38f691d6026195a8c0e4aab24092"
+        },
+        {
+          "path": "src/storage.ts",
+          "sha256": "9b6cd1378c8f040a6fcb2d63d0d0a9522874ee5228a2df6bda02399fc037d5d0"
+        },
+        {
+          "path": "src/voice-range.ts",
+          "sha256": "bab0ebee53fb2623b7582770063142aaed633ec22c20bceb12b49d946b96f69a"
+        },
+        {
+          "path": "src/contracts.ts",
+          "sha256": "6553c2c85165399e670ffac4a0ca6657e99cc191ddb80adff7fbb5ec4a76a220"
+        },
+        {
+          "path": "docs/contracts/song-manifest.schema.json",
+          "sha256": "b16ae20feec043eea2d2b5cfc4812341882b1c0abdaad98777618cebcbf8853d"
+        },
+        {
+          "path": "tools/serve.mjs",
+          "sha256": "b07f3efb286ecaf262a47e1e3ce31f9315f949540d61675e0e44534900efed70"
+        }
+      ]
+    },
+    {
+      "owner_id": "Rejean-McCormick/Inkuisite",
+      "archive": "Inkuisite_Code_snapshot(1).zip",
+      "archive_sha256": "cee4bf010121c07432a2ffb8380069bf7923d4e7547ab488dee61913c8b3618d",
+      "declared_source_root": "C:\\mycode\\Ekole\\Inkuisite",
+      "external_index_generated_at_local": "2026-12-16T18:20:44.001396",
+      "observed_version": "0.1.0",
+      "version_source": "pyproject.toml",
+      "status": "OBSERVED_SNAPSHOT",
+      "git_origin": "UNKNOWN",
+      "git_head": "UNKNOWN",
+      "qualification": "NOT_EVALUATED",
+      "source_files": [
+        {
+          "path": "README.md",
+          "sha256": "98cf4bddf999fbf2640edda5940c4873bb804aa0e8bf35217045cb6336628f55"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "b4a74b0216420a45474d3740559f323d60b3fc75e348cd7e71883222d5a277a4"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "9ebe1fb917bf0f044784a3aef9dfd4f088e4178109eec1a617f153b515c75c81"
+        },
+        {
+          "path": "docs/04_INTEGRATIONS.md",
+          "sha256": "3eeb809994f8b073fe72dbcefb117ba7dd5c0af2a2bcf647fdc59a9cac64b720"
+        },
+        {
+          "path": "docs/EKOLE_ORGO_PREUVES_SYNC.md",
+          "sha256": "16f0167f8784cd5c8f4635376ad0ffeee1a5d030b0bdc1ad829a0d2b032fb38d"
+        },
+        {
+          "path": "docs/validation-results.json",
+          "sha256": "294844b8b2d5b1ebde17a6474c151a6b7307ada7205c1cc4b878a22246c75fb1"
+        },
+        {
+          "path": "schemas/bank.schema.json",
+          "sha256": "053186d4e572e8e7be343a5246aa49c4c52c98fba3ea437f2dbd769a743de4ae"
+        },
+        {
+          "path": "schemas/blueprint.schema.json",
+          "sha256": "af6575089179d31eed84bfcd2182a616707b04d5dd35b9a1c824de357a004f04"
+        },
+        {
+          "path": "schemas/exam-student.schema.json",
+          "sha256": "8025ba73d983446a4df8ddcb13ad6378880ccb80d9ee1a85e9f978ebff294f7c"
+        },
+        {
+          "path": "schemas/exam-private.schema.json",
+          "sha256": "0cc67119874ee3ea033e735a7f2aaab1fdbca2db136757a4c7f04eacfffd7b5e"
+        },
+        {
+          "path": "schemas/attempt.schema.json",
+          "sha256": "52eb34c07d55eb8199e2969fcb979ef13bcbaf644e9934bdc4f748da602efe99"
+        },
+        {
+          "path": "schemas/reviews.schema.json",
+          "sha256": "1c77eb59bc4f5d0b3cb36572c90bcbdcf2d8b55195bc8aa9a701064a4bf42daa"
+        },
+        {
+          "path": "schemas/result.schema.json",
+          "sha256": "01d4241c651be4feb1c217d8801fb4b4f7cca6a6bbde89d36a3d896b553b1c82"
+        },
+        {
+          "path": "inkui/grading.py",
+          "sha256": "037b99cc737e0e46ba9aba4437512dddcd5788ff2cb0ea7857f3eaa4ac3caa19"
+        },
+        {
+          "path": "inkui/server.py",
+          "sha256": "9a347c92dc5b86cf99147eac614a031c82f07fd78a2a88a24ded42282b0dcf8e"
+        }
+      ]
+    },
+    {
+      "owner_id": "Rejean-McCormick/KorDiag",
+      "archive": "znapshot_KorDiag_12161841.zip",
+      "archive_sha256": "267fc6fac20fbf51efaeedf580f814f4fdd00b3cf2cbcdfa8783dfc07a433d38",
+      "declared_source_root": "C:\\mycode\\Kor\\KorDiag",
+      "capture_time_evidence": "Archive filename and embedded ZmartZnap SNAPSHOT_INDEX; no separate timestamped external index supplied",
+      "observed_version": "1.3.0",
+      "version_source": "pyproject.toml",
+      "status": "OBSERVED_SNAPSHOT",
+      "git_origin": "UNKNOWN",
+      "git_head": "UNKNOWN",
+      "qualification": "NOT_EVALUATED",
+      "github_identity": {
+        "status": "VERIFIED_PUBLIC_REPOSITORY",
+        "declared_on": "2026-12-16",
+        "verified_on": "2026-12-16",
+        "github_url": "https://github.com/Rejean-McCormick/KorDiag",
+        "repository_id": 1499931553,
+        "source": "GitHub REST repository metadata after operator creation; distinct from checkout verification"
+      },
+      "source_files": [
+        {
+          "path": "README.md",
+          "sha256": "3db2d50df44b1c4670c1d6fe09c0d8b89299207fdf098d85124e3a2b46ec3e35"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "8c84989e595ff6a54bd50f168f95b89f56ad850fdf8c9abf8f60224a0b925aed"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "ed682dd13093c86cc20df3a05091da5b775ff8c7286b7bee18b3cbe4bfdd5dc2"
+        },
+        {
+          "path": "VALIDATION.md",
+          "sha256": "fdad3f85ff7da384096fa7c2fff82cbd79f6e0bd74520f244e3117f6e71cd6a8"
+        },
+        {
+          "path": "SNAPSHOT_INDEX.txt",
+          "sha256": "139a2f819b496ee55c99dbd8870bc2c4d696dee46b9bb16622b41a0643b0dd6b"
+        },
+        {
+          "path": "kordiag_manifest.json",
+          "sha256": "e67d7d15635ebc853ee2bf06c13560846248b4e90766ce1c0ed67cadefd8c1f3"
+        },
+        {
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "25145318ba1452abfe61b598b591e9b0f71f0aa248890c698c91fe4ce6eda8f9"
+        },
+        {
+          "path": "docs/SECURITY_MODEL.md",
+          "sha256": "43ec28047fe87e1528c393b45973982aa315793bafac15d997456dc4424045e6"
+        },
+        {
+          "path": "docs/LEVELS.md",
+          "sha256": "33a0f6b7976d866d0865049d87ffcaae8df827ea3f68aefa2107d08183b7138f"
+        },
+        {
+          "path": "schemas/report.schema.json",
+          "sha256": "28431a28d8d96d536464351d05870c1e1f03ca68c5c67ac664345e364f374cb3"
+        },
+        {
+          "path": "schemas/summary.schema.json",
+          "sha256": "2aaa915245866b4730d1b8d5d98e685f4220b0401d8bccdd3ae19be3a4e62a17"
+        },
+        {
+          "path": "schemas/qualification.schema.json",
+          "sha256": "cf050f9941095c7c8ae4dce23b145a1a60b177a4b62d7cf5733876382829aa8d"
+        },
+        {
+          "path": "kordiag_core/evidence_integrity.py",
+          "sha256": "813a0dddd9910cec914379f829c602bf7702823b397d78a2e77e325f6770c9b4"
+        },
+        {
+          "path": "kordiag_core/cli.py",
+          "sha256": "5ec5474fa1eeedba1dde44413f6ced81bfc2cd5dc6b0b012b54c5a95b1173b1f"
+        },
+        {
+          "path": "tests/test_tandem_evidence_integrity.py",
+          "sha256": "9831b676eb0fc19549e4beaa4d0e34058f370ed3fb66a887c8bdd6b426f64f50"
+        }
+      ]
+    }
+  ]
+}

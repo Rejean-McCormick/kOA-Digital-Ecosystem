@@ -74,13 +74,23 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 
 | Repository | Reported local checkout root | Wiki / reported local path | Verification |
 |---|---|---|---|
-| [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | `C:\mycode\Ekole\Inkuisite` | [Inkuisite.wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki) · `Unknown` | `github_verified_local_origin_unverified`; wiki: `user_supplied_url_remote_unverified` |
+| [Ars-Magna-Defluens](https://github.com/MA-Gustave/Ars-Magna-Defluens) | `C:\mycode\Grammatical-Framework\ars-magna-defluens` | — | `github_and_local_origin_observed` |
+| [GF_Observatory](https://github.com/MA-Gustave/GF_Observatory) | `C:\mycode\Grammatical-Framework\GF_Observatory` | — | `github_and_local_origin_observed` |
+| [GF_RGL_AI_Compendium](https://github.com/MA-Gustave/GF_RGL_AI_Compendium) | `C:\mycode\Grammatical-Framework\GF_RGL_AI_Compendium` | — | `github_and_local_origin_observed` |
+| [GF_Wordbench](https://github.com/MA-Gustave/GF_Wordbench) | `C:\mycode\Grammatical-Framework\GF_Wordbench` | — | `github_and_local_origin_observed` |
+| [BoKristal](https://github.com/Rejean-McCormick/BoKristal) | `C:\mycode\BoKristal\BoKristal` | — | `github_and_local_origin_observed` |
+| [Grammatical-Framework-Albanian](https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian) | `C:\mycode\Grammatical-Framework\Grammatical_Framework-Albanian` | — | `github_and_local_origin_observed` |
+| [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | `C:\mycode\Ekole\Inkuisite` | [Inkuisite.wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki) · `Unknown` | `github_verified_local_origin_unverified`; wiki: `user_supplied_url_remote_unverified`; version `0.1.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
 | [Kamel](https://github.com/Rejean-McCormick/Kamel) | `C:\mycode\Kamel\Kamel` | — | `user_declared_identity_snapshot_observed` |
 | [Katalyse](https://github.com/Rejean-McCormick/Katalyse) | `C:\mycode\Katalyse\Katalyse` | [Katalyse.wiki](https://github.com/Rejean-McCormick/Katalyse/wiki) · `C:\mycode\Katalyse\Katalyse.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
-| [Khorus](https://github.com/Rejean-McCormick/Khorus) | `C:\mycode\Ekole\Khorus\Khorus` | [Khorus.wiki](https://github.com/Rejean-McCormick/Khorus/wiki) · `C:\mycode\Ekole\Khorus\Khorus.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
+| [Khorus](https://github.com/Rejean-McCormick/Khorus) | `C:\mycode\Ekole\Khorus\Khorus` | [Khorus.wiki](https://github.com/Rejean-McCormick/Khorus/wiki) · `C:\mycode\Ekole\Khorus\Khorus.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified`; version `0.6.4+range.1` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
 | [Kin-City](https://github.com/Rejean-McCormick/Kin-City) | `C:\mycode\Kin_City\Kin-City` | [Kin-City.wiki](https://github.com/Rejean-McCormick/Kin-City/wiki) · `C:\mycode\Kin_City\Kin-City.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [kOA-UI_Design-Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition) | `C:\mycode\kOA_Digital_Ecosystem\kOA-UI_Design-Definition` | [kOA-UI_Design-Definition.wiki](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition/wiki) · `C:\mycode\kOA_Digital_Ecosystem\kOA-UI_Design-Definition.wiki` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
+| [Kor](https://github.com/Rejean-McCormick/Kor) | `C:\mycode\Kor\kor` | — | `github_verified_local_origin_unverified`; version `0.7.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
+| [KorDiag](https://github.com/Rejean-McCormick/KorDiag) | `C:\mycode\Kor\KorDiag` | — | `github_verified_local_origin_unverified`; version `1.3.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
 | [LattiK](https://github.com/Rejean-McCormick/LattiK) | `C:\mycode\Kristal\LattiK` | [LattiK.wiki](https://github.com/Rejean-McCormick/LattiK/wiki) · `C:\mycode\Kristal\LattiK.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
+| [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) | `C:\mycode\LevelUpDiag\LevelUpDiag` | — | `github_and_local_origin_observed` |
+| [UCKK](https://github.com/Rejean-McCormick/UCKK) | `C:\mycode\UCKK\uckk-moodle` | — | `github_redirect_verified_local_origin_observed` |
 
 ## Interpretation and authority
 

@@ -50,3 +50,7 @@ registry proposals; the A11 baseline remains unchanged until explicit review.
 ## Current operator route
 
 Use the [A14/A15 companion guide](KOADIAG_OPERATIONS.md) for direct Contracts, Mandates, Matrices and Private reports navigation. This does not change registry bytes or qualification.
+
+## Additional owner candidates — 2026-12-16
+
+The existing catalogue includes an `additional_owner_candidates` section referencing the dated offline source metadata for Kor, Khorus and Inkuisite. It is separate from the original canonical `contracts` index; it does not claim normative owner authority or active IK entries. Kor now has a verified public GitHub repository identity (local origin and HEAD remain unknown). KorDiag has a separate verified public GitHub repository identity; local origin and HEAD remain unverified; its four diagnostic artifact/seal references do not constitute a qualified integration or release gate. The Orgo binding has copied upstream profile material and must be compared with the authoritative Orgo/IK revisions independently. See [coordination supplement](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).

@@ -80,3 +80,7 @@ The [v10 alignment pages](2-Technical-Reference/40-integration/kristal-v10-align
 ## Kamel and Inkuisite (2026-12-08)
 
 [Additional application ownership and coordination](2-Technical-Reference/40-integration/kamel-inkuisite/README.md) — modular card/deck composition, competency examinations and future multisource results admission. Separate from the existing target baseline and operational qualification.
+
+## Kor, Khorus and Inkuisite (2026-12-16)
+
+[Additional application reconciliation](2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) — mobile owner projections, independent vocal learning, examination sources, candidate contracts and verification gates.

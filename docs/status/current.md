@@ -145,3 +145,17 @@ Operator report: PASS for intake, return, feedback, author review denial, tamper
 Daat is the external-system interoperability boundary. The operator declares that no Daat connection (internal or external) is currently active. Local capabilities, injected ports and frozen v6 contracts remain distinct from deployed integrations. EncyKlopedia → Daat and Daat → Kristal are deferred and are not mandatory for the current operational scope. Reactivation requires explicit owner adoption and exact-scope qualification. The historical contracts remain unchanged.
 
 The canonical display names are **Daat** and **Daat_Diag**. Local checkout paths are operator-confirmed; the local name of Daat_Diag changed on 2026-12-12. This does not establish a GitHub repository rename. Lowercase protocol identifiers and dated evidence filenames remain stable. See [local naming and scope](../inventory/DAAT_LOCAL_NAMING.md).
+
+## Additional applications — 2026-12-16 (offline source observation)
+
+| Product | Observed version | Scope | Open gate |
+|---|---|---|---|
+| Kor | 0.7.0 | Service, native Android source, owner-surface 1.2, Orgo deployment binding | Python 3.14 full qualification, real Android build/device, exact bilateral owner adapters and permissions |
+| Khorus | 0.6.4+range.1 | Local browser application source, solfege, voice-range and repertoire | Owner reports 214 Node tests; range browser/microphone validation blocked |
+| Inkuisite | 0.1.0 | Local exam workshop and import, 46 tests passed in this offline review | Authenticated host integration, SemantiK profile, Moodle adapter, CertifiKation admission |
+
+[Details](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) · [archive/file observations](../inventory/owner-source-observations-2026-12-16.v1.json). No live Git verification or production qualification.
+
+## Kor identity and KorDiag — 2026-12-16
+
+Kor public GitHub identity is now verified; local Git origin and HEAD remain unverified. KorDiag 1.3.0 is a separate diagnostic repository snapshot with public GitHub identity verified and 21 local unit tests passed; no actual target campaign or release qualification was executed. [Source observations and gates](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).

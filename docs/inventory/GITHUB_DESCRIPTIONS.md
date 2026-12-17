@@ -35,3 +35,13 @@ Klinik is a clinical reasoning platform designed to reduce diagnostic uncertaint
 | [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | Inkuisite (Inkui) is an independent competency examination engine within the kOA Digital Ecosystem. Originally designed for Ekole, it supports standalone use, exam authoring, grading, human review, and traceable results, with planned UCKK integration and interoperable result exchange with CertifiKation. |
 
 These are documentation proposals, not GitHub metadata updates.
+
+## Additional application descriptions — 2026-12-16
+
+| Product | Proposed description |
+|---|---|
+| [Kor](https://github.com/Rejean-McCormick/Kor) | Kor is the personal mobile access layer of the kOA Digital Ecosystem, providing adaptive interfaces for Konnaxion and Orgo, intelligent attention management, offline interactions, secure evidence capture, and semantic communication through the Interaction Kernel, without duplicating domain authority. |
+| [KorDiag](https://github.com/Rejean-McCormick/KorDiag) | Standalone diagnostics and qualification evidence for Kor. Validates service APIs, adaptive surfaces, Android, security, offline behavior, and Orgo/Interaction Kernel integrations. Produces integrity-verified campaign reports without granting deployment or release authority. |
+| Khorus | Independent local-first vocal studio with singing practice, pitch and rhythm analysis, solfege, repertoire, voice-range exploration and private local profiles. |
+
+Documentation only; no GitHub metadata write.

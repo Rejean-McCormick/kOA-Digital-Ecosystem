@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-16",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -100,40 +100,139 @@
     },
     {
       "catalog_identity": "Rejean-McCormick/UCKK",
-      "status": "functional_domain_only",
-      "local_root": null,
-      "related_observation": {
-        "local_root": "C:\\mycode\\UCKK",
-        "git_marker": false,
-        "readme": false
-      },
-      "source": "Owner snapshots and SmartDump declarations identify the three documentary roots. UCKK workspace parent is not a documentary root; no Git retirement inferred.",
-      "documentary_targets": [
-        "Rejean-McCormick/UCKK-Assets",
-        "LocalSnapshot/uckk-moodle",
-        "Rejean-McCormick/UCKK-Ops-Console"
-      ],
-      "documentary_target_observations": [
-        {
-          "target": "LocalSnapshot/uckk-moodle",
-          "local_root": "C:\\mycode\\UCKK\\uckk-moodle",
-          "local_git_marker": "C:\\mycode\\UCKK\\uckk-moodle\\.git",
-          "observed_on": "2026-11-30",
-          "status": "USER_REPORTED_GIT_MARKER",
-          "git_origin_verified": false,
-          "exact_revision_verified": false,
-          "github_identity": null
+      "status": "active",
+      "local_root": "C:\\mycode\\UCKK\\uckk-moodle",
+      "source": "2026-12-16 operator audit observed exact local Git checkout with origin Rejean-McCormick/UCKK-Moodle; live GitHub metadata resolved that identity to Rejean-McCormick/UCKK. The workspace parent remains outside documentary/code scope.",
+      "github_identity": "Rejean-McCormick/UCKK",
+      "observed_origin": "Rejean-McCormick/UCKK-Moodle",
+      "github_identity_verified_on": "2026-12-16",
+      "git_origin_observed_by_operator": true,
+      "exact_revision_verified": false,
+      "qualification_authority": false,
+      "publication_authority": false,
+      "historical_functional_domain_observation": {
+        "catalog_identity": "Rejean-McCormick/UCKK",
+        "status": "functional_domain_only",
+        "local_root": null,
+        "related_observation": {
+          "local_root": "C:\\mycode\\UCKK",
+          "git_marker": false,
+          "readme": false
         },
-        {
-          "target": "Rejean-McCormick/UCKK-Assets",
-          "local_root": "C:\\mycode\\UCKK\\UCKK_Assets",
-          "local_git_marker": "C:\\mycode\\UCKK\\UCKK_Assets\\.git",
-          "observed_on": "2026-11-30",
-          "status": "USER_REPORTED_GIT_MARKER",
-          "git_origin_verified": false,
-          "exact_revision_verified": false
-        }
-      ]
+        "source": "Owner snapshots and SmartDump declarations identify the three documentary roots. UCKK workspace parent is not a documentary root; no Git retirement inferred.",
+        "documentary_targets": [
+          "Rejean-McCormick/UCKK-Assets",
+          "LocalSnapshot/uckk-moodle",
+          "Rejean-McCormick/UCKK-Ops-Console"
+        ],
+        "documentary_target_observations": [
+          {
+            "target": "LocalSnapshot/uckk-moodle",
+            "local_root": "C:\\mycode\\UCKK\\uckk-moodle",
+            "local_git_marker": "C:\\mycode\\UCKK\\uckk-moodle\\.git",
+            "observed_on": "2026-11-30",
+            "status": "USER_REPORTED_GIT_MARKER",
+            "git_origin_verified": false,
+            "exact_revision_verified": false,
+            "github_identity": null
+          },
+          {
+            "target": "Rejean-McCormick/UCKK-Assets",
+            "local_root": "C:\\mycode\\UCKK\\UCKK_Assets",
+            "local_git_marker": "C:\\mycode\\UCKK\\UCKK_Assets\\.git",
+            "observed_on": "2026-11-30",
+            "status": "USER_REPORTED_GIT_MARKER",
+            "git_origin_verified": false,
+            "exact_revision_verified": false
+          }
+        ]
+      }
+    },
+    {
+      "catalog_identity": "LocalSnapshot/KeyFlow(formulaires)",
+      "status": "active",
+      "local_root": "C:\\mycode\\KeyFlow",
+      "evidence_status": "OBSERVED_SNAPSHOT",
+      "source": "Owner-supplied snapshot index dated 2026-12-16; historical catalogue identity retained for compatibility. Documentary root only; no GitHub identity, local HEAD or code export authorization inferred.",
+      "source_evidence": {
+        "archive": "KeyFlow_Code_snapshot.zip",
+        "sha256": "454d5de3b65c5854d84653bf5664f5f5f6ab534d2a2204ad30e23ab2de01a665",
+        "file_count": 91,
+        "observed_on": "2026-12-16"
+      },
+      "github_identity": null,
+      "git_origin_verified": false,
+      "exact_revision_verified": false,
+      "qualification_authority": false,
+      "publication_authority": false,
+      "display_name": "KeyFlow"
+    },
+    {
+      "catalog_identity": "LocalSnapshot/LevelUpDiag_EncyK",
+      "status": "active",
+      "local_root": "C:\\mycode\\EncyKlopedia\\LevelUpDiag-EncyK",
+      "evidence_status": "OBSERVED_SNAPSHOT",
+      "source": "Owner-supplied snapshot index dated 2026-12-16; historical catalogue identity retained for compatibility. Documentary root only; no GitHub identity, local HEAD or code export authorization inferred.",
+      "source_evidence": {
+        "archive": "znapshot_LevelUpDiag-EncyK_12161858.zip",
+        "sha256": "53db88259d6ab7e4f08267ffc84424563046227ba50247d062264e6329860d97",
+        "file_count": 82,
+        "observed_on": "2026-12-16"
+      },
+      "github_identity": null,
+      "git_origin_verified": false,
+      "exact_revision_verified": false,
+      "qualification_authority": false,
+      "publication_authority": false,
+      "display_name": "LevelUpDiag-EncyK"
+    },
+    {
+      "catalog_identity": "LocalSnapshot/mediatheque-references",
+      "status": "active",
+      "local_root": "C:\\mycode\\EncyKlopedia\\mediatheque-references",
+      "kind": "secondary_checkout_documentary_only",
+      "github_identity": "Rejean-McCormick/Mediatheque-blank",
+      "source": "Operator audit confirmed an exact secondary checkout with the same origin as the existing canonical Mediatheque-blank repository; no claim of identical HEAD or content. Preserve separate documentation, not duplicate C0 code authorization.",
+      "git_origin_observed_by_operator": true,
+      "exact_revision_verified": false,
+      "code_authority": false,
+      "qualification_authority": false,
+      "publication_authority": false
+    },
+    {
+      "catalog_identity": "Rejean-McCormick/Ekole-Atelier-Images",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Iconik",
+      "documentary_targets": [
+        "Rejean-McCormick/Iconik"
+      ],
+      "owner_root": "C:\\mycode\\Iconik\\Iconik",
+      "source": "Operator confirmed that Ekole-Atelier-Images no longer exists remotely and is superseded by Iconik. GitHub metadata verified Iconik public and the old identity returned 404. Prior audited checkout remains historical; no equality of Git history or content inferred, no deletion or origin modification authorized.",
+      "historical_local_checkout": {
+        "github_repo": "Rejean-McCormick/Ekole-Atelier-Images",
+        "github_url": null,
+        "local_root": "C:\\mycode\\Ekole\\Atelier-Images",
+        "local_git_marker": "C:\\mycode\\Ekole\\Atelier-Images\\.git",
+        "scope": "UNKNOWN",
+        "status": "local_origin_observed_remote_unconfirmed",
+        "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+        "observed_origin": "Rejean-McCormick/Ekole-Atelier-Images",
+        "local_origin_observation": {
+          "status": "OPERATOR_AUDIT_OBSERVED",
+          "date": "2026-12-16",
+          "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+          "exact_checkout": true,
+          "git_head": "UNKNOWN"
+        },
+        "repository_relationship": "owner_namespace_local_checkout",
+        "publication_authority": false,
+        "qualification_authority": false,
+        "remote_lookup_status": "NOT_FOUND_OR_INACCESSIBLE"
+      },
+      "code_authority": false,
+      "qualification_authority": false,
+      "publication_authority": false
     }
   ],
   "selection_policy": {

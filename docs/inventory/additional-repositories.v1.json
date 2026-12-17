@@ -1,7 +1,7 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-08",
-  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification.",
+  "as_of": "2026-12-16",
+  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility.",
   "repositories": [
     {
       "github_repo": "Rejean-McCormick/Kin-City",
@@ -77,14 +77,20 @@
       "scope": "PUBLIC",
       "status": "github_verified_local_origin_unverified",
       "github_identity_verified_on": "2026-12-06",
-      "role": "Independent local-first singing coach and vocal pitch analysis application",
+      "role": "Independent local-first vocal practice, solfege, pitch/rhythm analysis, repertoire and voice-range exploration; possible Ekole learning use, no adopted integration",
       "wiki": {
         "local_root": "C:\\mycode\\Ekole\\Khorus\\Khorus.wiki",
         "local_home": "C:\\mycode\\Ekole\\Khorus\\Khorus.wiki\\Home.md",
         "github_url": "https://github.com/Rejean-McCormick/Khorus/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/Khorus.wiki.git",
         "status": "user_reported_path_remote_unverified"
-      }
+      },
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/owner-source-observations-2026-12-16.v1.json"
+      },
+      "observed_version": "0.6.4+range.1"
     },
     {
       "github_repo": "Rejean-McCormick/Kamel",
@@ -103,13 +109,232 @@
       "scope": "PUBLIC",
       "status": "github_verified_local_origin_unverified",
       "github_identity_verified_on": "2026-12-08",
-      "role": "Independent competency examination engine, Ekole-first, future UCKK host and standalone use; authorized results to CertifiKation in connected deployments",
+      "role": "Independent competency examination engine, Ekole-first, standalone and future UCKK host; owns exam instruments and source results, candidate CertifiKation result admission",
       "wiki": {
         "local_root": "Unknown",
         "github_url": "https://github.com/Rejean-McCormick/Inkuisite/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/Inkuisite.wiki.git",
         "status": "user_supplied_url_remote_unverified"
-      }
+      },
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/owner-source-observations-2026-12-16.v1.json"
+      },
+      "observed_version": "0.1.0"
+    },
+    {
+      "local_root": "C:\\mycode\\Kor\\kor",
+      "github_repo": "Rejean-McCormick/Kor",
+      "github_url": "https://github.com/Rejean-McCormick/Kor",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "observed_version": "0.7.0",
+      "role": "Personal mobile projection of authorized Konnaxion and Orgo Worlds and surfaces; offline UX, attention, capture and human interaction delivery",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/owner-source-observations-2026-12-16.v1.json"
+      },
+      "github_identity_verified_on": "2026-12-16",
+      "local_git_marker": "C:\\mycode\\Kor\\kor\\.git"
+    },
+    {
+      "local_root": "C:\\mycode\\Kor\\KorDiag",
+      "github_repo": "Rejean-McCormick/KorDiag",
+      "github_url": "https://github.com/Rejean-McCormick/KorDiag",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "observed_version": "1.3.0",
+      "role": "Standalone external-target diagnostic and evidence-integrity tool for Kor; no product or release authority",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/owner-source-observations-2026-12-16.v1.json"
+      },
+      "github_identity_declared_on": "2026-12-16",
+      "github_identity_verified_on": "2026-12-16"
+    },
+    {
+      "github_repo": "MA-Gustave/Ars-Magna-Defluens",
+      "github_url": "https://github.com/MA-Gustave/Ars-Magna-Defluens",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\ars-magna-defluens",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\ars-magna-defluens\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "MA-Gustave/Ars-Magna-Defluens",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "external_reference_read_only",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1444320312"
+    },
+    {
+      "github_repo": "MA-Gustave/GF_Observatory",
+      "github_url": "https://github.com/MA-Gustave/GF_Observatory",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\GF_Observatory",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\GF_Observatory\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "MA-Gustave/GF_Observatory",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "external_reference_read_only",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1310972875"
+    },
+    {
+      "github_repo": "MA-Gustave/GF_RGL_AI_Compendium",
+      "github_url": "https://github.com/MA-Gustave/GF_RGL_AI_Compendium",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\GF_RGL_AI_Compendium",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\GF_RGL_AI_Compendium\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "MA-Gustave/GF_RGL_AI_Compendium",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "external_reference_read_only",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1310424364"
+    },
+    {
+      "github_repo": "MA-Gustave/GF_Wordbench",
+      "github_url": "https://github.com/MA-Gustave/GF_Wordbench",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\GF_Wordbench",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\GF_Wordbench\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "MA-Gustave/GF_Wordbench",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "external_reference_read_only",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1309078615"
+    },
+    {
+      "github_repo": "Rejean-McCormick/BoKristal",
+      "github_url": "https://github.com/Rejean-McCormick/BoKristal",
+      "local_root": "C:\\mycode\\BoKristal\\BoKristal",
+      "local_git_marker": "C:\\mycode\\BoKristal\\BoKristal\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "Rejean-McCormick/BoKristal",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "owner_namespace_local_checkout",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1412397767"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "github_url": "https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\Grammatical_Framework-Albanian",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\Grammatical_Framework-Albanian\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "owner_namespace_local_checkout",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1177283533"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag",
+      "github_url": "https://github.com/Rejean-McCormick/LevelUpDiag",
+      "local_root": "C:\\mycode\\LevelUpDiag\\LevelUpDiag",
+      "local_git_marker": "C:\\mycode\\LevelUpDiag\\LevelUpDiag\\.git",
+      "scope": "PUBLIC",
+      "status": "github_and_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "Rejean-McCormick/LevelUpDiag",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "owner_namespace_local_checkout",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1312805666"
+    },
+    {
+      "github_repo": "Rejean-McCormick/UCKK",
+      "github_url": "https://github.com/Rejean-McCormick/UCKK",
+      "local_root": "C:\\mycode\\UCKK\\uckk-moodle",
+      "local_git_marker": "C:\\mycode\\UCKK\\uckk-moodle\\.git",
+      "scope": "PUBLIC",
+      "status": "github_redirect_verified_local_origin_observed",
+      "role": "Local documentary and code-capture checkout; no new architectural role or qualification inferred.",
+      "observed_origin": "Rejean-McCormick/UCKK-Moodle",
+      "local_origin_observation": {
+        "status": "OPERATOR_AUDIT_OBSERVED",
+        "date": "2026-12-16",
+        "ledger": "docs/inventory/docserver-catalog-audit-2026-12-16.v1.json",
+        "exact_checkout": true,
+        "git_head": "UNKNOWN"
+      },
+      "repository_relationship": "owner_namespace_local_checkout",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "github_identity_verified_on": "2026-12-16",
+      "github_repository_id": "1237168152",
+      "verified_remote_aliases": [
+        "Rejean-McCormick/UCKK-Moodle"
+      ]
     }
   ]
 }

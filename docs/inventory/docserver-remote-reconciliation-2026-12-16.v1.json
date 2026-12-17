@@ -1,0 +1,46 @@
+{
+  "format": "koa.docserver.remote-reconciliation.v1",
+  "as_of": "2026-12-16",
+  "supersedes_current_scope_of": "docserver-catalog-audit-2026-12-16.v1.json",
+  "source": "User lifecycle correction, operator catalog audit 2026-12-16, and GitHub repository metadata read on 2026-12-16",
+  "github_metadata": [
+    {
+      "github_repo": "Rejean-McCormick/BoKristal",
+      "repository_id": "1412397767",
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag",
+      "repository_id": "1312805666",
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/Iconik",
+      "repository_id": "1479877017",
+      "visibility": "public",
+      "archived": false
+    }
+  ],
+  "retired_identity": "Rejean-McCormick/Ekole-Atelier-Images",
+  "replacement_identity": "Rejean-McCormick/Iconik",
+  "remote_lookup_status_old": "NOT_FOUND_OR_INACCESSIBLE",
+  "retirement_basis": "USER_DECIDED",
+  "historical_checkout_root": "C:\\mycode\\Ekole\\Atelier-Images",
+  "new_scope": {
+    "canonical": 55,
+    "additional": 17,
+    "companions": 3,
+    "code_roots_expected": 75,
+    "catalogue_projects_expected": 93,
+    "outside_code_expected": 18
+  },
+  "notes": [
+    "Prior audit counts are historical and remain intact. New counts are expected until the installed catalog is audited.",
+    "Iconik already belongs to the canonical inventory; do not duplicate its identity or assume the old checkout shares its history.",
+    "Public visibility is a metadata observation, not a publication or qualification grant."
+  ],
+  "publication_authority": false,
+  "qualification_authority": false
+}

@@ -72,3 +72,7 @@ For diagnostic and alignment work use the [English companion operations guide](.
 ## Additional application coordination (2026-12-08)
 
 Read the [Kamel and Inkuisite supplement](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md) before designing card/deck adoption or competency assessment handoffs. Preserve standalone Inkui, source/registry authority separation and multisource CertifiKation ingestion. Do not invent wire contracts or change the canonical owner baseline without coordinated review.
+
+## Additional applications — 2026-12-16
+
+Read the [Kor, Khorus and Inkuisite supplement](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) before designing those integrations. Keep Kor authority-free, Khorus standalone, Inkui source records separate from registry recognition, and all new cross-owner paths unqualified until pinned evidence exists.

@@ -20,3 +20,7 @@ Cette version garde les **12 systèmes et 7 passages historiques**, et ajoute **
 ## Katalyse — 2026-11-30 coordination supplement
 
 Katalyse candidate graph edges live in the separate coordination supplement pending complete target portfolio reconciliation. [C0 return loop](../2-Technical-Reference/40-integration/katalyse/README.md).
+
+## Additional application coordination — 2026-12-16
+
+The [dated supplement](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) records prospective Kor, Khorus and Inkuisite relationships. The published 55-role / 14-node graph, graph contract and publisher are not changed; reconcile target portfolio, chains and graph publication contract together before admitting new nodes.

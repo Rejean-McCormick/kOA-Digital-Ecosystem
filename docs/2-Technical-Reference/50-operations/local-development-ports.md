@@ -65,3 +65,7 @@ Use `Get-Process -Id <PID>` to identify a process. Do **not** delete exclusions,
 Follow [owner-repository migration instructions](owner-port-migration.md). An allocation changes from `proposed` to `adopted` only when the corresponding owner supplies: the exact code revision, documented local startup, CI checks for fixed-port collision, an app identity check, and a coordinated audit or consumer that targets the assigned port. The **registry-wide** status becomes `adopted` only when every assigned service has met its gate. Never promote the legacy observations based merely on this design document.
 
 The proposed values must be reviewed against actual IANA entries and machine-local conflicts before rollout. Relevant standards: [RFC 6335](https://www.rfc-editor.org/rfc/rfc6335), [IANA port registry](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml).
+
+## Observed additional applications — 2026-12-16
+
+Kor CLI 8080 and Koali service 8305, Khorus 4173, and Inkui 8871 are added as unresolved observations, not assigned from the proposed 21100–21199 pool. Kor Koali configuration targets the already proposed Orgo API 21115; Khorus 4173 may conflict with the legacy Koali Spaces default. No fallback, allocation, runtime change or availability check is implied. See [source and owner gates](../40-integration/kor-khorus-inkuisite/README.md).

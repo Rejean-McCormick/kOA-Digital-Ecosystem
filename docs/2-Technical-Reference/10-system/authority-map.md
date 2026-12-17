@@ -126,3 +126,17 @@ Katalyse owns its local working cycles and candidate synthesis only; Konstruct, 
 | Local collection integrity and Light navigation observation | LevelUpDiag-Kristal-Navigation | Standalone read-only diagnostic; no independent C1 qualification or C2/C3/C4 approval |
 
 See [diagnostic lifecycle and source evidence](../../inventory/KRISTAL_DIAGNOSTICS.md). Existing owner and gate responsibilities, historical proofs and canonical inventory remain unchanged.
+
+## Additional applications — 2026-12-16
+
+| State | Owner | Limit |
+|---|---|---|
+| Mobile projection, encrypted draft and capture, attention, delivery | Kor | Konnaxion/Orgo own authorization, Worlds, domain outcomes; IK owns adopted envelope semantics |
+| Local vocal practice, song reference approval, profile measurements | Khorus | No clinical, curriculum, competency or credential authority |
+| Exam and source result, human review, feedback | Inkuisite | Ekole owns learning interpretation; CertifiKation is proposed registry owner for accepted results |
+
+[Candidate boundaries and negative gates](../40-integration/kor-khorus-inkuisite/README.md).
+
+### KorDiag — diagnostic authority only
+
+KorDiag owns its run evidence and integrity-linked local verdicts about Kor, not Kor product state, Konnaxion/Orgo state, IK semantics, receiver admission or public release authorization. [Source and verification limits](../40-integration/kor-khorus-inkuisite/README.md).

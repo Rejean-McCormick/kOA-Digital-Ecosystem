@@ -49,3 +49,7 @@ See [contracts & evidence](../2-Technical-Reference/40-integration/skope-ekole/i
 ## Kamel and Inkuisite — additional applications (2026-12-08)
 
 Kamel is an independent modular card/deck composition system, not merely a visual asset generator. Ekole is a candidate consumer of reviewed Kamel material; no adopted pack or runtime contract is established. Inkuisite is the Ekole-first independent competency examination engine with future UCKK and standalone profiles. Ekole retains learning and curriculum authority. CertifiKation is the intended connected multisource results registry, not an exclusive examination provider. See the [C0 coordination supplement](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md).
+
+## Khorus and Inkuisite — 2026-12-16
+
+Khorus remains a standalone local vocal studio; Ekole learning use is a proposed boundary only. Inkuisite 0.1.0 implements exam assembly, grading, review and local results. Its supplied Ekole import contains 202 banks / 2,183 draft items, with no automatic approvals. Neither Khorus practice measures nor Inkui results imply automatic mastery. See [owner reconciliation and gates](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).

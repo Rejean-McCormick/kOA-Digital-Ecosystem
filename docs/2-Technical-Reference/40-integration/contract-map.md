@@ -120,3 +120,20 @@ Three IK draft.1 profile contracts are indexed as inactive candidates in
 the existing contract registry, with exact owner-file fingerprints.
 See the dated [Katalyse coordination supplement](katalyse/README.md).
 Live owner adoption and independent qualification remain pending.
+
+## Additional application candidates — 2026-12-16
+
+| Boundary | Observed owner format | Status |
+|---|---|---|
+| Konnaxion / Orgo → Kor | `kor.surface/1.0–1.2` | Local renderer/service observed; publisher contract conformance pending |
+| Kor → Orgo | `ik/1.1`, pinned Orgo `orgo.work.status.submit/1.1.0` binding | Scoped consumer code/lock observed; exact current owner revision and bilateral proof pending |
+| IK ↔ Kor human presentation | `korio/2.0` | Human projection only; not a replacement IK envelope |
+| Khorus local practice | Prototype melody ZIP, profile JSON and voice-range v1 | Not a shared Ekole/Inkui contract |
+| Ekole → Inkui | `qc.learning-item-bank/1.0` import | Owner adapter and draft content present; approval pending |
+| Inkui → CertifiKation / Ekole / UCKK | Local `inkui.result/1.0`; receiver admission TBD | Proposed only, no receiver adapter or upgrade of mastery |
+
+[Source reconciliation and gates](kor-khorus-inkuisite/README.md); candidate reference files are fingerprinted in the existing [contract catalogue](../../inventory/contract-registry.v1.json).
+
+### KorDiag diagnostic artifact candidates
+
+The diagnostic report/summary schemas and local SHA-256 seal are observed, not an adopted cross-owner release contract. Verification is scoped to the exact subject and reports; KorDiag is not an owner release gate or a signed attestation authority. [Source reconciliation](kor-khorus-inkuisite/README.md).

@@ -1,0 +1,326 @@
+{
+  "format": "koa.docserver.catalog-audit-observation.v1",
+  "as_of": "2026-12-16",
+  "classification": "OPERATOR_AUDIT_OBSERVED",
+  "source_csv": "koa_catalog_audit_20261216_192035.csv",
+  "source_sha256": "73e74792b79b4118e3792961f31f81b719bbdbe94a97c46780f995db7cf0c691",
+  "scope": "Descriptive observation only, not a separate code registry. No commit or HEAD validation.",
+  "observed": {
+    "documentary_roots_present": 94,
+    "c0_code_roots_present": 67,
+    "direct_c0_origin_matches": 67,
+    "exact_git_checkouts": 77,
+    "outside_c0": 27
+  },
+  "decisions": {
+    "external_references_included": true,
+    "supplemental_identities": 9,
+    "expected_registered_code_roots": 76,
+    "expected_distinct_catalogue_projects": 94,
+    "expected_outside_code_scope": 18,
+    "secondary_checkout_documentary_only": true
+  },
+  "github_metadata": [
+    {
+      "requested": "Rejean-McCormick/BoKristal",
+      "outcome": "NOT_FOUND_OR_INACCESSIBLE"
+    },
+    {
+      "requested": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "returned": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "visibility": "public",
+      "id": "1177283533",
+      "archived": false
+    },
+    {
+      "requested": "Rejean-McCormick/LevelUpDiag",
+      "outcome": "NOT_FOUND_OR_INACCESSIBLE"
+    },
+    {
+      "requested": "Rejean-McCormick/UCKK-Moodle",
+      "returned": "Rejean-McCormick/UCKK",
+      "visibility": "public",
+      "id": "1237168152",
+      "archived": false
+    },
+    {
+      "requested": "Rejean-McCormick/Ekole-Atelier-Images",
+      "outcome": "NOT_FOUND_OR_INACCESSIBLE"
+    },
+    {
+      "requested": "MA-Gustave/Ars-Magna-Defluens",
+      "returned": "MA-Gustave/Ars-Magna-Defluens",
+      "visibility": "public",
+      "id": "1444320312",
+      "archived": false
+    },
+    {
+      "requested": "MA-Gustave/GF_Observatory",
+      "returned": "MA-Gustave/GF_Observatory",
+      "visibility": "public",
+      "id": "1310972875",
+      "archived": false
+    },
+    {
+      "requested": "MA-Gustave/GF_RGL_AI_Compendium",
+      "returned": "MA-Gustave/GF_RGL_AI_Compendium",
+      "visibility": "public",
+      "id": "1310424364",
+      "archived": false
+    },
+    {
+      "requested": "MA-Gustave/GF_Wordbench",
+      "returned": "MA-Gustave/GF_Wordbench",
+      "visibility": "public",
+      "id": "1309078615",
+      "archived": false
+    }
+  ],
+  "outside_prior_c0": [
+    {
+      "previous_catalog_identity": "LocalSnapshot/ars-magna-defluens",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\ars-magna-defluens",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "MA-Gustave/Ars-Magna-Defluens",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "MA-Gustave/Ars-Magna-Defluens"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/BoKristal",
+      "local_root": "C:\\mycode\\BoKristal\\BoKristal",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/BoKristal",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "Rejean-McCormick/BoKristal"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/editorial-figure-engine",
+      "local_root": "C:\\mycode\\Editorial-figure-engine\\editorial-figure-engine",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/ekole-calendrier",
+      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/EncyK-Publication-Orchestrator",
+      "local_root": "C:\\mycode\\EncyKlopedia\\EncyK-Publication-Orchestrator",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/GF_Observatory",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\GF_Observatory",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "MA-Gustave/GF_Observatory",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "MA-Gustave/GF_Observatory"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/GF_RGL_AI_Compendium",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\GF_RGL_AI_Compendium",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "MA-Gustave/GF_RGL_AI_Compendium",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "MA-Gustave/GF_RGL_AI_Compendium"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/GF_Wordbench",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\GF_Wordbench",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "MA-Gustave/GF_Wordbench",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "MA-Gustave/GF_Wordbench"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/Grammatical_Framework-Albanian",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\Grammatical_Framework-Albanian",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "Rejean-McCormick/Grammatical-Framework-Albanian"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/KeyFlow(formulaires)",
+      "local_root": "C:\\mycode\\KeyFlow",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/KinCityV36",
+      "local_root": "C:\\mycode\\Kin_City\\KinCityV36",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/Kristal-GitHub-Bootstrap",
+      "local_root": "C:\\mycode\\Kristal\\Kristal-GitHub-Bootstrap",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/LevelUpDiag",
+      "local_root": "C:\\mycode\\LevelUpDiag\\LevelUpDiag",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/LevelUpDiag",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "Rejean-McCormick/LevelUpDiag"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+      "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/LevelUpDiag_EncyK",
+      "local_root": "C:\\mycode\\EncyKlopedia\\LevelUpDiag-EncyK",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/LevelUpDiag_Skope",
+      "local_root": "C:\\mycode\\Skope\\LevelUpDiag_Skope",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/mediatheque-references",
+      "local_root": "C:\\mycode\\EncyKlopedia\\mediatheque-references",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/Mediatheque-blank",
+      "classification": "SECONDARY_CHECKOUT_DOCUMENTARY_ONLY",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/RepoSurveyor",
+      "local_root": "C:\\mycode\\RepoSurveyor",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/SemantiK_Phrase_Ops_Console",
+      "local_root": "C:\\mycode\\Konstellation\\SemantiK_Phrase_Ops_Console",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/uckk-moodle",
+      "local_root": "C:\\mycode\\UCKK\\uckk-moodle",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/UCKK-Moodle",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "Rejean-McCormick/UCKK"
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/UCKK_Publisher",
+      "local_root": "C:\\mycode\\UCKK\\UCKK_Publisher",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/UCKK_SecurityDiag",
+      "local_root": "C:\\mycode\\UCKK\\UCKK_SecurityDiag",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+      "local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "Rejean-McCormick/Ekole-Atelier-Images",
+      "local_root": "C:\\mycode\\Ekole\\Atelier-Images",
+      "git_marker": true,
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/Ekole-Atelier-Images",
+      "classification": "SUPPLEMENTAL_LOCAL_CODE_CAPTURE",
+      "registered_identity": "Rejean-McCormick/Ekole-Atelier-Images"
+    },
+    {
+      "previous_catalog_identity": "Rejean-McCormick/Grammatical-Framework-audit",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\gf-audit",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    },
+    {
+      "previous_catalog_identity": "Rejean-McCormick/MediKristal",
+      "local_root": "C:\\mycode\\Kristal\\MediKristal",
+      "git_marker": false,
+      "exact_checkout": false,
+      "observed_origin": null,
+      "classification": "LOCAL_DOCUMENTARY_NO_GIT_CHECKOUT",
+      "registered_identity": null
+    }
+  ],
+  "qualification_authority": false,
+  "publication_authority": false
+}

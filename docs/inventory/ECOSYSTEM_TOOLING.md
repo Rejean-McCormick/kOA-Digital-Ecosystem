@@ -60,3 +60,7 @@ The Doc Server and kOADiag GitHub identities were checked on 2026-11-22. GitHub 
 ## Current kOADiag workflow
 
 See [kOADiag operations and contract discovery](KOADIAG_OPERATIONS.md). A9–A14 private alignment/contract projections are distinct from public Audit observation. The central catalogue and owner boundaries remain unchanged.
+
+## Specialized Kor diagnostics — 2026-12-16
+
+KorDiag 1.3.0 is a standalone external-target diagnostic for Kor, distinct from kOADiag’s cross-repository observation and the three previously registered ecosystem-wide companion repositories. It is indexed as the verified public `Rejean-McCormick/KorDiag` in the [additional registry](additional-repositories.v1.json); the local Git origin and HEAD remain unverified. See [Kor and KorDiag boundaries](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md). No diagnostic output is a release authorization.

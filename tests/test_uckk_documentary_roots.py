@@ -9,6 +9,13 @@ class UCKKDocumentaryRootsTests(unittest.TestCase):
         inventory = ROOT / 'docs/inventory'
         data = json.loads((inventory / 'documentary-sources.v1.json').read_text(encoding='utf-8'))
         row = next(r for r in data['observations'] if r['catalog_identity'] == 'Rejean-McCormick/UCKK')
+        self.assertEqual(row['status'], 'active')
+        self.assertEqual(row['local_root'], r'C:\mycode\UCKK\uckk-moodle')
+        self.assertEqual(row['github_identity'], 'Rejean-McCormick/UCKK')
+        self.assertEqual(row['observed_origin'], 'Rejean-McCormick/UCKK-Moodle')
+        self.assertFalse(row['exact_revision_verified'])
+        self.assertFalse(row['publication_authority'])
+        row = row['historical_functional_domain_observation']
         self.assertEqual(row['status'], 'functional_domain_only')
         self.assertIsNone(row['local_root'])
         expected = {
