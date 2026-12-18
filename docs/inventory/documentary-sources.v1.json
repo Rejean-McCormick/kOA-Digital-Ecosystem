@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-18",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -295,12 +295,44 @@
     },
     {
       "catalog_identity": "LocalSnapshot/ekole-calendrier",
-      "status": "active",
-      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
-      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
-      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Ekole-Kalendar",
+      "documentary_targets": [
+        "Rejean-McCormick/Ekole-Kalendar"
+      ],
+      "owner_root": "C:\\mycode\\Ekole\\ekole-calendrier\\Kalendar",
+      "source": "Exact Git checkout and origin reported by operator on 2026-12-18; this former local-only identity is historical, not another code root.",
+      "historical_observation": {
+        "catalog_identity": "LocalSnapshot/ekole-calendrier",
+        "status": "active",
+        "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
+        "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+        "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+        "publication_authority": false,
+        "qualification_authority": false
+      },
+      "code_authority": false,
       "publication_authority": false,
       "qualification_authority": false
+    },
+    {
+      "catalog_identity": "Rejean-McCormick/Ekole-Kalendar",
+      "status": "active",
+      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier\\Kalendar",
+      "source": "Exact Git checkout and origin reported by operator on 2026-12-18; earlier source observation retained as provenance only.",
+      "current_code_capture_reference": "additional-repositories.v1.json#repositories",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-18",
+        "ledger": "docs/inventory/docserver-git-root-reconciliation-2026-12-18.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/Ekole-Kalendar",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
+      }
     },
     {
       "catalog_identity": "LocalSnapshot/EncyK-Publication-Orchestrator",
@@ -377,17 +409,26 @@
     {
       "catalog_identity": "Rejean-McCormick/MediKristal",
       "status": "active",
-      "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal",
-      "source": "Operator confirmed the independent Git checkout root and associated wiki; workspace parent and Klinik backend are not this repository.",
+      "local_root": "C:\\mycode\\Kristal\\-MediKristal\\MediKristal",
+      "source": "Operator reported exact current Git checkout and wiki origin on 2026-12-18; workspace parent, delivery copies and Klinik backend are not this repository.",
       "publication_authority": false,
-      "qualification_authority": false
+      "qualification_authority": false,
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-18",
+        "ledger": "docs/inventory/docserver-git-root-reconciliation-2026-12-18.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/MediKristal",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
+      }
     },
     {
       "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
       "status": "functional_view_consolidated",
       "local_root": null,
       "documentary_targets": [
-        "LocalSnapshot/Univers-Cite-Chretienne"
+        "Rejean-McCormick/Univers-Cite-Chretienne"
       ],
       "owner_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
       "historical_local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
@@ -403,16 +444,74 @@
       },
       "code_authority": false,
       "publication_authority": false,
-      "qualification_authority": false
+      "qualification_authority": false,
+      "documentary_owner": "Rejean-McCormick/Univers-Cite-Chretienne"
     },
     {
       "catalog_identity": "LocalSnapshot/Univers-Cite-Chretienne",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Univers-Cite-Chretienne",
+      "documentary_targets": [
+        "Rejean-McCormick/Univers-Cite-Chretienne"
+      ],
+      "owner_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+      "source": "Exact Git checkout and origin reported by operator on 2026-12-18; this former local-only identity is historical, not another code root.",
+      "historical_observation": {
+        "catalog_identity": "LocalSnapshot/Univers-Cite-Chretienne",
+        "status": "active",
+        "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+        "display_name": "Univers-Cité Chrétienne",
+        "operator_reported_site": "https://ucc.uckk.org",
+        "source": "Operator-confirmed identity; the public homepage identifies an independent relational encyclopaedia with Christian heritage as its initial corpus and a broader human intellectual horizon. The local snapshot exposes Moodle implementation code. The historical folder label does not define project identity or doctrinal scope. Code authority remains explicit in the C0 additional inventory. Operator reported relocation; the latest snapshot explicitly declares the current path.",
+        "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+        "historical_observation": {
+          "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+          "status": "active",
+          "local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+          "source": "Local directory found; bounded source scan returned no code examples. Keep documentary-only pending affirmative source evidence.",
+          "code_authority": false,
+          "publication_authority": false,
+          "qualification_authority": false
+        },
+        "evidence_status": "OBSERVED_SNAPSHOT",
+        "source_evidence": {
+          "archive": "znapshot_Univers-Cite-Chretienne_12171422.zip",
+          "sha256": "6c9fbc2845f8dae8cc9a354fd1264ef4144e0b69cd34935235c85812a6e1f5f1",
+          "file_count": 291,
+          "observed_on": "2026-12-17",
+          "declared_source_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+          "byte_identical_project_files": 291
+        },
+        "publication_authority": false,
+        "qualification_authority": false,
+        "public_site_observation": {
+          "url": "https://ucc.uckk.org",
+          "title": "Univers-Cité chrétienne",
+          "date": "2026-12-17",
+          "classification": "OBSERVED_PUBLIC_PAGE",
+          "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+        },
+        "historical_local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+        "historical_source_evidence": {
+          "archive": "znapshot_Univers-Cite-Catho_12171353.zip",
+          "sha256": "abb521e301473a215e5faa7d9119017291c9efe8d6eb5754e563de3aaade27fa",
+          "file_count": 291,
+          "observed_on": "2026-12-17"
+        }
+      },
+      "code_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "Rejean-McCormick/Univers-Cite-Chretienne",
       "status": "active",
       "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
       "display_name": "Univers-Cité Chrétienne",
       "operator_reported_site": "https://ucc.uckk.org",
-      "source": "Operator-confirmed identity; the public homepage identifies an independent relational encyclopaedia with Christian heritage as its initial corpus and a broader human intellectual horizon. The local snapshot exposes Moodle implementation code. The historical folder label does not define project identity or doctrinal scope. Code authority remains explicit in the C0 additional inventory. Operator reported relocation; the latest snapshot explicitly declares the current path.",
-      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "source": "Exact Git checkout and origin reported by operator on 2026-12-18; earlier source observation retained as provenance only.",
+      "current_code_capture_reference": "additional-repositories.v1.json#repositories",
       "historical_observation": {
         "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
         "status": "active",
@@ -446,6 +545,15 @@
         "sha256": "abb521e301473a215e5faa7d9119017291c9efe8d6eb5754e563de3aaade27fa",
         "file_count": 291,
         "observed_on": "2026-12-17"
+      },
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-18",
+        "ledger": "docs/inventory/docserver-git-root-reconciliation-2026-12-18.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/Univers-Cite-Chretienne",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
       }
     }
   ],

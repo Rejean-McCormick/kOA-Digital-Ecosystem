@@ -55,7 +55,7 @@ Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Aud
 | [LevelUpDiag_SemantiK-Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\LevelUpDiag_SemantiK_Architect` | — |
 | [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque` | — |
 | [Mediatheque-blank](https://github.com/Rejean-McCormick/Mediatheque-blank) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque-blank` | — |
-| [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | `local_git_marker_seen` | `C:\mycode\Kristal\MediKristal\LevelUpDiag-MediKristal` | — |
+| [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | `github_verified_operator_reported_local_origin` | `C:\mycode\Kristal\-MediKristal\LevelUpDiag-MediKristal` | — |
 | [Orgo](https://github.com/Rejean-McCormick/Orgo) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo` | — |
 | [Orgo-Worlds](https://github.com/Rejean-McCormick/Orgo-Worlds) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo_Worlds` | — |
 | [SemantiK-Architect](https://github.com/Rejean-McCormick/SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\SemantiK_Architect` | — |
@@ -80,6 +80,7 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 | [GF_Wordbench](https://github.com/MA-Gustave/GF_Wordbench) | `C:\mycode\Grammatical-Framework\GF_Wordbench` | — | `github_and_local_origin_observed` |
 | [BoKristal](https://github.com/Rejean-McCormick/BoKristal) | `C:\mycode\BoKristal\BoKristal` | — | `github_and_local_origin_observed` |
 | [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) | `C:\mycode\KatholiK\Kristal_calendrier_catholique_charte\calendrier-catholique` | — | `github_verified_local_origin_unverified`; version `workspace 3.2.0` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) |
+| [Ekole-Kalendar](https://github.com/Rejean-McCormick/Ekole-Kalendar) | `C:\mycode\Ekole\ekole-calendrier\Kalendar` | — | `github_verified_operator_reported_local_origin` |
 | [Grammatical-Framework-Albanian](https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian) | `C:\mycode\Grammatical-Framework\Grammatical_Framework-Albanian` | — | `github_and_local_origin_observed` |
 | [Grammatical-Framework-audit](https://github.com/Rejean-McCormick/Grammatical-Framework-audit) | `C:\mycode\Grammatical-Framework\Grammatical-Framework-audit` | — | `github_verified_operator_reported_local_origin` |
 | [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | `C:\mycode\Ekole\Inkuisite` | [Inkuisite.wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki) · `Unknown` | `github_verified_local_origin_unverified`; wiki: `user_supplied_url_remote_unverified`; version `0.1.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
@@ -95,9 +96,10 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 | [LattiK](https://github.com/Rejean-McCormick/LattiK) | `C:\mycode\Kristal\LattiK` | [LattiK.wiki](https://github.com/Rejean-McCormick/LattiK/wiki) · `C:\mycode\Kristal\LattiK.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) | `C:\mycode\LevelUpDiag\LevelUpDiag` | — | `github_and_local_origin_observed` |
 | [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) | `C:\mycode\KatholiK\Mediatheque-Catho` | [Mediatheque-Catho.wiki](https://github.com/Rejean-McCormick/Mediatheque-Catho/wiki) · `C:\mycode\KatholiK\Mediatheque-Catho.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `snapshot_root_observed_remote_unverified`; version `acquisition v0.2` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) |
-| [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | `C:\mycode\Kristal\MediKristal\MediKristal` | [MediKristal.wiki](https://github.com/Rejean-McCormick/MediKristal/wiki) · `C:\mycode\Kristal\MediKristal\MediKristal.wiki\Home.md` | `github_verified_operator_reported_local_origin`; wiki: `user_reported_path_remote_unverified` |
+| [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | `C:\mycode\Kristal\-MediKristal\MediKristal` | [MediKristal.wiki](https://github.com/Rejean-McCormick/MediKristal/wiki) · `C:\mycode\Kristal\-MediKristal\MediKristal.wiki` | `github_verified_operator_reported_local_origin`; wiki: `operator_reported_local_wiki_origin` |
 | [Rejean-McCormick](https://github.com/Rejean-McCormick/Rejean-McCormick) | `C:\mycode\Rejean-McCormick` | — | `github_verified_local_origin_unverified` |
 | [UCKK](https://github.com/Rejean-McCormick/UCKK) | `C:\mycode\UCKK\uckk-moodle` | — | `github_redirect_verified_local_origin_observed` |
+| [Univers-Cite-Chretienne](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne) | `C:\mycode\KatholiK\Univers-Cite-Chretienne` | [Univers-Cite-Chretienne.wiki](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne/wiki) · `C:\mycode\KatholiK\Univers-Cite-Chretienne.wiki` | `github_verified_operator_reported_local_origin`; wiki: `operator_reported_local_wiki_origin`; version `2.0.0-UCC` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) |
 
 ### Additional local-only identities
 
@@ -106,7 +108,6 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 | Product | Local snapshot ID | Reported source root | Version / evidence | Code capture |
 |---|---|---|---|---|
 | editorial-figure-engine | `LocalSnapshot/editorial-figure-engine` | `C:\mycode\Editorial-figure-engine\editorial-figure-engine` | `Unknown` · — | Authorized · local only |
-| ekole-calendrier | `LocalSnapshot/ekole-calendrier` | `C:\mycode\Ekole\ekole-calendrier` | `Unknown` · — | Authorized · local only |
 | EncyK-Publication-Orchestrator | `LocalSnapshot/EncyK-Publication-Orchestrator` | `C:\mycode\EncyKlopedia\EncyK-Publication-Orchestrator` | `Unknown` · — | Authorized · local only |
 | Konnaxion-Universe-Worlds-Manager | `LocalSnapshot/Konnaxion-Universe-Worlds-Manager` | `C:\mycode\Konnaxion\Konnaxion-Universe-Worlds-Manager` | `Unknown` · — | Authorized · local only |
 | Kristal-GitHub-Bootstrap | `LocalSnapshot/Kristal-GitHub-Bootstrap` | `C:\mycode\Kristal\Kristal-GitHub-Bootstrap` | `Unknown` · — | Authorized · local only |
@@ -117,7 +118,6 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 | SemantiK_Phrase_Ops_Console | `LocalSnapshot/SemantiK_Phrase_Ops_Console` | `C:\mycode\Konstellation\SemantiK_Phrase_Ops_Console` | `Unknown` · — | Authorized · local only |
 | UCKK_Publisher | `LocalSnapshot/UCKK_Publisher` | `C:\mycode\UCKK\UCKK_Publisher` | `Unknown` · — | Authorized · local only |
 | UCKK_SecurityDiag | `LocalSnapshot/UCKK_SecurityDiag` | `C:\mycode\UCKK\UCKK_SecurityDiag` | `Unknown` · — | Authorized · local only |
-| Univers-Cité Chrétienne | `LocalSnapshot/Univers-Cite-Chretienne` | `C:\mycode\KatholiK\Univers-Cite-Chretienne` | `2.0.0-UCC` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) | Authorized · local only |
 
 ## Interpretation and authority
 

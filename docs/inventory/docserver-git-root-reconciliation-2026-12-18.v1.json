@@ -1,0 +1,241 @@
+{
+  "format": "koa.docserver.git-root-reconciliation.v1",
+  "as_of": "2026-12-18",
+  "classification": "USER_REPORTED_GIT_CHECKOUT_AND_GITHUB_IDENTITY_LOOKUP",
+  "source": "Operator-supplied PowerShell diagnostic showing exact Git top-level, origin identity and named files; GitHub public repository metadata checked separately. No independent access to local disk or exact HEAD.",
+  "supersedes_current_scope_of": [
+    "docserver-local-scope-reconciliation-2026-12-17.v1.json",
+    "docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+  ],
+  "observations": [
+    {
+      "github_repo": "Rejean-McCormick/Ekole-Kalendar",
+      "github_repository_id": "1432631002",
+      "github_url": "https://github.com/Rejean-McCormick/Ekole-Kalendar",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier\\Kalendar",
+      "local_git_top_level": "C:\\mycode\\Ekole\\ekole-calendrier\\Kalendar",
+      "operator_reported_origin": "Rejean-McCormick/Ekole-Kalendar",
+      "observed_markers": [
+        "README.md",
+        "package.json",
+        "src/app.js"
+      ],
+      "git_head": "UNKNOWN",
+      "local_git_origin_independently_verified": false,
+      "exact_revision_verified": false,
+      "prior_registration": {
+        "id": "LocalSnapshot/ekole-calendrier",
+        "name": "ekole-calendrier",
+        "github_repo": null,
+        "github_url": null,
+        "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
+        "scope": "UNKNOWN",
+        "status": "local_code_operator_observed",
+        "observed_version": "Unknown",
+        "code_capture_authority": true,
+        "source_observation": {
+          "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+          "date": "2026-12-17",
+          "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+          "local_git_marker": false,
+          "git_top_level": null,
+          "exact_revision_verified": false,
+          "source_example": "Kalendar/src/app.js"
+        },
+        "publication_authority": false,
+        "qualification_authority": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/Univers-Cite-Chretienne",
+      "github_repository_id": "1501136723",
+      "github_url": "https://github.com/Rejean-McCormick/Univers-Cite-Chretienne",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+      "local_git_top_level": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+      "operator_reported_origin": "Rejean-McCormick/Univers-Cite-Chretienne",
+      "observed_markers": [
+        "README.md",
+        "version.php"
+      ],
+      "git_head": "UNKNOWN",
+      "local_git_origin_independently_verified": false,
+      "exact_revision_verified": false,
+      "prior_registration": {
+        "id": "LocalSnapshot/Univers-Cite-Chretienne",
+        "name": "Univers-Cité Chrétienne",
+        "github_repo": null,
+        "github_url": null,
+        "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+        "scope": "UNKNOWN",
+        "status": "local_code_snapshot_observed",
+        "observed_version": "2.0.0-UCC",
+        "code_capture_authority": true,
+        "role": "Independent relational encyclopaedia of human thought. Thinkers and authors form the primary view, linking works, sources and concepts; the derived glossary provides transversal navigation. Christian heritage, including a substantial Catholic corpus, is the starting point, not a doctrinal or intellectual boundary. The local_uckk Moodle module is implementation evidence, not an institutional affiliation.",
+        "operator_reported_site": "https://ucc.uckk.org",
+        "latest_snapshot_observation": {
+          "status": "OBSERVED_SNAPSHOT",
+          "date": "2026-12-17",
+          "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json",
+          "archive": "znapshot_Univers-Cite-Chretienne_12171422.zip",
+          "sha256": "6c9fbc2845f8dae8cc9a354fd1264ef4144e0b69cd34935235c85812a6e1f5f1"
+        },
+        "source_observation": {
+          "status": "OBSERVED_SNAPSHOT",
+          "date": "2026-12-17",
+          "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json",
+          "source_example": "version.php",
+          "git_origin": "UNKNOWN",
+          "git_head": "UNKNOWN",
+          "archive": "znapshot_Univers-Cite-Chretienne_12171422.zip",
+          "sha256": "6c9fbc2845f8dae8cc9a354fd1264ef4144e0b69cd34935235c85812a6e1f5f1",
+          "declared_source_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne"
+        },
+        "publication_authority": false,
+        "qualification_authority": false,
+        "historical_catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+        "public_site_observation": {
+          "url": "https://ucc.uckk.org",
+          "title": "Univers-Cité chrétienne",
+          "date": "2026-12-17",
+          "classification": "OBSERVED_PUBLIC_PAGE",
+          "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+        },
+        "historical_local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne.wiki",
+        "github_url": "https://github.com/Rejean-McCormick/Univers-Cite-Chretienne/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Univers-Cite-Chretienne.wiki.git",
+        "status": "operator_reported_local_wiki_origin",
+        "local_origin_observation": {
+          "status": "USER_REPORTED_GIT_CHECKOUT",
+          "date": "2026-12-18",
+          "ledger": "docs/inventory/docserver-git-root-reconciliation-2026-12-18.v1.json",
+          "exact_checkout": true,
+          "observed_origin": "Rejean-McCormick/Univers-Cite-Chretienne.wiki",
+          "git_head": "UNKNOWN",
+          "exact_revision_independently_verified": false
+        }
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/MediKristal",
+      "github_repository_id": "1227677406",
+      "github_url": "https://github.com/Rejean-McCormick/MediKristal",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "local_root": "C:\\mycode\\Kristal\\-MediKristal\\MediKristal",
+      "local_git_top_level": "C:\\mycode\\Kristal\\-MediKristal\\MediKristal",
+      "operator_reported_origin": "Rejean-McCormick/MediKristal",
+      "observed_markers": [
+        "README.md",
+        "docs/README.md",
+        "contracts/README.md"
+      ],
+      "git_head": "UNKNOWN",
+      "local_git_origin_independently_verified": false,
+      "exact_revision_verified": false,
+      "prior_registration": {
+        "github_repo": "Rejean-McCormick/MediKristal",
+        "github_url": "https://github.com/Rejean-McCormick/MediKristal",
+        "github_repository_id": "1227677406",
+        "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal",
+        "local_git_marker": "C:\\mycode\\Kristal\\MediKristal\\MediKristal\\.git",
+        "scope": "PUBLIC",
+        "status": "github_verified_operator_reported_local_origin",
+        "github_identity_verified_on": "2026-12-17",
+        "role": "Independent MediKristal application; separate checkout from its diagnostics and Klinik integration",
+        "local_origin_observation": {
+          "status": "USER_REPORTED_GIT_CHECKOUT",
+          "date": "2026-12-17",
+          "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+          "exact_checkout": true,
+          "observed_origin": "Rejean-McCormick/MediKristal",
+          "git_head": "UNKNOWN",
+          "exact_revision_independently_verified": false
+        },
+        "publication_authority": false,
+        "qualification_authority": false,
+        "wiki": {
+          "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal.wiki",
+          "local_home": "C:\\mycode\\Kristal\\MediKristal\\MediKristal.wiki\\Home.md",
+          "github_url": "https://github.com/Rejean-McCormick/MediKristal/wiki",
+          "clone_url": "https://github.com/Rejean-McCormick/MediKristal.wiki.git",
+          "status": "user_reported_path_remote_unverified"
+        }
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\Kristal\\-MediKristal\\MediKristal.wiki",
+        "github_url": "https://github.com/Rejean-McCormick/MediKristal/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/MediKristal.wiki.git",
+        "status": "operator_reported_local_wiki_origin",
+        "local_origin_observation": {
+          "status": "USER_REPORTED_GIT_CHECKOUT",
+          "date": "2026-12-18",
+          "ledger": "docs/inventory/docserver-git-root-reconciliation-2026-12-18.v1.json",
+          "exact_checkout": true,
+          "observed_origin": "Rejean-McCormick/MediKristal.wiki",
+          "git_head": "UNKNOWN",
+          "exact_revision_independently_verified": false
+        }
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "github_repository_id": "1382451689",
+      "github_url": "https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "local_root": "C:\\mycode\\Kristal\\-MediKristal\\LevelUpDiag-MediKristal",
+      "local_git_top_level": "C:\\mycode\\Kristal\\-MediKristal\\LevelUpDiag-MediKristal",
+      "operator_reported_origin": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "observed_markers": [
+        "README.md",
+        "levelupdiag.config.json",
+        "levelupdiag.py",
+        "LevelUpDiag-MediKristal.pyw"
+      ],
+      "git_head": "UNKNOWN",
+      "local_git_origin_independently_verified": false,
+      "exact_revision_verified": false,
+      "prior_registration": {
+        "github_repo": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+        "github_url": "https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-",
+        "local_root": "C:\\mycode\\Kristal\\MediKristal\\LevelUpDiag-MediKristal",
+        "scope": "PUBLIC",
+        "status": "local_git_marker_seen"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    }
+  ],
+  "historical_supplemental_checkout": {
+    "github_repo": "Rejean-McCormick/Ekole-Kalendar",
+    "github_url": "https://github.com/Rejean-McCormick/Ekole-Kalendar",
+    "local_root": "C:\\mycode\\Ekole\\ekole-calendrier\\Kalendar",
+    "scope": "UNKNOWN",
+    "status": "local_git_marker_seen",
+    "evidence": "Exact local Git checkout and origin checked by installer; no GitHub/network verification.",
+    "evidence_date": "2026-12-18",
+    "publication_authority": false,
+    "qualification_authority": false,
+    "code_capture_authority": false,
+    "local_git_marker": "C:\\mycode\\Ekole\\ekole-calendrier\\Kalendar\\.git"
+  },
+  "expected_scope": {
+    "canonical": 55,
+    "additional_git": 26,
+    "companions": 3,
+    "local_code": 11,
+    "declared_code_roots": 95,
+    "documentary_only": 2
+  },
+  "publication_authority": false,
+  "qualification_authority": false
+}

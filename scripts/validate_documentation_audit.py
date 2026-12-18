@@ -19,7 +19,7 @@ def validate(root: Path = ROOT) -> list[str]:
         return [f'Cannot read audit source: {exc}']
     canon={r['github_repo']:r['local_root'] for r in inventory}
     # Compare dated captures with their historical identities and paths, not
-    # with the current checkout layout. These two exact transitions are the
+    # with the current checkout layout. These exact transitions are the
     # only reconciliations authorized by the recorded inventory history.
     if len(inventory)!=55 or len(canon)!=55:
         problems.append('55-owner canonical inventory scope/identity mismatch')
@@ -36,6 +36,11 @@ def validate(root: Path = ROOT) -> list[str]:
     iconik='Rejean-McCormick/Iconik'
     if historical.get(iconik)==r'C:\mycode\Iconik\Iconik':
         historical[iconik]=r'C:\mycode\Iconik'
+    # 2026-12-18 operator-reported checkout relocation: keep the immutable
+    # 2026-11-23 snapshot source root for the independent legacy verifier.
+    medidiag='Rejean-McCormick/MediKristal-LevelUpDiag-'
+    if historical.get(medidiag)==r'C:\mycode\Kristal\-MediKristal\LevelUpDiag-MediKristal':
+        historical[medidiag]=r'C:\mycode\Kristal\MediKristal\LevelUpDiag-MediKristal'
     rows=ledger.get('repositories',[])
     names=[r.get('repository') for r in rows if isinstance(r,dict)]
     if (ledger.get('format')!='koa.code-snapshot-ledger/1.1' or

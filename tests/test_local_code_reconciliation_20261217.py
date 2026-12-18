@@ -13,7 +13,7 @@ class LocalCodeReconciliation(unittest.TestCase):
         additional=load('additional-repositories.v1.json')
         companions=load('companion-tools.v1.json')['repositories']
         local=additional['local_snapshot_repositories']
-        self.assertEqual((len(canonical),len(additional['repositories']),len(companions),len(local)),(55,24,3,13))
+        self.assertEqual((len(canonical),len(additional['repositories']),len(companions),len(local)),(55,26,3,11))
         rows=canonical+additional['repositories']+companions+local
         self.assertEqual(len({(r.get('github_repo') or r['id']).casefold() for r in rows}),95)
         self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),95)
@@ -29,9 +29,9 @@ class LocalCodeReconciliation(unittest.TestCase):
         self.assertEqual(by['Rejean-McCormick/Grammatical-Framework-audit']['local_root'],
                          r'C:\mycode\Grammatical-Framework\Grammatical-Framework-audit')
         self.assertEqual(by['Rejean-McCormick/MediKristal']['local_root'],
-                         r'C:\mycode\Kristal\MediKristal\MediKristal')
+                         r'C:\mycode\Kristal\-MediKristal\MediKristal')
         self.assertEqual(by['Rejean-McCormick/MediKristal']['wiki']['local_root'],
-                         r'C:\mycode\Kristal\MediKristal\MediKristal.wiki')
+                         r'C:\mycode\Kristal\-MediKristal\MediKristal.wiki')
         rules={r['catalog_identity']:r for r in load('documentary-sources.v1.json')['observations']}
         self.assertEqual(rules['LocalSnapshot/gf-audit-reports']['local_root'],r'C:\mycode\Grammatical-Framework\gf-audit')
         self.assertTrue(rules['LocalSnapshot/gf-audit-reports']['catalog_visible'])

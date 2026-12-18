@@ -336,9 +336,23 @@
   {
     "github_repo": "Rejean-McCormick/MediKristal-LevelUpDiag-",
     "github_url": "https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-",
-    "local_root": "C:\\mycode\\Kristal\\MediKristal\\LevelUpDiag-MediKristal",
+    "local_root": "C:\\mycode\\Kristal\\-MediKristal\\LevelUpDiag-MediKristal",
     "scope": "PUBLIC",
-    "status": "local_git_marker_seen"
+    "status": "github_verified_operator_reported_local_origin",
+    "github_repository_id": "1382451689",
+    "local_git_marker": "C:\\mycode\\Kristal\\-MediKristal\\LevelUpDiag-MediKristal\\.git",
+    "github_identity_verified_on": "2026-12-18",
+    "local_origin_observation": {
+      "status": "USER_REPORTED_GIT_CHECKOUT",
+      "date": "2026-12-18",
+      "ledger": "docs/inventory/docserver-git-root-reconciliation-2026-12-18.v1.json",
+      "exact_checkout": true,
+      "observed_origin": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "git_head": "UNKNOWN",
+      "exact_revision_independently_verified": false
+    },
+    "publication_authority": false,
+    "qualification_authority": false
   },
   {
     "github_repo": "Rejean-McCormick/Orgo",

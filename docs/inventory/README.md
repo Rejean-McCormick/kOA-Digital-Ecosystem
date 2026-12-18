@@ -140,7 +140,7 @@ The operator subsequently relocated the source directory to `C:\mycode\KatholiK\
 
 [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) remains explicitly Catholic. Its public GitHub identity was verified with reported size zero; its local version 3.2.0 workspace snapshot is independent evidence. [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) is separately registered with its observed local source and associated Wiki snapshots. These entries do not define or limit the UCC identity. Neither local origin, exact HEAD, corpus redistribution nor publication is implied. See [snapshot, public site and identity reconciliation](docserver-ucc-chretienne-inventory-2026-12-17.v1.json).
 
-Expected current scope: 55 canonical + 24 additional Git identities + 3 companions + 13 explicit local code roots = 95 code roots; 97 distinct catalogue entries, 2 documentary-only. The prior reconciliation remains dated historical evidence. Actual availability is subject to a fresh installed audit.
+Expected scope as of 2026-12-17: 55 canonical + 24 additional Git identities + 3 companions + 13 explicit local code roots = 95 code roots; 97 distinct catalogue entries, 2 documentary-only. The prior reconciliation remains dated historical evidence. Actual availability is subject to a fresh installed audit.
 
 <!-- gitsink-registry-consumer-v870 -->
 ## GitSink local checkout declarations
@@ -156,3 +156,24 @@ paths block execution. A fresh exact Git root and origin check is required by th
 Runner for each operation; its independent identity perimeter and confirmation remain mandatory.
 The legacy Runner list is used only during the one-time migration, never at runtime.
 <!-- /gitsink-registry-consumer-v870 -->
+
+## Exact Git checkout reconciliation — 2026-12-18
+
+The operator's diagnostic identified independent exact Git roots for
+[Ekole-Kalendar](https://github.com/Rejean-McCormick/Ekole-Kalendar),
+[Univers-Cite-Chretienne](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne),
+[MediKristal](https://github.com/Rejean-McCormick/MediKristal) and
+[MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-).
+The first two supersede formerly authorized local-only identities; Ekole-Kalendar
+is also removed from the supplemental GitSink-only list to eliminate the duplicate.
+The two MediKristal roots now resolve under the actual `-MediKristal` parent.
+Associated Wiki clones remain documentary checkouts, not separate code projects.
+
+See the [dated reconciliation record](docserver-git-root-reconciliation-2026-12-18.v1.json)
+for the operator-reported exact roots, origins and markers; public GitHub identities
+were checked separately. HEAD, deployed revision and qualification are unknown.
+The older capture ledgers remain unchanged.
+
+Current declared scope: 55 canonical + 26 additional Git identities + 3 companions
++ 11 explicit local code roots = 95 code roots. Actual availability requires a
+fresh installed audit. No GitSink execution or publication authorization follows.
