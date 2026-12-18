@@ -39,7 +39,7 @@ These repositories are tracked here for CI follow-up outside the C0 owner portfo
 
 | Repository | Reported local checkout root | Reported local wiki page | Source available for triage |
 |---|---|---|---|
-| [King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) | `C:\mycode\01-Text_Based_Git\King_Klown\king-clown-canon` (reported `.git` marker) | `C:\mycode\01-Text_Based_Git\King_Klown\king-klown-canon.wiki\Home.md` | User-reported checkout |
+| [King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) | `C:\mycode\01-Text_Based_Git\King_Klown\king-klown-canon` (reported `.git` marker) | `C:\mycode\01-Text_Based_Git\King_Klown\king-klown-canon.wiki\Home.md` | User-reported checkout |
 | [kOA-Digital-Ecosystem-GitHub-Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) | `C:\mycode\kOA-Digital-Ecosystem-GitHub-Audit\kOA-D-E-GitHub-Audit` (operator-reported working root) | `C:\mycode\kOA-Digital-Ecosystem-GitHub-Audit\kOA-Digital-Ecosystem-GitHub-Audit.wiki\Home.md` | Source snapshot supplied 2026-11-24; [operating evidence, 2026-11-28](GITHUB_AUDIT.md) |
 | [VotingMachine](https://github.com/Rejean-McCormick/VotingMachine) | Unknown | Unknown | Source snapshot supplied 2026-11-24 |
 
