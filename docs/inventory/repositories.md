@@ -79,21 +79,45 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 | [GF_RGL_AI_Compendium](https://github.com/MA-Gustave/GF_RGL_AI_Compendium) | `C:\mycode\Grammatical-Framework\GF_RGL_AI_Compendium` | — | `github_and_local_origin_observed` |
 | [GF_Wordbench](https://github.com/MA-Gustave/GF_Wordbench) | `C:\mycode\Grammatical-Framework\GF_Wordbench` | — | `github_and_local_origin_observed` |
 | [BoKristal](https://github.com/Rejean-McCormick/BoKristal) | `C:\mycode\BoKristal\BoKristal` | — | `github_and_local_origin_observed` |
+| [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) | `C:\mycode\KatholiK\Kristal_calendrier_catholique_charte\calendrier-catholique` | — | `github_verified_local_origin_unverified`; version `workspace 3.2.0` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) |
 | [Grammatical-Framework-Albanian](https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian) | `C:\mycode\Grammatical-Framework\Grammatical_Framework-Albanian` | — | `github_and_local_origin_observed` |
+| [Grammatical-Framework-audit](https://github.com/Rejean-McCormick/Grammatical-Framework-audit) | `C:\mycode\Grammatical-Framework\Grammatical-Framework-audit` | — | `github_verified_operator_reported_local_origin` |
 | [Inkuisite](https://github.com/Rejean-McCormick/Inkuisite) | `C:\mycode\Ekole\Inkuisite` | [Inkuisite.wiki](https://github.com/Rejean-McCormick/Inkuisite/wiki) · `Unknown` | `github_verified_local_origin_unverified`; wiki: `user_supplied_url_remote_unverified`; version `0.1.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
 | [Kamel](https://github.com/Rejean-McCormick/Kamel) | `C:\mycode\Kamel\Kamel` | — | `user_declared_identity_snapshot_observed` |
 | [Katalyse](https://github.com/Rejean-McCormick/Katalyse) | `C:\mycode\Katalyse\Katalyse` | [Katalyse.wiki](https://github.com/Rejean-McCormick/Katalyse/wiki) · `C:\mycode\Katalyse\Katalyse.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [KeyFlow](https://github.com/Rejean-McCormick/KeyFlow) | `C:\mycode\KeyFlow\KeyFlow` | [KeyFlow.wiki](https://github.com/Rejean-McCormick/KeyFlow/wiki) · `C:\mycode\KeyFlow\KeyFlow.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `owner_snapshot_root_remote_unverified` |
 | [KeyFlow-Diag](https://github.com/Rejean-McCormick/KeyFlow-Diag) | `C:\mycode\KeyFlow\KeyFlow-Diag` | — | `github_verified_local_origin_unverified` |
 | [Khorus](https://github.com/Rejean-McCormick/Khorus) | `C:\mycode\Ekole\Khorus\Khorus` | [Khorus.wiki](https://github.com/Rejean-McCormick/Khorus/wiki) · `C:\mycode\Ekole\Khorus\Khorus.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified`; version `0.6.4+range.1` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
-| [Kin-City](https://github.com/Rejean-McCormick/Kin-City) | `C:\mycode\Kin_City\Kin-City` | [Kin-City.wiki](https://github.com/Rejean-McCormick/Kin-City/wiki) · `C:\mycode\Kin_City\Kin-City.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
+| [Kin-City](https://github.com/Rejean-McCormick/Kin-City) | `C:\mycode\Kin_City\Kin-City` | [Kin-City.wiki](https://github.com/Rejean-McCormick/Kin-City/wiki) · `C:\mycode\Kin_City\Kin-City.wiki\Home.md` | `github_verified_operator_reported_local_origin`; wiki: `user_reported_path_remote_unverified` |
 | [kOA-UI_Design-Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition) | `C:\mycode\kOA_Digital_Ecosystem\kOA-UI_Design-Definition` | [kOA-UI_Design-Definition.wiki](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition/wiki) · `C:\mycode\kOA_Digital_Ecosystem\kOA-UI_Design-Definition.wiki` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [Kor](https://github.com/Rejean-McCormick/Kor) | `C:\mycode\Kor\kor` | — | `github_verified_local_origin_unverified`; version `0.7.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
 | [KorDiag](https://github.com/Rejean-McCormick/KorDiag) | `C:\mycode\Kor\KorDiag` | — | `github_verified_local_origin_unverified`; version `1.3.0` · 2026-12-16 · [offline record](owner-source-observations-2026-12-16.v1.json) |
 | [LattiK](https://github.com/Rejean-McCormick/LattiK) | `C:\mycode\Kristal\LattiK` | [LattiK.wiki](https://github.com/Rejean-McCormick/LattiK/wiki) · `C:\mycode\Kristal\LattiK.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) | `C:\mycode\LevelUpDiag\LevelUpDiag` | — | `github_and_local_origin_observed` |
+| [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) | `C:\mycode\KatholiK\Mediatheque-Catho` | [Mediatheque-Catho.wiki](https://github.com/Rejean-McCormick/Mediatheque-Catho/wiki) · `C:\mycode\KatholiK\Mediatheque-Catho.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `snapshot_root_observed_remote_unverified`; version `acquisition v0.2` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) |
+| [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | `C:\mycode\Kristal\MediKristal\MediKristal` | [MediKristal.wiki](https://github.com/Rejean-McCormick/MediKristal/wiki) · `C:\mycode\Kristal\MediKristal\MediKristal.wiki\Home.md` | `github_verified_operator_reported_local_origin`; wiki: `user_reported_path_remote_unverified` |
 | [Rejean-McCormick](https://github.com/Rejean-McCormick/Rejean-McCormick) | `C:\mycode\Rejean-McCormick` | — | `github_verified_local_origin_unverified` |
 | [UCKK](https://github.com/Rejean-McCormick/UCKK) | `C:\mycode\UCKK\uckk-moodle` | — | `github_redirect_verified_local_origin_observed` |
+
+### Additional local-only identities
+
+Local-only IDs are not GitHub identities, GitSink entries or canonical roles. Only explicitly authorized roots are eligible for read-only code capture.
+
+| Product | Local snapshot ID | Reported source root | Version / evidence | Code capture |
+|---|---|---|---|---|
+| editorial-figure-engine | `LocalSnapshot/editorial-figure-engine` | `C:\mycode\Editorial-figure-engine\editorial-figure-engine` | `Unknown` · — | Authorized · local only |
+| ekole-calendrier | `LocalSnapshot/ekole-calendrier` | `C:\mycode\Ekole\ekole-calendrier` | `Unknown` · — | Authorized · local only |
+| EncyK-Publication-Orchestrator | `LocalSnapshot/EncyK-Publication-Orchestrator` | `C:\mycode\EncyKlopedia\EncyK-Publication-Orchestrator` | `Unknown` · — | Authorized · local only |
+| Konnaxion-Universe-Worlds-Manager | `LocalSnapshot/Konnaxion-Universe-Worlds-Manager` | `C:\mycode\Konnaxion\Konnaxion-Universe-Worlds-Manager` | `Unknown` · — | Authorized · local only |
+| Kristal-GitHub-Bootstrap | `LocalSnapshot/Kristal-GitHub-Bootstrap` | `C:\mycode\Kristal\Kristal-GitHub-Bootstrap` | `Unknown` · — | Authorized · local only |
+| LevelUpDiag-Kristal-Navigation | `LocalSnapshot/LevelUpDiag-Kristal-Navigation` | `C:\mycode\Kristal\LevelUpDiag-Kristal-Navigation` | `Unknown` · — | Authorized · local only |
+| LevelUpDiag_EncyK | `LocalSnapshot/LevelUpDiag_EncyK` | `C:\mycode\EncyKlopedia\LevelUpDiag-EncyK` | `Unknown` · — | Authorized · local only |
+| LevelUpDiag_Skope | `LocalSnapshot/LevelUpDiag_Skope` | `C:\mycode\Skope\LevelUpDiag_Skope` | `Unknown` · — | Authorized · local only |
+| RepoSurveyor | `LocalSnapshot/RepoSurveyor` | `C:\mycode\RepoSurveyor\RepoSurveyor_v1.0` | `Unknown` · — | Authorized · local only |
+| SemantiK_Phrase_Ops_Console | `LocalSnapshot/SemantiK_Phrase_Ops_Console` | `C:\mycode\Konstellation\SemantiK_Phrase_Ops_Console` | `Unknown` · — | Authorized · local only |
+| UCKK_Publisher | `LocalSnapshot/UCKK_Publisher` | `C:\mycode\UCKK\UCKK_Publisher` | `Unknown` · — | Authorized · local only |
+| UCKK_SecurityDiag | `LocalSnapshot/UCKK_SecurityDiag` | `C:\mycode\UCKK\UCKK_SecurityDiag` | `Unknown` · — | Authorized · local only |
+| Univers-Cité Chrétienne | `LocalSnapshot/Univers-Cite-Chretienne` | `C:\mycode\KatholiK\Univers-Cite-Chretienne` | `2.0.0-UCC` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) | Authorized · local only |
 
 ## Interpretation and authority
 
@@ -101,6 +125,7 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 - `local_git_marker_seen`: a Git marker was previously reported, not proof of current remote or revision.
 - `github_verified_local_origin_unverified`: GitHub identity checked separately from the reported checkout path.
 - `user_declared_identity_snapshot_observed`: owner-declared repository identity and supplied source snapshot; remote, HEAD and visibility not verified.
+- `github_verified_operator_reported_local_origin`: public repository verified separately; exact local origin reported by operator, not independently rechecked.
 - `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.
 - `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.
 - Repository inclusion defines C0 architectural scope only. Product implementations, contracts and releases belong to their owners.

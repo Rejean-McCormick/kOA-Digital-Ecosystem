@@ -119,3 +119,25 @@ Expected active scope: 55 canonical, 19 additional, 3 companions (77 code roots)
 Register this one checkout in the additional inventory for normal Doc Server source and documentary discovery. Do not create a duplicate local-only, wiki or companion identity. The 55 canonical repositories, 3 companions, prior documentary rules and historical evidence remain unchanged. No integration, GitSink enrollment or publication/qualification authorization follows.
 
 **Expected current scope:** 55 canonical + 20 additional + 3 companions = 78 declared code roots; 95 documentary entries, 17 outside the code scope, subject to a fresh local Doc Server audit. The additional registered profile is independent of the public atlas's broader repository directory.
+
+
+## Local code capture and restored Git checkouts — 2026-12-17
+
+The operator explicitly requested read-only code capture for the projects with actual local source files. GF Audit and MediKristal are declared as additional Git checkouts with their independently observed public GitHub identities and operator-reported exact local origins. GF Audit reports remain a separate documentary source at the previous `gf-audit` root. MediKristal's sibling diagnostic repository retains its canonical identity, and the reported Wiki path is associated with MediKristal. KinCityV36 is consolidated under the existing Kin-City checkout; the historical folder is not deleted.
+
+Twelve local-only identities with operator-observed source files are declared in `additional-repositories.v1.json` under `local_snapshot_repositories`, each with explicit `code_capture_authority: true`, a safe exact local root, and no GitHub identity or publication/qualification authority. Doc Server must use the live register; a SmartDump alias, directory discovery or bundled fallback does not authorize code. At that stage, secondary Mediatheque-blank documentation, GF Audit historical reports and the historical Univers-Cite-Catho entry were documentary-only. See [operator reconciliation](docserver-local-scope-reconciliation-2026-12-17.v1.json).
+
+Expected scope: 55 canonical, 22 additional Git identities, 3 companions and 12 explicit local code roots (92 declared code roots); 95 distinct documentary catalogue entries, 3 outside the code scope, subject to installed audit. The 55-role architectural baseline and all prior dated observations remain unchanged.
+
+
+## Univers-Cité Chrétienne — 2026-12-17
+
+The official [public homepage](https://ucc.uckk.org), observed on 2026-12-17, identifies **Univers-Cité chrétienne** (C0 display name: Univers-Cité Chrétienne) as an independent relational encyclopaedia under construction. Thinkers and authors are the primary navigation; a derived glossary links their concepts, expressions, works and sources. Christian heritage, including a substantial Catholic corpus, is the initial scope, not the intellectual horizon. The stated ambition extends to other thinkers, works and traditions across human intellectual history. The site reports 11 learning paths and 110 seminar plans, declares AI selection and explicitly identifies the designer's two additions, Pierre Teilhard de Chardin and *Le Dieu cosmique*. No ecclesiastical recognition is inferred.
+
+The operator subsequently relocated the source directory to `C:\mycode\KatholiK\Univers-Cite-Chretienne`, as recorded in the later snapshot index. All 291 project files are byte-identical to the earlier snapshot; only the snapshot index changed. The former path `C:\mycode\UCKK\Univers-Cite-Catho` remains historical provenance. Placement under the KatholiK directory does not define the UCC project name or doctrinal scope. The snapshot includes the Moodle module `local_uckk` (release `2.0.0-UCC`), PHP, JavaScript and tests. The code root is separately authorized as local-only until an exact GitHub identity and local origin are confirmed. Public homepage observation does not establish the deployed revision or a Git repository linkage.
+
+## Separate Catholic project entries — 2026-12-17
+
+[calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) remains explicitly Catholic. Its public GitHub identity was verified with reported size zero; its local version 3.2.0 workspace snapshot is independent evidence. [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) is separately registered with its observed local source and associated Wiki snapshots. These entries do not define or limit the UCC identity. Neither local origin, exact HEAD, corpus redistribution nor publication is implied. See [snapshot, public site and identity reconciliation](docserver-ucc-chretienne-inventory-2026-12-17.v1.json).
+
+Expected current scope: 55 canonical + 24 additional Git identities + 3 companions + 13 explicit local code roots = 95 code roots; 97 distinct catalogue entries, 2 documentary-only. The prior reconciliation remains dated historical evidence. Actual availability is subject to a fresh installed audit.

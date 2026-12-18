@@ -1,7 +1,7 @@
 {
   "format": "koa.additional-repository-inventory.v1",
   "as_of": "2026-12-17",
-  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility.",
+  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred.",
   "repositories": [
     {
       "github_repo": "Rejean-McCormick/Kin-City",
@@ -9,8 +9,8 @@
       "local_root": "C:\\mycode\\Kin_City\\Kin-City",
       "local_git_marker": "C:\\mycode\\Kin_City\\Kin-City\\.git",
       "scope": "PUBLIC",
-      "status": "github_verified_local_origin_unverified",
-      "github_identity_verified_on": "2026-11-24",
+      "status": "github_verified_operator_reported_local_origin",
+      "github_identity_verified_on": "2026-12-17",
       "role": "Immersive spatial interface and educational game environment",
       "wiki": {
         "local_root": "C:\\mycode\\Kin_City\\Kin-City.wiki",
@@ -18,7 +18,19 @@
         "github_url": "https://github.com/Rejean-McCormick/Kin-City/wiki",
         "clone_url": "https://github.com/Rejean-McCormick/Kin-City.wiki.git",
         "status": "user_reported_path_remote_unverified"
-      }
+      },
+      "github_repository_id": "1426243053",
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/Kin-City",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false
     },
     {
       "github_repo": "Rejean-McCormick/Katalyse",
@@ -399,6 +411,412 @@
       },
       "publication_authority": false,
       "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/Grammatical-Framework-audit",
+      "github_url": "https://github.com/Rejean-McCormick/Grammatical-Framework-audit",
+      "github_repository_id": "1179279867",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\Grammatical-Framework-audit",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\Grammatical-Framework-audit\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_operator_reported_local_origin",
+      "github_identity_verified_on": "2026-12-17",
+      "role": "Independent GF grammar audit tool: code checkout distinct from historical reports",
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/Grammatical-Framework-audit",
+        "git_head": "09b81ed923b21a75b7b68e862e953da71691339a",
+        "exact_revision_independently_verified": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/MediKristal",
+      "github_url": "https://github.com/Rejean-McCormick/MediKristal",
+      "github_repository_id": "1227677406",
+      "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal",
+      "local_git_marker": "C:\\mycode\\Kristal\\MediKristal\\MediKristal\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_operator_reported_local_origin",
+      "github_identity_verified_on": "2026-12-17",
+      "role": "Independent MediKristal application; separate checkout from its diagnostics and Klinik integration",
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/MediKristal",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal.wiki",
+        "local_home": "C:\\mycode\\Kristal\\MediKristal\\MediKristal.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/MediKristal/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/MediKristal.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/calendrier-catholique",
+      "github_url": "https://github.com/Rejean-McCormick/calendrier-catholique",
+      "github_repository_id": "1501099017",
+      "local_root": "C:\\mycode\\KatholiK\\Kristal_calendrier_catholique_charte\\calendrier-catholique",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-17",
+      "github_default_branch": "main",
+      "observed_remote_size_kib": 0,
+      "role": "Catholic thematic calendar Kristal workspace; editorial proposals and reusable temporal/context templates, no official ecclesiastical validation or civil date assignment.",
+      "observed_version": "workspace 3.2.0",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/Mediatheque-Catho",
+      "github_url": "https://github.com/Rejean-McCormick/Mediatheque-Catho",
+      "github_repository_id": "1496459258",
+      "local_root": "C:\\mycode\\KatholiK\\Mediatheque-Catho",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-17",
+      "github_default_branch": "main",
+      "observed_remote_size_kib": 143,
+      "role": "Private local Catholic research instance and acquisition/textometry tooling; no corpus redistribution grant.",
+      "observed_version": "acquisition v0.2",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\KatholiK\\Mediatheque-Catho.wiki",
+        "local_home": "C:\\mycode\\KatholiK\\Mediatheque-Catho.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/Mediatheque-Catho/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Mediatheque-Catho.wiki.git",
+        "status": "snapshot_root_observed_remote_unverified"
+      }
+    }
+  ],
+  "local_snapshot_repositories": [
+    {
+      "id": "LocalSnapshot/editorial-figure-engine",
+      "name": "editorial-figure-engine",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Editorial-figure-engine\\editorial-figure-engine",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "figure_engine/engine.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/ekole-calendrier",
+      "name": "ekole-calendrier",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "Kalendar/src/app.js"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/EncyK-Publication-Orchestrator",
+      "name": "EncyK-Publication-Orchestrator",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\EncyKlopedia\\EncyK-Publication-Orchestrator",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "src/encyk_pub/__main__.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "name": "Konnaxion-Universe-Worlds-Manager",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "tools/kx_universe_loader.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/Kristal-GitHub-Bootstrap",
+      "name": "Kristal-GitHub-Bootstrap",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Kristal\\Kristal-GitHub-Bootstrap",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "kristal_github_bootstrap/core.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag_EncyK",
+      "name": "LevelUpDiag_EncyK",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\EncyKlopedia\\LevelUpDiag-EncyK",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "levelupdiag.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag_Skope",
+      "name": "LevelUpDiag_Skope",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Skope\\LevelUpDiag_Skope",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "levelupdiag.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+      "name": "LevelUpDiag-Kristal-Navigation",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "levelupdiag.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/RepoSurveyor",
+      "name": "RepoSurveyor",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\RepoSurveyor\\RepoSurveyor_v1.0",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "reposurveyor/survey.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/SemantiK_Phrase_Ops_Console",
+      "name": "SemantiK_Phrase_Ops_Console",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Konstellation\\SemantiK_Phrase_Ops_Console",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "tests/test_ops_safety.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/UCKK_Publisher",
+      "name": "UCKK_Publisher",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\UCKK\\UCKK_Publisher",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "deploy_remote.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/UCKK_SecurityDiag",
+      "name": "UCKK_SecurityDiag",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\UCKK\\UCKK_SecurityDiag",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "securitydiag.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/Univers-Cite-Chretienne",
+      "name": "Univers-Cité Chrétienne",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+      "scope": "UNKNOWN",
+      "status": "local_code_snapshot_observed",
+      "observed_version": "2.0.0-UCC",
+      "code_capture_authority": true,
+      "role": "Independent relational encyclopaedia of human thought. Thinkers and authors form the primary view, linking works, sources and concepts; the derived glossary provides transversal navigation. Christian heritage, including a substantial Catholic corpus, is the starting point, not a doctrinal or intellectual boundary. The local_uckk Moodle module is implementation evidence, not an institutional affiliation.",
+      "operator_reported_site": "https://ucc.uckk.org",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json",
+        "archive": "znapshot_Univers-Cite-Chretienne_12171422.zip",
+        "sha256": "6c9fbc2845f8dae8cc9a354fd1264ef4144e0b69cd34935235c85812a6e1f5f1"
+      },
+      "source_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json",
+        "source_example": "version.php",
+        "git_origin": "UNKNOWN",
+        "git_head": "UNKNOWN",
+        "archive": "znapshot_Univers-Cite-Chretienne_12171422.zip",
+        "sha256": "6c9fbc2845f8dae8cc9a354fd1264ef4144e0b69cd34935235c85812a6e1f5f1",
+        "declared_source_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "historical_catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+      "public_site_observation": {
+        "url": "https://ucc.uckk.org",
+        "title": "Univers-Cité chrétienne",
+        "date": "2026-12-17",
+        "classification": "OBSERVED_PUBLIC_PAGE",
+        "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+      },
+      "historical_local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho"
     }
   ]
 }

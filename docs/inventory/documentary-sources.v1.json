@@ -5,11 +5,12 @@
   "observations": [
     {
       "catalog_identity": "Rejean-McCormick/Grammatical-Framework-audit",
-      "status": "local_archive_observed",
-      "local_root": "C:\\mycode\\Grammatical-Framework\\gf-audit",
-      "kind": "historical_audit_reports",
-      "git_marker": false,
-      "source": "User directory scan and gf-audit.zip; owner tool source remains unidentified."
+      "status": "active",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\Grammatical-Framework-audit",
+      "source": "Operator reported successful clone, exact origin and clean main at 09b81ed; see docserver-local-scope-reconciliation-2026-12-17.v1.json",
+      "historical_archive_identity": "LocalSnapshot/gf-audit-reports",
+      "publication_authority": false,
+      "qualification_authority": false
     },
     {
       "catalog_identity": "Rejean-McCormick/Konnaxion-LevelUpDiag",
@@ -96,7 +97,8 @@
         "Rejean-McCormick/Konstellation-Light"
       ],
       "qualification_authority": false,
-      "publication_authority": false
+      "publication_authority": false,
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories"
     },
     {
       "catalog_identity": "Rejean-McCormick/UCKK",
@@ -196,7 +198,8 @@
       "exact_revision_verified": false,
       "qualification_authority": false,
       "publication_authority": false,
-      "display_name": "LevelUpDiag-EncyK"
+      "display_name": "LevelUpDiag-EncyK",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories"
     },
     {
       "catalog_identity": "LocalSnapshot/mediatheque-references",
@@ -245,6 +248,205 @@
       "code_authority": false,
       "qualification_authority": false,
       "publication_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/gf-audit-reports",
+      "status": "local_archive_observed",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\gf-audit",
+      "display_name": "GF Audit — historical reports",
+      "catalog_visible": true,
+      "kind": "historical_audit_reports",
+      "code_authority": false,
+      "source": "Separate historical reports folder; no code authority. Prior observation retained below.",
+      "historical_observation": {
+        "catalog_identity": "Rejean-McCormick/Grammatical-Framework-audit",
+        "status": "local_archive_observed",
+        "local_root": "C:\\mycode\\Grammatical-Framework\\gf-audit",
+        "kind": "historical_audit_reports",
+        "git_marker": false,
+        "source": "User directory scan and gf-audit.zip; owner tool source remains unidentified."
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/KinCityV36",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Kin-City",
+      "documentary_targets": [
+        "Rejean-McCormick/Kin-City"
+      ],
+      "owner_root": "C:\\mycode\\Kin_City\\Kin-City",
+      "source": "Operator confirmed Kin-City as correct current checkout and observed exact Git origin; former folder retained only as historical source.",
+      "historical_local_root": "C:\\mycode\\Kin_City\\-KinCityV36",
+      "code_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/editorial-figure-engine",
+      "status": "active",
+      "local_root": "C:\\mycode\\Editorial-figure-engine\\editorial-figure-engine",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/ekole-calendrier",
+      "status": "active",
+      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/EncyK-Publication-Orchestrator",
+      "status": "active",
+      "local_root": "C:\\mycode\\EncyKlopedia\\EncyK-Publication-Orchestrator",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "status": "active",
+      "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Kristal-GitHub-Bootstrap",
+      "status": "active",
+      "local_root": "C:\\mycode\\Kristal\\Kristal-GitHub-Bootstrap",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/LevelUpDiag_Skope",
+      "status": "active",
+      "local_root": "C:\\mycode\\Skope\\LevelUpDiag_Skope",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/RepoSurveyor",
+      "status": "active",
+      "local_root": "C:\\mycode\\RepoSurveyor\\RepoSurveyor_v1.0",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/SemantiK_Phrase_Ops_Console",
+      "status": "active",
+      "local_root": "C:\\mycode\\Konstellation\\SemantiK_Phrase_Ops_Console",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/UCKK_Publisher",
+      "status": "active",
+      "local_root": "C:\\mycode\\UCKK\\UCKK_Publisher",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/UCKK_SecurityDiag",
+      "status": "active",
+      "local_root": "C:\\mycode\\UCKK\\UCKK_SecurityDiag",
+      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "Rejean-McCormick/MediKristal",
+      "status": "active",
+      "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal",
+      "source": "Operator confirmed the independent Git checkout root and associated wiki; workspace parent and Klinik backend are not this repository.",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_targets": [
+        "LocalSnapshot/Univers-Cite-Chretienne"
+      ],
+      "owner_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+      "historical_local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+      "source": "Operator corrected the project name and later relocated the directory. Preserve the historical path as provenance only, not a separate active identity.",
+      "historical_observation": {
+        "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+        "status": "active",
+        "local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+        "source": "Local directory found; bounded source scan returned no code examples. Keep documentary-only pending affirmative source evidence.",
+        "code_authority": false,
+        "publication_authority": false,
+        "qualification_authority": false
+      },
+      "code_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Univers-Cite-Chretienne",
+      "status": "active",
+      "local_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+      "display_name": "Univers-Cité Chrétienne",
+      "operator_reported_site": "https://ucc.uckk.org",
+      "source": "Operator-confirmed identity; the public homepage identifies an independent relational encyclopaedia with Christian heritage as its initial corpus and a broader human intellectual horizon. The local snapshot exposes Moodle implementation code. The historical folder label does not define project identity or doctrinal scope. Code authority remains explicit in the C0 additional inventory. Operator reported relocation; the latest snapshot explicitly declares the current path.",
+      "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "historical_observation": {
+        "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
+        "status": "active",
+        "local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+        "source": "Local directory found; bounded source scan returned no code examples. Keep documentary-only pending affirmative source evidence.",
+        "code_authority": false,
+        "publication_authority": false,
+        "qualification_authority": false
+      },
+      "evidence_status": "OBSERVED_SNAPSHOT",
+      "source_evidence": {
+        "archive": "znapshot_Univers-Cite-Chretienne_12171422.zip",
+        "sha256": "6c9fbc2845f8dae8cc9a354fd1264ef4144e0b69cd34935235c85812a6e1f5f1",
+        "file_count": 291,
+        "observed_on": "2026-12-17",
+        "declared_source_root": "C:\\mycode\\KatholiK\\Univers-Cite-Chretienne",
+        "byte_identical_project_files": 291
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "public_site_observation": {
+        "url": "https://ucc.uckk.org",
+        "title": "Univers-Cité chrétienne",
+        "date": "2026-12-17",
+        "classification": "OBSERVED_PUBLIC_PAGE",
+        "ledger": "docs/inventory/docserver-ucc-chretienne-inventory-2026-12-17.v1.json"
+      },
+      "historical_local_root": "C:\\mycode\\UCKK\\Univers-Cite-Catho",
+      "historical_source_evidence": {
+        "archive": "znapshot_Univers-Cite-Catho_12171353.zip",
+        "sha256": "abb521e301473a215e5faa7d9119017291c9efe8d6eb5754e563de3aaade27fa",
+        "file_count": 291,
+        "observed_on": "2026-12-17"
+      }
     }
   ],
   "selection_policy": {

@@ -1,0 +1,178 @@
+{
+  "format": "koa.docserver.local-scope-reconciliation.v1",
+  "as_of": "2026-12-17",
+  "classification": "USER_DECIDED_READ_ONLY_CAPTURE_AND_REPORTED_LOCAL_SCAN",
+  "supersedes_current_scope_of": "profile-source-observation-2026-12-17.v1.json",
+  "source": "Operator-reported Git clone and bounded directory/source scan, plus explicit requested update of the local code scope; no independent filesystem or HEAD verification.",
+  "operator_scan_transcript_sha256": "2a87969ca007996c14617cadf267d57d2c6f48b08388403787296bba3da21fe7",
+  "registered_git_checkouts": [
+    {
+      "github_repo": "Rejean-McCormick/Kin-City",
+      "github_url": "https://github.com/Rejean-McCormick/Kin-City",
+      "local_root": "C:\\mycode\\Kin_City\\Kin-City",
+      "local_git_marker": "C:\\mycode\\Kin_City\\Kin-City\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_operator_reported_local_origin",
+      "github_identity_verified_on": "2026-12-17",
+      "role": "Immersive spatial interface and educational game environment",
+      "wiki": {
+        "local_root": "C:\\mycode\\Kin_City\\Kin-City.wiki",
+        "local_home": "C:\\mycode\\Kin_City\\Kin-City.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/Kin-City/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Kin-City.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      },
+      "github_repository_id": "1426243053",
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/Kin-City",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/Grammatical-Framework-audit",
+      "github_url": "https://github.com/Rejean-McCormick/Grammatical-Framework-audit",
+      "github_repository_id": "1179279867",
+      "local_root": "C:\\mycode\\Grammatical-Framework\\Grammatical-Framework-audit",
+      "local_git_marker": "C:\\mycode\\Grammatical-Framework\\Grammatical-Framework-audit\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_operator_reported_local_origin",
+      "github_identity_verified_on": "2026-12-17",
+      "role": "Independent GF grammar audit tool: code checkout distinct from historical reports",
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/Grammatical-Framework-audit",
+        "git_head": "09b81ed923b21a75b7b68e862e953da71691339a",
+        "exact_revision_independently_verified": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/MediKristal",
+      "github_url": "https://github.com/Rejean-McCormick/MediKristal",
+      "github_repository_id": "1227677406",
+      "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal",
+      "local_git_marker": "C:\\mycode\\Kristal\\MediKristal\\MediKristal\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_operator_reported_local_origin",
+      "github_identity_verified_on": "2026-12-17",
+      "role": "Independent MediKristal application; separate checkout from its diagnostics and Klinik integration",
+      "local_origin_observation": {
+        "status": "USER_REPORTED_GIT_CHECKOUT",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "exact_checkout": true,
+        "observed_origin": "Rejean-McCormick/MediKristal",
+        "git_head": "UNKNOWN",
+        "exact_revision_independently_verified": false
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\Kristal\\MediKristal\\MediKristal.wiki",
+        "local_home": "C:\\mycode\\Kristal\\MediKristal\\MediKristal.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/MediKristal/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/MediKristal.wiki.git",
+        "status": "user_reported_path_remote_unverified"
+      }
+    }
+  ],
+  "local_code_roots": [
+    {
+      "id": "LocalSnapshot/editorial-figure-engine",
+      "local_root": "C:\\mycode\\Editorial-figure-engine\\editorial-figure-engine",
+      "source_example": "figure_engine/engine.py"
+    },
+    {
+      "id": "LocalSnapshot/ekole-calendrier",
+      "local_root": "C:\\mycode\\Ekole\\ekole-calendrier",
+      "source_example": "Kalendar/src/app.js"
+    },
+    {
+      "id": "LocalSnapshot/EncyK-Publication-Orchestrator",
+      "local_root": "C:\\mycode\\EncyKlopedia\\EncyK-Publication-Orchestrator",
+      "source_example": "src/encyk_pub/__main__.py"
+    },
+    {
+      "id": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "source_example": "tools/kx_universe_loader.py"
+    },
+    {
+      "id": "LocalSnapshot/Kristal-GitHub-Bootstrap",
+      "local_root": "C:\\mycode\\Kristal\\Kristal-GitHub-Bootstrap",
+      "source_example": "kristal_github_bootstrap/core.py"
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag_EncyK",
+      "local_root": "C:\\mycode\\EncyKlopedia\\LevelUpDiag-EncyK",
+      "source_example": "levelupdiag.py"
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag_Skope",
+      "local_root": "C:\\mycode\\Skope\\LevelUpDiag_Skope",
+      "source_example": "levelupdiag.py"
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+      "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
+      "source_example": "levelupdiag.py"
+    },
+    {
+      "id": "LocalSnapshot/RepoSurveyor",
+      "local_root": "C:\\mycode\\RepoSurveyor\\RepoSurveyor_v1.0",
+      "source_example": "reposurveyor/survey.py"
+    },
+    {
+      "id": "LocalSnapshot/SemantiK_Phrase_Ops_Console",
+      "local_root": "C:\\mycode\\Konstellation\\SemantiK_Phrase_Ops_Console",
+      "source_example": "tests/test_ops_safety.py"
+    },
+    {
+      "id": "LocalSnapshot/UCKK_Publisher",
+      "local_root": "C:\\mycode\\UCKK\\UCKK_Publisher",
+      "source_example": "deploy_remote.py"
+    },
+    {
+      "id": "LocalSnapshot/UCKK_SecurityDiag",
+      "local_root": "C:\\mycode\\UCKK\\UCKK_SecurityDiag",
+      "source_example": "securitydiag.py"
+    }
+  ],
+  "local_documentary_only": [
+    "LocalSnapshot/gf-audit-reports",
+    "LocalSnapshot/mediatheque-references",
+    "LocalSnapshot/Univers-Cite-Catho"
+  ],
+  "consolidated": [
+    "LocalSnapshot/KinCityV36"
+  ],
+  "unchanged_canonical": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+  "notes": [
+    "RepoSurveyor code root is narrowed to the observed RepoSurveyor_v1.0 distribution; the package subfolder is not a separate project.",
+    "No duplicate secondary Mediatheque-blank code capture; exact content equality is not asserted.",
+    "No source example found for Univers-Cite-Catho at the scan depth; this does not prove no source exists elsewhere.",
+    "No source trees changed; local source examples are operator observations, not runtime qualification."
+  ],
+  "expected_scope": {
+    "canonical": 55,
+    "additional_git": 22,
+    "companions": 3,
+    "local_code": 12,
+    "code_roots_expected": 92,
+    "catalogue_projects_expected": 95,
+    "outside_code_expected": 3
+  },
+  "publication_authority": false,
+  "qualification_authority": false
+}

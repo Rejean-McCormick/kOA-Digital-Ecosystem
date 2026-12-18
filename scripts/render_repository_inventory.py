@@ -73,23 +73,25 @@ def render(root: Path = ROOT) -> str:
             lines.append(f'| {link} | `{row["local_root"]}` | {wiki_cell} | {status} |')
         local = json.loads(additional_path.read_text(encoding='utf-8')).get('local_snapshot_repositories', [])
         if local:
-            lines += ['', '### Additional local snapshot identities (remote pending)', '',
-                      'Local-only IDs are not GitHub identities, GitSink entries or canonical roles.', '',
-                      '| Product | Local snapshot ID | Reported source root | Version / evidence |',
-                      '|---|---|---|---|']
+            lines += ['', '### Additional local-only identities', '',
+                      'Local-only IDs are not GitHub identities, GitSink entries or canonical roles. Only explicitly authorized roots are eligible for read-only code capture.', '',
+                      '| Product | Local snapshot ID | Reported source root | Version / evidence | Code capture |',
+                      '|---|---|---|---|---|']
             for row in sorted(local, key=lambda x: x['id'].casefold()):
                 key = row['id'].casefold()
                 if key in seen or row.get('github_repo') is not None or row.get('github_url') is not None:
                     raise ValueError('Invalid or duplicate local snapshot identity: ' + row['id'])
                 seen.add(key)
                 version = row['observed_version']
-                lines.append(f'| {row["name"]} | `{row["id"]}` | `{row["local_root"]}` | `{version}` · {_offline_observation(row)} |')
+                authorization = 'Authorized · local only' if row.get('code_capture_authority') is True else 'Not authorized'
+                lines.append(f'| {row["name"]} | `{row["id"]}` | `{row["local_root"]}` | `{version}` · {_offline_observation(row)} | {authorization} |')
     lines += [
         '', '## Interpretation and authority', '',
         '- `source_root_observed_in_smartdump_remote_unverified`: local path recorded by a snapshot, not proof of current GitHub origin or permissions.',
         '- `local_git_marker_seen`: a Git marker was previously reported, not proof of current remote or revision.',
         '- `github_verified_local_origin_unverified`: GitHub identity checked separately from the reported checkout path.',
         '- `user_declared_identity_snapshot_observed`: owner-declared repository identity and supplied source snapshot; remote, HEAD and visibility not verified.',
+        '- `github_verified_operator_reported_local_origin`: public repository verified separately; exact local origin reported by operator, not independently rechecked.',
         '- `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.',
         '- `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.',
         '- Repository inclusion defines C0 architectural scope only. Product implementations, contracts and releases belong to their owners.',
