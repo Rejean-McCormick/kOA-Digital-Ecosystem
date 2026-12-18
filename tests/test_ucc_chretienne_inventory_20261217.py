@@ -11,7 +11,7 @@ class UccInventoryReconciliation(unittest.TestCase):
         additional=load('additional-repositories.v1.json')
         git={r['github_repo']:r for r in additional['repositories']}
         local={r['id']:r for r in additional['local_snapshot_repositories']}
-        self.assertEqual((len(git),len(local)),(26,11))
+        self.assertEqual((len(git),len(local)),(26,15))
         r=git['Rejean-McCormick/Univers-Cite-Chretienne']
         self.assertNotIn('LocalSnapshot/Univers-Cite-Chretienne',local)
         self.assertEqual(r['name'],'Univers-Cité Chrétienne')

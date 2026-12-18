@@ -1,5 +1,7 @@
 # kOA ecosystem maturity map
 
+**Dated private-hosting supplement (2026-12-18):** [Kristal federation coordination](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md) records the separate Manager routing and Bootstrap host-adoption paths. It does not promote publication, C1/C2/C3 qualification or production readiness. Historical table entries below remain time-scoped.
+
 <!-- koa-docs-validation-2026-11-27 -->
 > **Validation locale du 27 novembre 2026.** Voir le [bilan kOADiag du poste Windows](2026-11-27-koadiag-qualification-locale.md) pour les résultats observés, les blocages et le profil matériel.
 <!-- /koa-docs-validation-2026-11-27 -->

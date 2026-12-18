@@ -76,3 +76,7 @@ Read the [Kamel and Inkuisite supplement](../2-Technical-Reference/40-integratio
 ## Additional applications — 2026-12-16
 
 Read the [Kor, Khorus and Inkuisite supplement](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) before designing those integrations. Keep Kor authority-free, Khorus standalone, Inkui source records separate from registry recognition, and all new cross-owner paths unqualified until pinned evidence exists.
+
+
+## Kristal hosting coordination — 2026-12-18
+Read the [private federation coordination note](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md). Do not treat the old two-collection model as exhaustive or expose the private Manager routing registry. No C0 contract or qualification is promoted.

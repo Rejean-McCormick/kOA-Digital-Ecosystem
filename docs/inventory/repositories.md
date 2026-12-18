@@ -109,6 +109,10 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 |---|---|---|---|---|
 | editorial-figure-engine | `LocalSnapshot/editorial-figure-engine` | `C:\mycode\Editorial-figure-engine\editorial-figure-engine` | `Unknown` · — | Authorized · local only |
 | EncyK-Publication-Orchestrator | `LocalSnapshot/EncyK-Publication-Orchestrator` | `C:\mycode\EncyKlopedia\EncyK-Publication-Orchestrator` | `Unknown` · — | Authorized · local only |
+| Klinik-LevelUpDiag | `LocalSnapshot/Klinik-LevelUpDiag` | `C:\mycode\Klinik\LevelUpDiag-Klinik-Repo-2.9.1` | `2.9.1` · — | Authorized · local only |
+| Klinik-Pathos-Compiler | `LocalSnapshot/Klinik-Pathos-Compiler` | `C:\mycode\Klinik\pathos_Compiler` | `Unknown` · — | Authorized · local only |
+| Klinik-Pathos-Medical-02 | `LocalSnapshot/Klinik-Pathos-Medical-02` | `C:\mycode\Klinik\Pathos-Medical-02` | `02` · — | Authorized · local only |
+| Klinik-Pathos-Staging-01 | `LocalSnapshot/Klinik-Pathos-Staging-01` | `C:\mycode\Klinik\Pathos-Staging-01` | `01` · — | Authorized · local only |
 | Konnaxion-Universe-Worlds-Manager | `LocalSnapshot/Konnaxion-Universe-Worlds-Manager` | `C:\mycode\Konnaxion\Konnaxion-Universe-Worlds-Manager` | `Unknown` · — | Authorized · local only |
 | Kristal-GitHub-Bootstrap | `LocalSnapshot/Kristal-GitHub-Bootstrap` | `C:\mycode\Kristal\Kristal-GitHub-Bootstrap` | `Unknown` · — | Authorized · local only |
 | LevelUpDiag-Kristal-Navigation | `LocalSnapshot/LevelUpDiag-Kristal-Navigation` | `C:\mycode\Kristal\LevelUpDiag-Kristal-Navigation` | `Unknown` · — | Authorized · local only |

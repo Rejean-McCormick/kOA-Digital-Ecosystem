@@ -4,6 +4,8 @@
 
 # v9/v10 interface contracts and exact-version gates
 
+> **Dated scope supplement (2026-12-18):** the rows below preserve the original audit context. The public collection index is present in the recent snapshot and Manager's private routing was confirmed by scoped operator logs. See [the federation coordination record](../../../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md). No owner contract, version pin or qualification changes.
+
 | Contract / identifier | Producer | Consumer | Status from supplied evidence |
 |---|---|---|---|
 | `kristal.state/9.0` | Authoring Kit / Framework | C1, Manager readers, Konstellation | Logical commitments retained under v10 |

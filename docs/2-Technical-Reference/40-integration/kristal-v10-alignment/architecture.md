@@ -11,7 +11,8 @@ Kristal Framework v10 (contracts, semantic state identity, v9 commitments)
   ├─ C2 / GitHub Bootstrap → revocable owner-authorized write & release policy
   ├─ Kristal Manager → local inventory, controlled read-surface sync and derived index
   │     ├─ kristal-public     (hosted read surfaces; C3 gate)
-  │     └─ kristal-private    (hosted read surfaces; separately governed access)
+  │     ├─ kristal-private    (historical separately governed collection)
+  │     └─ private federated hosts (thematic or single-member; explicit Manager routing, Bootstrap identity)
   ├─ Arketype → non-normative structural design patterns & neutral workspaces
   ├─ Konstellation → My Kristals fleet explorer + in-Kristal Lens/graph navigation
   ├─ Kompiler → authorized read-only Context Packs (provenance/coverage)
@@ -30,7 +31,7 @@ Kristal-Kollection: historical registry / provenance crosswalk only
 | Independent qualification | KristalDiag (C1) | C0 documentation or CLI success badges |
 | Approval, trust, visibility and network setup | GitHub Bootstrap / C2 (owner policy) | A silent public push |
 | Operational inventory, scoped sync/read-surface index | Manager | Semantic interpretation of every domain |
-| Hosted collections and C3 integrity | kristal-public / kristal-private | A universal local registry |
+| Hosted collections and C3 integrity | Individual collection hosts; separately scoped C3 evidence | A universal local registry or public authority from private routing |
 | Instance navigation and concept exploration | Konstellation | Domain canon, inventory authority or publication |
 | Template and visual archetype catalogue | Arketype | Actual instance list or fact qualification |
 | Context Pack/read-only reasoning assistance | Kompiler | Build/publish/activate |
@@ -56,3 +57,12 @@ kristal-public + Konstellation-Light
 ```
 
 These are separate diagnostic roles. Navigation's K20–K23 are suite-specific levels, not KristalDiag conformance levels or a substitute for C1. Local integrity/alignment observations cannot establish C2 authorization, C3 publication or C4 approval. No new mandatory product edge or contract is introduced. See [diagnostic lifecycle and evidence](../../../inventory/KRISTAL_DIAGNOSTICS.md).
+
+
+## Private host coordination (2026-12-18)
+
+The [dated federation coordination note](../../../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md)
+records the revised operational topology and evidence boundary. The Manager
+routing index is intentionally restricted and is not a second C0 registry.
+The historical two-collection topology remains a supported context, not the
+only possible private routing model.

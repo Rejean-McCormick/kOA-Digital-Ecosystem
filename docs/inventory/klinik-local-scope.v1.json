@@ -1,0 +1,72 @@
+{
+  "format": "koa.klinik.local-scope.v1",
+  "as_of": "2026-12-18",
+  "evidence_status": "USER_REPORTED",
+  "group": {
+    "label": "Klinik",
+    "id": "koa:explorer:custom:92e1d4bbc32647d98c5ba96e247af04a",
+    "repositories": [
+      "Rejean-McCormick/Klinik",
+      "LocalSnapshot/Klinik-LevelUpDiag",
+      "LocalSnapshot/Klinik-Pathos-Compiler",
+      "LocalSnapshot/Klinik-Pathos-Medical-02",
+      "LocalSnapshot/Klinik-Pathos-Staging-01",
+      "Rejean-McCormick/Kristal-Framework",
+      "Rejean-McCormick/Kristal-Authoring-Kit",
+      "Rejean-McCormick/Kristal-Integration-Pack",
+      "Rejean-McCormick/Konstellation"
+    ]
+  },
+  "data_inventory": [
+    {
+      "id": "ReferenceData",
+      "local_root": "C:\\mycode\\Klinik\\Consolidation-2.9\\ReferenceData",
+      "required": true
+    },
+    {
+      "id": "Sources",
+      "local_root": "C:\\mycode\\Klinik\\Sources",
+      "required": true
+    },
+    {
+      "id": "Pathos-Medical-02",
+      "local_root": "C:\\mycode\\Klinik\\Pathos-Medical-02",
+      "required": true
+    },
+    {
+      "id": "Pathos-Staging-01",
+      "local_root": "C:\\mycode\\Klinik\\Pathos-Staging-01",
+      "required": true
+    },
+    {
+      "id": "KristalPathos",
+      "local_root": "C:\\mycode\\Klinik\\KristalPathos",
+      "required": false
+    }
+  ],
+  "reference_receipts": [
+    "corpus-bridges/status.json",
+    "corpus-bridges/inventory.json",
+    "corpus-bridges/receipts/cim-11.json",
+    "corpus-bridges/receipts/dpd.json",
+    "corpus-bridges/receipts/hpo.json",
+    "corpus-bridges/receipts/orphadata.json",
+    "corpus-bridges/receipts/rxnorm.json",
+    "Kristal-MediKristal-Synthetic/derived/medikristal/receipt.json"
+  ],
+  "excluded": [
+    "Consolidation-2.9 candidate copies",
+    "Archives and historic MediKristal checkouts",
+    "Runtime and virtual environments",
+    "raw source corpora and databases in data inventories",
+    "directory junctions"
+  ],
+  "source_index": {
+    "name": "Klinik_Index_Code_snapshot(2).txt",
+    "sha256": "9342f22e0a4f3778186526410d40bd8322273428db1bb926e68539e8b8dc9316",
+    "source_root": "C:\\mycode\\Klinik",
+    "limitations": "Index only; installed roots and Git boundaries must be checked."
+  },
+  "publication_authority": false,
+  "qualification_authority": false
+}

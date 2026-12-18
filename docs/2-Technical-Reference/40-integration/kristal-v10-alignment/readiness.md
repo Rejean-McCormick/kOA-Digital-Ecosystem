@@ -1,5 +1,7 @@
 # Readiness and qualification ledger (snapshot-limited)
 
+> **Historical ledger (2026-10-12).** Do not treat this as the latest deployment state. For the December Manager private federation and Bootstrap installation/recovery scope, read [the dated coordination note](../../../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md). The original observations remain intact.
+
 **Review date:** 2026-10-12. **Status vocabulary:** `OBSERVED_SNAPSHOT`, `DOCUMENTED`, `USER_DECIDED`, `PROPOSED`, `BLOCKED`, `UNKNOWN`; these are not interchangeable with operational publication states.
 
 | System | Snapshot-supported observation | Current gate |

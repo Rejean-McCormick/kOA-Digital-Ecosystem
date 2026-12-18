@@ -74,3 +74,7 @@ Start with [C0 multilingual coordination](../../docs/2-Technical-Reference/40-in
 ## kOADiag current companion context
 
 For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.
+
+
+## Kristal hosting coordination — 2026-12-18
+Use the [dated observation](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md) to distinguish the restricted Manager routing index, Bootstrap host metadata, canonical state and independent publication gates. Do not create a parallel C0 fleet registry or expose private routing.

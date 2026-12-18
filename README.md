@@ -214,3 +214,7 @@ See the [C0 coordination supplement](docs/2-Technical-Reference/40-integration/k
 [Kor, Khorus and Inkuisite](docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md) — offline owner-source reconciliation, local capabilities, observed contracts and explicit cross-owner gates. The canonical 55-role target and published graph are unchanged; no new deployment or release is claimed.
 
 **Kor identity and KorDiag:** the [Kor](https://github.com/Rejean-McCormick/Kor) public GitHub identity is confirmed on 2026-12-16. KorDiag 1.3.0 is separately recorded under its newly verified public GitHub identity and observed diagnostic snapshot, with [evidence limits](docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).
+
+
+## Kristal hosting coordination (2026-12-18)
+See the [dated private-hosting federation coordination note](docs/integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md) for owner responsibilities and bounded installation evidence. The restricted Manager registry is not a C0 or public catalogue; Framework contracts, public projections and existing publication gates are unchanged.

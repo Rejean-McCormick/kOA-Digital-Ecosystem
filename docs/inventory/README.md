@@ -177,3 +177,7 @@ The older capture ledgers remain unchanged.
 Current declared scope: 55 canonical + 26 additional Git identities + 3 companions
 + 11 explicit local code roots = 95 code roots. Actual availability requires a
 fresh installed audit. No GitSink execution or publication authorization follows.
+
+## Klinik workspace — 2026-12-18
+
+The [Klinik local scope](klinik-local-scope.v1.json) reconciles the active application, four authorized local source roots, external Kristal and Konstellation dependencies and index-only data roots. The [transition note](KLINIK_TRANSITION.md) retains the canonical owner and wiki. The 55-owner baseline and dated previous inventory counts are unchanged; current authorized local capture count increases by four, subject to installed Git-boundary checks. No workspace parent or archive copy is a code root.
