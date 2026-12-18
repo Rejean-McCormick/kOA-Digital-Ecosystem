@@ -141,3 +141,18 @@ The operator subsequently relocated the source directory to `C:\mycode\KatholiK\
 [calendrier-catholique](https://github.com/Rejean-McCormick/calendrier-catholique) remains explicitly Catholic. Its public GitHub identity was verified with reported size zero; its local version 3.2.0 workspace snapshot is independent evidence. [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) is separately registered with its observed local source and associated Wiki snapshots. These entries do not define or limit the UCC identity. Neither local origin, exact HEAD, corpus redistribution nor publication is implied. See [snapshot, public site and identity reconciliation](docserver-ucc-chretienne-inventory-2026-12-17.v1.json).
 
 Expected current scope: 55 canonical + 24 additional Git identities + 3 companions + 13 explicit local code roots = 95 code roots; 97 distinct catalogue entries, 2 documentary-only. The prior reconciliation remains dated historical evidence. Actual availability is subject to a fresh installed audit.
+
+<!-- gitsink-registry-consumer-v870 -->
+## GitSink local checkout declarations
+
+GitSink Runner 8.7+ reads the local `repositories.json`, `additional-repositories.v1.json`
+and `companion-tools.v1.json` (including explicit Wiki clone roots). The
+`supplemental_git_checkouts` section in the existing additional registry records
+repository checkout roots outside the 55-role architecture baseline and the Doc Server
+code-capture catalogue, or fills a previously unknown Wiki root. It is descriptive
+checkout evidence, not architecture admission, code-capture authority, or Git authorization.
+Explicit primary declarations take precedence. Unknown, ambiguous, or out-of-root
+paths block execution. A fresh exact Git root and origin check is required by the
+Runner for each operation; its independent identity perimeter and confirmation remain mandatory.
+The legacy Runner list is used only during the one-time migration, never at runtime.
+<!-- /gitsink-registry-consumer-v870 -->
