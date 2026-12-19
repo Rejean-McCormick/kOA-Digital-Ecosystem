@@ -13,10 +13,10 @@ class LocalCodeReconciliation(unittest.TestCase):
         additional=load('additional-repositories.v1.json')
         companions=load('companion-tools.v1.json')['repositories']
         local=additional['local_snapshot_repositories']
-        self.assertEqual((len(canonical),len(additional['repositories']),len(companions),len(local)),(55,26,3,15))
+        self.assertEqual((len(canonical),len(additional['repositories']),len(companions),len(local)),(55,28,3,11))
         rows=canonical+additional['repositories']+companions+local
-        self.assertEqual(len({(r.get('github_repo') or r['id']).casefold() for r in rows}),99)
-        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),99)
+        self.assertEqual(len({(r.get('github_repo') or r['id']).casefold() for r in rows}),97)
+        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),97)
         for r in local:
             self.assertTrue(r['id'].startswith('LocalSnapshot/'))
             self.assertIsNone(r['github_repo'])

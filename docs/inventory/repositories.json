@@ -102,13 +102,21 @@
     "local_git_marker": "C:\\mycode\\Klinik\\Klinik\\.git",
     "scope": "PUBLIC",
     "status": "github_verified_local_origin_unverified",
-    "github_identity_verified_on": "2026-12-02",
+    "github_identity_verified_on": "2026-12-19",
     "wiki": {
       "local_root": "C:\\mycode\\Klinik\\Klinik.wiki",
       "local_home": "C:\\mycode\\Klinik\\Klinik.wiki\\Home.md",
       "github_url": "https://github.com/Rejean-McCormick/Klinik/wiki",
       "clone_url": "https://github.com/Rejean-McCormick/Klinik.wiki.git",
-      "status": "user_reported_path_remote_unverified"
+      "status": "snapshot_observed_remote_git_unverified",
+      "wiki_web_page_observation": "PUBLIC_HOME_VISIBLE"
+    },
+    "github_repository_id": "1480838497",
+    "clone_url": "https://github.com/Rejean-McCormick/Klinik.git",
+    "latest_snapshot_observation": {
+      "status": "OBSERVED_SNAPSHOT",
+      "date": "2026-12-19",
+      "ledger": "docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json"
     }
   },
   {

@@ -24,17 +24,18 @@ class RepositorySnapshotObservationsTests(unittest.TestCase):
         self.assertEqual(by_repo['Rejean-McCormick/EncyKlopedia']['status'], 'local_git_marker_seen')
         self.assertEqual(by_repo['Rejean-McCormick/kOA-Digital-Ecosystem']['status'], 'local_git_marker_seen')
 
-    def test_only_two_explicit_offline_observations(self):
+    def test_dated_offline_observations_remain_separate(self):
         with_metadata = {r['github_repo'] for r in self.inventory if 'latest_snapshot_observation' in r}
-        self.assertEqual(with_metadata, {'Rejean-McCormick/EncyKlopedia', 'Rejean-McCormick/kOA-Digital-Ecosystem'})
-        self.assertEqual({r['repository'] for r in self.ledger['entries']}, with_metadata)
+        historical = {'Rejean-McCormick/EncyKlopedia', 'Rejean-McCormick/kOA-Digital-Ecosystem'}
+        self.assertEqual(with_metadata, historical | {'Rejean-McCormick/Klinik'})
+        self.assertEqual({r['repository'] for r in self.ledger['entries']}, historical)
         self.assertEqual((self.ledger['repository_count_before'], self.ledger['repository_count_after']), (55, 55))
         for row in self.inventory:
             o = row.get('latest_snapshot_observation')
             if not o:
                 continue
             self.assertEqual(o['status'], 'OBSERVED_SNAPSHOT')
-            self.assertEqual(o['date'], '2026-11-24')
+            self.assertEqual(o['date'], '2026-11-24' if row['github_repo'] in historical else '2026-12-19')
             self.assertTrue((ROOT / o['ledger']).is_file())
 
     def test_ledger_contains_digests_but_no_remote_claim(self):
@@ -51,7 +52,7 @@ class RepositorySnapshotObservationsTests(unittest.TestCase):
         expected = (ROOT / 'docs/inventory/repositories.md').read_text(encoding='utf-8')
         self.assertEqual(expected, render(ROOT))
         self.assertIn('55.', expected)
-        self.assertEqual(expected.split('## Additional registered repositories and wiki checkouts',1)[0].count('· [offline record]'), 2)
+        self.assertEqual(expected.split('## Additional registered repositories and wiki checkouts',1)[0].count('· [offline record]'), 3)
 
 
 if __name__ == '__main__':

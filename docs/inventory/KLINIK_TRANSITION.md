@@ -20,3 +20,24 @@ The separate `MediKristal-LevelUpDiag-` repository remains registered as a legac
 ## Consolidated local workspace — 2026-12-18
 
 The operator reports promotion of the 2.9.1 candidate into the existing Klinik checkout and archive of obsolete diagnostic copies. The active owner and wiki paths above are unchanged. The engineering boundary remains simulation only; no clinical admission. The independent diagnostic, Pathos compiler, medical read-model and semantic staging are registered as local capture identities, not fabricated GitHub repositories. Installation and live capture validate physical roots and refuse distinct Git scopes for local-only identities. See [Klinik local scope](klinik-local-scope.v1.json) for the working group, external Kristal and visualization dependencies, and index-only data locations. Historic MediKristal identities remain separate in the wider catalogue, outside the Klinik group. Raw data and old delivery copies are excluded from this snapshot scope. The canonical 55-owner architecture is unchanged; no remote update or qualification is inferred.
+
+## Repository and workspace alignment — 2026-12-19
+
+The 2026-12-18 local capture identities above are historical. GitHub now confirms the following three public repository identities; the reported checkout roots are taken from the supplied snapshot indexes, not a live local Git inspection.
+
+| Repository | Local checkout | Remote (HTTPS clone) |
+| --- | --- | --- |
+| Klinik (existing canonical owner) | `C:\mycode\Klinik\Klinik` | [Klinik.git](https://github.com/Rejean-McCormick/Klinik.git) |
+| Pathos (additional owner) | `C:\mycode\Klinik\Pathos` | [Pathos.git](https://github.com/Rejean-McCormick/Pathos.git) |
+| Klinik-Pathos-Diag (additional engineering verifier) | `C:\mycode\Klinik\Klinik-Pathos-Diag` | [Klinik-Pathos-Diag.git](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag.git) |
+
+| Documentation checkout | Local checkout | Wiki |
+| --- | --- | --- |
+| Klinik.wiki | `C:\mycode\Klinik\Klinik.wiki` | [Home](https://github.com/Rejean-McCormick/Klinik/wiki) |
+| Pathos.wiki | `C:\mycode\Klinik\Pathos.wiki` | [Expected Wiki URL](https://github.com/Rejean-McCormick/Pathos/wiki) |
+
+The Klinik Wiki Home page was visible; Pathos Wiki remote availability and both wiki Git origins/revisions remain unverified. Pathos and Klinik-Pathos-Diag repository metadata reported size zero at lookup; existence of a repository is not proof that the supplied code is committed there.
+
+Pathos consolidates the former compiler, staging and medical read-model source roots under one code repository. Its private data releases, source packages and reference data are under the workspace's `Data/` directory; the local Python runtime is under `Runtime/`. Neither directory is a code repository. The separate diagnostic repository replaces the former local-only diagnostic capture; its observed configuration targets Klinik and the reference/corpus integration, not a demonstrated independent Pathos qualification campaign. The four retired local capture IDs no longer count as code roots.
+
+See the [current local scope](klinik-local-scope.v1.json), [dated repository reconciliation](klinik-repository-reconciliation-2026-12-19.v1.json), and [generated inventory](repositories.md). The 55-role target baseline, independent owner contracts and historical evidence are unchanged. No data publication, GitSink enrollment, runtime integration upgrade or clinical use is authorized.

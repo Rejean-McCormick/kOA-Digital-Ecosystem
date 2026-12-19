@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -555,6 +555,62 @@
         "git_head": "UNKNOWN",
         "exact_revision_independently_verified": false
       }
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Klinik-LevelUpDiag",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Klinik-Pathos-Diag",
+      "documentary_targets": [
+        "Rejean-McCormick/Klinik-Pathos-Diag"
+      ],
+      "source": "Owner-declared relocation and observed source snapshots; docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json",
+      "code_authority": false,
+      "code_capture_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Klinik-Pathos-Compiler",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Pathos",
+      "documentary_targets": [
+        "Rejean-McCormick/Pathos"
+      ],
+      "source": "Owner-declared relocation and observed source snapshots; docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json",
+      "code_authority": false,
+      "code_capture_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Klinik-Pathos-Medical-02",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Pathos",
+      "documentary_targets": [
+        "Rejean-McCormick/Pathos"
+      ],
+      "source": "Owner-declared relocation and observed source snapshots; docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json",
+      "code_authority": false,
+      "code_capture_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Klinik-Pathos-Staging-01",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "Rejean-McCormick/Pathos",
+      "documentary_targets": [
+        "Rejean-McCormick/Pathos"
+      ],
+      "source": "Owner-declared relocation and observed source snapshots; docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json",
+      "code_authority": false,
+      "code_capture_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
     }
   ],
   "selection_policy": {

@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred.",
   "repositories": [
     {
@@ -619,6 +619,56 @@
           "exact_revision_independently_verified": false
         }
       }
+    },
+    {
+      "github_repo": "Rejean-McCormick/Pathos",
+      "github_url": "https://github.com/Rejean-McCormick/Pathos",
+      "github_repository_id": "1503444913",
+      "clone_url": "https://github.com/Rejean-McCormick/Pathos.git",
+      "local_root": "C:\\mycode\\Klinik\\Pathos",
+      "local_git_marker": "C:\\mycode\\Klinik\\Pathos\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-19",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "observed_version": "Unknown",
+      "role": "Medical knowledge source intake, deterministic alignment compiler, private semantic staging and read-only medical evidence model; distinct from Klinik patient state. No canonical admission or clinical qualification inferred.",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-19",
+        "ledger": "docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\Klinik\\Pathos.wiki",
+        "local_home": "C:\\mycode\\Klinik\\Pathos.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/Pathos/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Pathos.wiki.git",
+        "status": "snapshot_observed_remote_git_unverified",
+        "wiki_web_page_observation": "UNVERIFIED"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/Klinik-Pathos-Diag",
+      "github_url": "https://github.com/Rejean-McCormick/Klinik-Pathos-Diag",
+      "github_repository_id": "1503446733",
+      "clone_url": "https://github.com/Rejean-McCormick/Klinik-Pathos-Diag.git",
+      "local_root": "C:\\mycode\\Klinik\\Klinik-Pathos-Diag",
+      "local_git_marker": "C:\\mycode\\Klinik\\Klinik-Pathos-Diag\\.git",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-19",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "observed_version": "1.4.2",
+      "role": "Independent engineering diagnostics for Klinik and its Pathos/reference-data integration; current observed Klinik 2.9.1 profile, not a qualified standalone Pathos campaign or clinical certification.",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-19",
+        "ledger": "docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
     }
   ],
   "local_snapshot_repositories": [
@@ -860,94 +910,6 @@
         "git_top_level": null,
         "exact_revision_verified": false,
         "source_example": "securitydiag.py"
-      },
-      "publication_authority": false,
-      "qualification_authority": false
-    },
-    {
-      "id": "LocalSnapshot/Klinik-LevelUpDiag",
-      "name": "Klinik-LevelUpDiag",
-      "github_repo": null,
-      "github_url": null,
-      "local_root": "C:\\mycode\\Klinik\\LevelUpDiag-Klinik-Repo-2.9.1",
-      "scope": "UNKNOWN",
-      "status": "local_code_operator_observed",
-      "observed_version": "2.9.1",
-      "code_capture_authority": true,
-      "role": "Independent diagnostic profile",
-      "source_observation": {
-        "status": "USER_REPORTED_LOCAL_SOURCE_INDEX",
-        "date": "2026-12-18",
-        "ledger": "docs/inventory/klinik-local-scope.v1.json",
-        "indexed_files": 112,
-        "exact_revision_verified": false,
-        "git_scope": "Require no Git ancestor at installation and capture; identity not inferred"
-      },
-      "publication_authority": false,
-      "qualification_authority": false
-    },
-    {
-      "id": "LocalSnapshot/Klinik-Pathos-Compiler",
-      "name": "Klinik-Pathos-Compiler",
-      "github_repo": null,
-      "github_url": null,
-      "local_root": "C:\\mycode\\Klinik\\pathos_Compiler",
-      "scope": "UNKNOWN",
-      "status": "local_code_operator_observed",
-      "observed_version": "Unknown",
-      "code_capture_authority": true,
-      "role": "Pathos compiler",
-      "source_observation": {
-        "status": "USER_REPORTED_LOCAL_SOURCE_INDEX",
-        "date": "2026-12-18",
-        "ledger": "docs/inventory/klinik-local-scope.v1.json",
-        "indexed_files": 64,
-        "exact_revision_verified": false,
-        "git_scope": "Require no Git ancestor at installation and capture; identity not inferred"
-      },
-      "publication_authority": false,
-      "qualification_authority": false
-    },
-    {
-      "id": "LocalSnapshot/Klinik-Pathos-Medical-02",
-      "name": "Klinik-Pathos-Medical-02",
-      "github_repo": null,
-      "github_url": null,
-      "local_root": "C:\\mycode\\Klinik\\Pathos-Medical-02",
-      "scope": "UNKNOWN",
-      "status": "local_code_operator_observed",
-      "observed_version": "02",
-      "code_capture_authority": true,
-      "role": "Medical read-model code and manifests",
-      "source_observation": {
-        "status": "USER_REPORTED_LOCAL_SOURCE_INDEX",
-        "date": "2026-12-18",
-        "ledger": "docs/inventory/klinik-local-scope.v1.json",
-        "indexed_files": 8,
-        "exact_revision_verified": false,
-        "git_scope": "Require no Git ancestor at installation and capture; identity not inferred"
-      },
-      "publication_authority": false,
-      "qualification_authority": false
-    },
-    {
-      "id": "LocalSnapshot/Klinik-Pathos-Staging-01",
-      "name": "Klinik-Pathos-Staging-01",
-      "github_repo": null,
-      "github_url": null,
-      "local_root": "C:\\mycode\\Klinik\\Pathos-Staging-01",
-      "scope": "UNKNOWN",
-      "status": "local_code_operator_observed",
-      "observed_version": "01",
-      "code_capture_authority": true,
-      "role": "Semantic staging source and review material",
-      "source_observation": {
-        "status": "USER_REPORTED_LOCAL_SOURCE_INDEX",
-        "date": "2026-12-18",
-        "ledger": "docs/inventory/klinik-local-scope.v1.json",
-        "indexed_files": 89,
-        "exact_revision_verified": false,
-        "git_scope": "Require no Git ancestor at installation and capture; identity not inferred"
       },
       "publication_authority": false,
       "qualification_authority": false

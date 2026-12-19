@@ -174,10 +174,19 @@ for the operator-reported exact roots, origins and markers; public GitHub identi
 were checked separately. HEAD, deployed revision and qualification are unknown.
 The older capture ledgers remain unchanged.
 
-Current declared scope: 55 canonical + 26 additional Git identities + 3 companions
+Declared scope on 2026-12-18 before the Klinik local-only additions: 55 canonical + 26 additional Git identities + 3 companions
 + 11 explicit local code roots = 95 code roots. Actual availability requires a
 fresh installed audit. No GitSink execution or publication authorization follows.
 
 ## Klinik workspace — 2026-12-18
 
-The [Klinik local scope](klinik-local-scope.v1.json) reconciles the active application, four authorized local source roots, external Kristal and Konstellation dependencies and index-only data roots. The [transition note](KLINIK_TRANSITION.md) retains the canonical owner and wiki. The 55-owner baseline and dated previous inventory counts are unchanged; current authorized local capture count increases by four, subject to installed Git-boundary checks. No workspace parent or archive copy is a code root.
+The 2026-12-18 reconciliation recorded the active application, four then-authorized local source roots, external Kristal and Konstellation dependencies and index-only data roots. The [transition note](KLINIK_TRANSITION.md) retains the canonical owner and wiki. The 55-owner baseline and dated previous inventory counts were unchanged; that reconciliation added four then-authorized local capture roots, subject to installed Git-boundary checks. The next section supersedes these four capture identities. No workspace parent or archive copy is a code root.
+
+
+## Klinik and Pathos repository alignment — 2026-12-19
+
+[Klinik](https://github.com/Rejean-McCormick/Klinik) remains the canonical medical application. [Pathos](https://github.com/Rejean-McCormick/Pathos) and [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag) are verified additional GitHub identities. Their reported local roots and the two wiki checkouts are registered in the existing inventories. The four former local-only capture IDs have been superseded by the two new Git identities; the medical data and runtime are not Git repositories.
+
+Current declared scope: **55 canonical + 28 additional Git identities + 3 companions + 11 explicit local-only code roots = 97 code roots**. Availability, local origin and exact revision still require an installed audit. No target-role expansion, GitSink enrollment or publication of product code or data follows.
+
+[Current Klinik group](klinik-local-scope.v1.json) · [Repository transition](KLINIK_TRANSITION.md) · [Dated evidence](klinik-repository-reconciliation-2026-12-19.v1.json).

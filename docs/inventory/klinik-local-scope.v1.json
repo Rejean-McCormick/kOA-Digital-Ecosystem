@@ -1,16 +1,14 @@
 {
   "format": "koa.klinik.local-scope.v1",
-  "as_of": "2026-12-18",
-  "evidence_status": "USER_REPORTED",
+  "as_of": "2026-12-19",
+  "evidence_status": "USER_REPORTED / OBSERVED_SNAPSHOT / GITHUB_IDENTITY_VERIFIED",
   "group": {
     "label": "Klinik",
     "id": "koa:explorer:custom:92e1d4bbc32647d98c5ba96e247af04a",
     "repositories": [
       "Rejean-McCormick/Klinik",
-      "LocalSnapshot/Klinik-LevelUpDiag",
-      "LocalSnapshot/Klinik-Pathos-Compiler",
-      "LocalSnapshot/Klinik-Pathos-Medical-02",
-      "LocalSnapshot/Klinik-Pathos-Staging-01",
+      "Rejean-McCormick/Pathos",
+      "Rejean-McCormick/Klinik-Pathos-Diag",
       "Rejean-McCormick/Kristal-Framework",
       "Rejean-McCormick/Kristal-Authoring-Kit",
       "Rejean-McCormick/Kristal-Integration-Pack",
@@ -20,28 +18,27 @@
   "data_inventory": [
     {
       "id": "ReferenceData",
-      "local_root": "C:\\mycode\\Klinik\\Consolidation-2.9\\ReferenceData",
-      "required": true
+      "local_root": "C:\\mycode\\Klinik\\Data\\ReferenceData",
+      "required": true,
+      "code_capture_authority": false
     },
     {
       "id": "Sources",
-      "local_root": "C:\\mycode\\Klinik\\Sources",
-      "required": true
+      "local_root": "C:\\mycode\\Klinik\\Data\\Sources",
+      "required": true,
+      "code_capture_authority": false
     },
     {
       "id": "Pathos-Medical-02",
-      "local_root": "C:\\mycode\\Klinik\\Pathos-Medical-02",
-      "required": true
+      "local_root": "C:\\mycode\\Klinik\\Data\\Pathos-Medical-02",
+      "required": true,
+      "code_capture_authority": false
     },
     {
       "id": "Pathos-Staging-01",
-      "local_root": "C:\\mycode\\Klinik\\Pathos-Staging-01",
-      "required": true
-    },
-    {
-      "id": "KristalPathos",
-      "local_root": "C:\\mycode\\Klinik\\KristalPathos",
-      "required": false
+      "local_root": "C:\\mycode\\Klinik\\Data\\Pathos-Staging-01",
+      "required": true,
+      "code_capture_authority": false
     }
   ],
   "reference_receipts": [
@@ -59,14 +56,22 @@
     "Archives and historic MediKristal checkouts",
     "Runtime and virtual environments",
     "raw source corpora and databases in data inventories",
-    "directory junctions"
+    "directory junctions",
+    "Retired LocalSnapshot/Klinik-* capture identities; code is now represented by the Pathos and Klinik-Pathos-Diag repository roots",
+    "Empty KristalPathos directory (operator reported removed)"
   ],
   "source_index": {
     "name": "Klinik_Index_Code_snapshot(2).txt",
     "sha256": "9342f22e0a4f3778186526410d40bd8322273428db1bb926e68539e8b8dc9316",
     "source_root": "C:\\mycode\\Klinik",
-    "limitations": "Index only; installed roots and Git boundaries must be checked."
+    "limitations": "Historical 2026-12-18 index only; superseded for current roots by the supplied snapshots and operator relocation transcript. Git boundaries must still be checked."
   },
   "publication_authority": false,
-  "qualification_authority": false
+  "qualification_authority": false,
+  "runtime": {
+    "local_root": "C:\\mycode\\Klinik\\Runtime",
+    "required": true,
+    "code_capture_authority": false
+  },
+  "current_repository_observation": "docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json"
 }

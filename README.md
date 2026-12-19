@@ -218,3 +218,8 @@ See the [C0 coordination supplement](docs/2-Technical-Reference/40-integration/k
 
 ## Kristal hosting coordination (2026-12-18)
 See the [dated private-hosting federation coordination note](docs/integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md) for owner responsibilities and bounded installation evidence. The restricted Manager registry is not a C0 or public catalogue; Framework contracts, public projections and existing publication gates are unchanged.
+
+
+## Klinik and Pathos repository alignment (2026-12-19)
+
+The medical-domain workspace now declares three distinct source repositories: [Klinik](https://github.com/Rejean-McCormick/Klinik), [Pathos](https://github.com/Rejean-McCormick/Pathos), and [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag). The two newly registered Git identities replace four former local-only capture roots. See [current repository paths and wiki addresses](docs/inventory/KLINIK_TRANSITION.md) and the [dated reconciliation](docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json). The 55-role architecture baseline is unchanged; the inventory records identity and paths rather than deployment, semantic admission or clinical qualification.
