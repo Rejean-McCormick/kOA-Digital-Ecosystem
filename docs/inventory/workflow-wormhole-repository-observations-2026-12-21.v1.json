@@ -1,0 +1,240 @@
+{
+  "format": "koa.workflow-wormhole-repository-observations.v1",
+  "as_of": "2026-12-21",
+  "classification": "OBSERVED_SNAPSHOT",
+  "canonical_baseline_count": 55,
+  "scope_note": "Register two additional owner identities and their associated independent Wiki checkout roots. GitHub metadata and public Wiki addresses were separately verified on 2026-12-21; the supplied Windows roots are offline index evidence, not local Git origin or HEAD checks.",
+  "observations": [
+    {
+      "identity": "Rejean-McCormick/kOA-Workflow",
+      "classification": "OBSERVED_SNAPSHOT",
+      "observed_version": "1.2.1",
+      "repository_snapshot": {
+        "archive": "kOA-Workflow_Code_snapshot.zip",
+        "archive_sha256": "6b7dfa1fbbf94bebd62b8dbe347626e100fc37cc1accdb839d79581ec8da1db2",
+        "index": "kOA-Workflow_Index_Code_snapshot.txt",
+        "index_sha256": "bdc2dc53e412433529a5c2fe86fb36b22c2d0361a66343583ffdab2b9949f4a4",
+        "declared_source_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Workflow",
+        "generated_at": "2026-12-21T16:02:44.609915",
+        "file_count": 198,
+        "total_bytes": 3323018,
+        "source_files": [
+          {
+            "path": "README.md",
+            "sha256": "ab33fcd7e491470078a69a6c09c0562beded0a819a53de9a195a35a8bc9317d5",
+            "git_blob_sha": "9cf00c85386bf2cf9143dccd5881604a0953a550"
+          },
+          {
+            "path": "package.json",
+            "sha256": "2394cf67d8daa05f07b4d6446acba2d4bf013fd29fb7e0e5bc2f23b62fc32a22",
+            "git_blob_sha": "40e0226290a52399c6b03a896ffe6e0502d9549a"
+          },
+          {
+            "path": "src/engine.js",
+            "sha256": "8487d791f3b46131fe5c14c9ca81f5ef2d58dbbbebdc65060e53086a4c5d24b5",
+            "git_blob_sha": "f8e29c60a973e7a7e556bc6dd5072add7bc3f76f"
+          },
+          {
+            "path": "data/roles/W031.json",
+            "sha256": "1ff1e6398cd7fbcdf0cd561bbb3f0270f3251a68b924ab4a75478f26736b760f",
+            "git_blob_sha": "f8f532f1e7e81d709e695628c6de783f14e34be5"
+          },
+          {
+            "path": "kOA-Workflow-Studio.html",
+            "sha256": "dbcd962869ec2529524b84d11feb923c0bbc68cde3b6cd6e35350df07ebc896d",
+            "git_blob_sha": "7bde3d4879166012f3d552a3317689f1485ff7ab"
+          }
+        ],
+        "local_git_origin": "UNKNOWN",
+        "local_git_head": "UNKNOWN"
+      },
+      "wiki_snapshot": {
+        "archive": "kOA-Workflow.wiki_Code_snapshot.zip",
+        "archive_sha256": "747fcfd1e7d70f1d131a5431ffa6083c8f31087151165114ac0fee2aa712c1b9",
+        "index": "kOA-Workflow.wiki_Index_Code_snapshot.txt",
+        "index_sha256": "011c5191e4414115ae808aae98a5f7739e47c74a44037d12665177b552445f48",
+        "declared_source_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Workflow.wiki",
+        "generated_at": "2026-12-21T16:02:44.757274",
+        "file_count": 17,
+        "total_bytes": 66771,
+        "source_files": [
+          {
+            "path": "Home.md",
+            "sha256": "0b619ef0bf170a379b5d29308d22f2448cd94a5bb524c833c453a088f76a9424",
+            "git_blob_sha": "b518868be602d395b68c3444bfd98fd98d40c76e"
+          },
+          {
+            "path": "_Sidebar.md",
+            "sha256": "1740849ef702577c9983992d6ab4cc56f8ac8a3dc999e2b33a3f3be0cecab492",
+            "git_blob_sha": "41069b15b0e8912fc8cd46322164875fe2fd04b0"
+          }
+        ],
+        "local_git_origin": "UNKNOWN",
+        "local_git_head": "UNKNOWN"
+      },
+      "github_metadata_observation": {
+        "repository_id": "1505716525",
+        "github_url": "https://github.com/Rejean-McCormick/kOA-Workflow",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-Workflow.git",
+        "visibility": "public",
+        "default_branch": "main",
+        "observed_branch_head": "831d721e632e7dc14f53ec08a3bf08c197d00152",
+        "observed_version": "1.1.0",
+        "observed_on": "2026-12-21",
+        "version_source": "package.json",
+        "file_comparisons": [
+          {
+            "path": "README.md",
+            "remote_blob_sha": "8e9e7dc4c67d0fc19e252025eaae7a949ef616b2",
+            "snapshot_blob_sha": "9cf00c85386bf2cf9143dccd5881604a0953a550",
+            "byte_match": false
+          },
+          {
+            "path": "package.json",
+            "remote_blob_sha": "d021944511c10477e6083448713a6e39e50741c7",
+            "snapshot_blob_sha": "40e0226290a52399c6b03a896ffe6e0502d9549a",
+            "byte_match": false
+          }
+        ]
+      },
+      "github_wiki_observation": {
+        "github_url": "https://github.com/Rejean-McCormick/kOA-Workflow/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-Workflow.wiki.git",
+        "home_page_observed": true,
+        "clone_url_displayed_by_github": true,
+        "observed_on": "2026-12-21",
+        "git_remote_revision_verified": false
+      },
+      "local_git_origin_independently_verified": false,
+      "remote_content_match_verified": false,
+      "tests_executed": "NOT_RUN",
+      "qualification": "NOT_EVALUATED",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "identity": "Rejean-McCormick/kOA-Wormhole",
+      "classification": "OBSERVED_SNAPSHOT",
+      "observed_version": "v2",
+      "repository_snapshot": {
+        "archive": "kOA-Wormhole_Code_snapshot.zip",
+        "archive_sha256": "b6e5675915d8fb4c919ab87b87aafc43e57d3fdfdded8fa2ea381142a790ecf1",
+        "index": "kOA-Wormhole_Index_Code_snapshot.txt",
+        "index_sha256": "eb318822cfe5a710b1306b8e3da384e1e929f95103a4a7e6d416a3b8ee7c3af4",
+        "declared_source_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Wormhole",
+        "generated_at": "2026-12-21T16:02:44.904691",
+        "file_count": 146,
+        "total_bytes": 5741720,
+        "source_files": [
+          {
+            "path": "README.md",
+            "sha256": "7a604890828ab89ea5bdd8e917846bef7e60e8a204588578c989d4fac4c704b7",
+            "git_blob_sha": "ff3c9cd0f690b1a1a1e52bdf0d4558c121665620"
+          },
+          {
+            "path": "SOURCES.md",
+            "sha256": "f3cd1fc7863484000709be33dc441fce07874eaab9fa66b629dd176c3e3d9417",
+            "git_blob_sha": "0b57a60b5faf3fff63d3418ec17a7ee6dcae38e3"
+          },
+          {
+            "path": "ui/routes.js",
+            "sha256": "9a627f2dd7e361266d91509764a8c4eaaa2095c019c40e449623854568ba2bdf",
+            "git_blob_sha": "b4036676d64d3d89ac781a4744e25e9e99a03fe8"
+          },
+          {
+            "path": "studio/kOA-Workflow-Studio.html",
+            "sha256": "910b4acd83410845c3ea11e531039dce635dbbaec8cfd733beed030c7fbd1ece",
+            "git_blob_sha": "6b6a9359f1972da98e302a25031fd0caf358e1ad"
+          },
+          {
+            "path": "kOA-Wormhole-v2.html",
+            "sha256": "ccddcc66834b54bad7c86a4ab549eb8453aa38bec4cb1fd6975c98fe6019af26",
+            "git_blob_sha": "b3682de9fc871a0337c1e737b63371b35e654b1b"
+          }
+        ],
+        "local_git_origin": "UNKNOWN",
+        "local_git_head": "UNKNOWN"
+      },
+      "wiki_snapshot": {
+        "archive": "kOA-Wormhole.wiki_Code_snapshot.zip",
+        "archive_sha256": "9e056a724ec294d67e35d3204255a9107288a844a7d59a8cf0a5f95a17bc7c3a",
+        "index": "kOA-Wormhole.wiki_Index_Code_snapshot.txt",
+        "index_sha256": "2bd1bb17fd734ceccb0452129dba0a6bb47c49902d4014d7e0018a3c9d2fba4f",
+        "declared_source_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Wormhole.wiki",
+        "generated_at": "2026-12-21T16:02:45.034519",
+        "file_count": 15,
+        "total_bytes": 51755,
+        "source_files": [
+          {
+            "path": "Home.md",
+            "sha256": "1c5669904f58a4232d7de2cf92bb2e1a6deac6bc04d93383ba38816f158d29fe",
+            "git_blob_sha": "09dbeb183ebc554be20b1557df79e1e4ce46ea03"
+          },
+          {
+            "path": "_Sidebar.md",
+            "sha256": "2fd062234f695b1f1d3b36682b78a4ba990ac862bd281c7f905a166bbec265e9",
+            "git_blob_sha": "a24dd61fdf8678518314d10b20016a93d3cb0db1"
+          }
+        ],
+        "local_git_origin": "UNKNOWN",
+        "local_git_head": "UNKNOWN"
+      },
+      "github_metadata_observation": {
+        "repository_id": "1505905013",
+        "github_url": "https://github.com/Rejean-McCormick/kOA-Wormhole",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-Wormhole.git",
+        "visibility": "public",
+        "default_branch": "main",
+        "observed_branch_head": "88f1c2ed1e4518d902b4b86270d3ca73993ddf26",
+        "observed_version": "v2",
+        "observed_on": "2026-12-21",
+        "version_source": "README.md",
+        "file_comparisons": [
+          {
+            "path": "README.md",
+            "remote_blob_sha": "ff3c9cd0f690b1a1a1e52bdf0d4558c121665620",
+            "snapshot_blob_sha": "ff3c9cd0f690b1a1a1e52bdf0d4558c121665620",
+            "byte_match": true
+          },
+          {
+            "path": "SOURCES.md",
+            "remote_blob_sha": "0b57a60b5faf3fff63d3418ec17a7ee6dcae38e3",
+            "snapshot_blob_sha": "0b57a60b5faf3fff63d3418ec17a7ee6dcae38e3",
+            "byte_match": true
+          }
+        ]
+      },
+      "github_wiki_observation": {
+        "github_url": "https://github.com/Rejean-McCormick/kOA-Wormhole/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-Wormhole.wiki.git",
+        "home_page_observed": true,
+        "clone_url_displayed_by_github": true,
+        "observed_on": "2026-12-21",
+        "git_remote_revision_verified": false
+      },
+      "local_git_origin_independently_verified": false,
+      "remote_content_match_verified": false,
+      "tests_executed": "NOT_RUN",
+      "qualification": "NOT_EVALUATED",
+      "publication_authority": false,
+      "qualification_authority": false
+    }
+  ],
+  "relationship_note": "Wormhole v2 includes a pinned Workflow Studio 1.1.0 artifact and suggested destination mappings. The Workflow code snapshot is 1.2.1 while the observed GitHub main package is 1.1.0. Do not infer synchronization, owner route binding, identity enforcement, integration qualification or active deployment.",
+  "previous_scope": {
+    "canonical": 55,
+    "additional": 28,
+    "companions": 3,
+    "local_only": 11,
+    "declared_code_roots": 97
+  },
+  "current_scope": {
+    "canonical": 55,
+    "additional": 30,
+    "companions": 3,
+    "local_only": 11,
+    "declared_code_roots": 99
+  },
+  "publication_authority": false,
+  "qualification_authority": false
+}

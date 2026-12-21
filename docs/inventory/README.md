@@ -187,6 +187,24 @@ The 2026-12-18 reconciliation recorded the active application, four then-authori
 
 [Klinik](https://github.com/Rejean-McCormick/Klinik) remains the canonical medical application. [Pathos](https://github.com/Rejean-McCormick/Pathos) and [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag) are verified additional GitHub identities. Their reported local roots and the two wiki checkouts are registered in the existing inventories. The four former local-only capture IDs have been superseded by the two new Git identities; the medical data and runtime are not Git repositories.
 
-Current declared scope: **55 canonical + 28 additional Git identities + 3 companions + 11 explicit local-only code roots = 97 code roots**. Availability, local origin and exact revision still require an installed audit. No target-role expansion, GitSink enrollment or publication of product code or data follows.
+Declared scope on 2026-12-19: **55 canonical + 28 additional Git identities + 3 companions + 11 explicit local-only code roots = 97 code roots**. Availability, local origin and exact revision still require an installed audit. No target-role expansion, GitSink enrollment or publication of product code or data follows.
 
 [Current Klinik group](klinik-local-scope.v1.json) · [Repository transition](KLINIK_TRANSITION.md) · [Dated evidence](klinik-repository-reconciliation-2026-12-19.v1.json).
+
+
+## kOA Workflow and kOA Wormhole — 2026-12-21
+
+Both public GitHub repository identities, their default branches and their independent Wiki home pages and displayed clone URLs were checked on 2026-12-21. The four Windows checkout roots come from the corresponding supplied SmartDump indices.
+
+| Repository | Snapshot-derived local checkout root | Associated Wiki checkout root |
+|---|---|---|
+| [kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) | `C:\mycode\kOA_Digital_Ecosystem\kOA-Workflow` | [Wiki](https://github.com/Rejean-McCormick/kOA-Workflow/wiki) · `C:\mycode\kOA_Digital_Ecosystem\kOA-Workflow.wiki` |
+| [kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) | `C:\mycode\kOA_Digital_Ecosystem\kOA-Wormhole` | [Wiki](https://github.com/Rejean-McCormick/kOA-Wormhole/wiki) · `C:\mycode\kOA_Digital_Ecosystem\kOA-Wormhole.wiki` |
+
+**Workflow** owns a design/training simulator and Codex for role handoffs, dependencies and interruptions; it does not authorize live work. The supplied source reports 1.2.1, while the [observed GitHub main package](https://github.com/Rejean-McCormick/kOA-Workflow/blob/831d721e632e7dc14f53ec08a3bf08c197d00152/package.json) reports 1.1.0.
+
+**Wormhole v2** is an offline navigation and role-visibility prototype for search, destination selection and context return. Its [pinned source ledger](https://github.com/Rejean-McCormick/kOA-Wormhole/blob/88f1c2ed1e4518d902b4b86270d3ca73993ddf26/SOURCES.md) and supplied README describe a Workflow Studio 1.1.0 embedded artifact, candidate mappings and owner-controlled access. Discovery is not admission, authorization, or deployment; product owners retain route and operation authority.
+
+Both identities are additional, not new canonical architecture roles. Wiki clones are associated documentary checkouts, not independent code identities. Local Git origins, exact local HEADs, Wiki Git revisions and full snapshot-to-remote equivalence remain unverified. See [dated repository and snapshot evidence](workflow-wormhole-repository-observations-2026-12-21.v1.json). No owner product code was published or integration qualified by this registration.
+
+**Current declared scope:** 55 canonical + 30 additional Git identities + 3 companions + 11 explicit local-only code roots = **99 code roots**, subject to local audit.

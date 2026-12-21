@@ -1,6 +1,6 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred.",
   "repositories": [
     {
@@ -669,6 +669,66 @@
       },
       "publication_authority": false,
       "qualification_authority": false
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Workflow",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-Workflow",
+      "github_repository_id": "1505716525",
+      "clone_url": "https://github.com/Rejean-McCormick/kOA-Workflow.git",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Workflow",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-21",
+      "github_default_branch": "main",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "observed_version": "1.2.1",
+      "role": "Design and training tool: Workflow Codex and offline Workflow Studio simulate handoffs, dependencies, evidence and interruption recovery across roles and applications. Not a runtime workflow authority.",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-21",
+        "ledger": "docs/inventory/workflow-wormhole-repository-observations-2026-12-21.v1.json"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Workflow.wiki",
+        "local_home": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Workflow.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/kOA-Workflow/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-Workflow.wiki.git",
+        "status": "snapshot_observed_remote_git_unverified",
+        "wiki_web_page_observation": "VERIFIED_PUBLIC",
+        "github_wiki_url_verified_on": "2026-12-21"
+      }
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Wormhole",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-Wormhole",
+      "github_repository_id": "1505905013",
+      "clone_url": "https://github.com/Rejean-McCormick/kOA-Wormhole.git",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Wormhole",
+      "scope": "PUBLIC",
+      "status": "github_verified_local_origin_unverified",
+      "github_identity_verified_on": "2026-12-21",
+      "github_default_branch": "main",
+      "remote_lookup_status": "VERIFIED_PUBLIC",
+      "observed_version": "v2",
+      "role": "Bilingual offline navigation prototype: searches candidate destinations, previews worlds and courses, rehearses role visibility and returns to a prior context; embeds a pinned Workflow Studio 1.1.0 demo. Product-owned route resolution and authorization remain mandatory.",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-21",
+        "ledger": "docs/inventory/workflow-wormhole-repository-observations-2026-12-21.v1.json"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "wiki": {
+        "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Wormhole.wiki",
+        "local_home": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Wormhole.wiki\\Home.md",
+        "github_url": "https://github.com/Rejean-McCormick/kOA-Wormhole/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/kOA-Wormhole.wiki.git",
+        "status": "snapshot_observed_remote_git_unverified",
+        "wiki_web_page_observation": "VERIFIED_PUBLIC",
+        "github_wiki_url_verified_on": "2026-12-21"
+      }
     }
   ],
   "local_snapshot_repositories": [

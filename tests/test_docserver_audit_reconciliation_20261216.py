@@ -11,9 +11,9 @@ class CatalogueAuditTest(unittest.TestCase):
         additional=read('additional-repositories.v1.json')['repositories']
         companion=read('companion-tools.v1.json')['repositories']
         rows=canonical+additional+companion
-        self.assertEqual((len(canonical),len(additional),len(companion)),(55,28,3))
-        self.assertEqual(len({r['github_repo'].casefold() for r in rows}),86)
-        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),86)
+        self.assertEqual((len(canonical),len(additional),len(companion)),(55,30,3))
+        self.assertEqual(len({r['github_repo'].casefold() for r in rows}),88)
+        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),88)
         by={r['github_repo']:r for r in additional}
         uckk=by['Rejean-McCormick/UCKK']
         self.assertEqual(uckk['verified_remote_aliases'],['Rejean-McCormick/UCKK-Moodle'])
