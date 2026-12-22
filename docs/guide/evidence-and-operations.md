@@ -8,7 +8,7 @@
 |---|---|---|
 | [kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server) | What local documentation, related wiki and exact source can I inspect? | A catalogue or archive does not qualify its content, establish Git HEAD, or authorize code capture |
 | [kOADiag](https://github.com/Rejean-McCormick/kOADiag) | Which owner boundary, declared service or contract requires investigation; what native evidence exists? | Cannot replace owner examiners, certify a product, activate an integration, or publish |
-| [GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) | What static/local code observations and independent remote metadata are recorded, and what approved aggregate may be shown? | Local imports and GitHub observations are not proof of product qualification or permission to disclose private evidence |
+| [GitHub Audit](https://github.com/Rejean-McCormick/kOA-Audit) | What static/local code observations and independent remote metadata are recorded, and what approved aggregate may be shown? | Local imports and GitHub observations are not proof of product qualification or permission to disclose private evidence |
 
 The [public audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/) is a read-oriented publication surface separate from private campaign data. The Doc Server 1.4.5 captured README describes distinct validated code/documentary scopes; the kOADiag 6.0.3 README stabilizes A19.2 and suspends A20; Audit 0.22.0 describes redacted import of completed campaigns without executing tests. These are documentary owner observations, not C0 test results.
 

@@ -1,6 +1,6 @@
 # kOA GitHub Audit — companion observation and public dashboard
 
-**[Open the public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** · [Owner repository](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) · [Weekly observation workflow](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/actions/workflows/observe.yml)
+**[Open the public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** · [Owner repository](https://github.com/Rejean-McCormick/kOA-Audit) · [Weekly observation workflow](https://github.com/Rejean-McCormick/kOA-Audit/actions/workflows/observe.yml)
 
 ## Role and ownership
 
@@ -24,9 +24,9 @@ Remote observation is scheduled every Monday at 08:27 UTC (`27 8 * * 1`), with m
 | Observation | Evidence and limits |
 |---|---|
 | Local scan and aggregate synchronization | Operator-reported Windows execution; local origin and exact checked-out revision not independently inspected. |
-| Public Pages deployment | [Successful run 46097058483](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/actions/runs/46097058483); deployment confirmed separately from local scanning. |
-| Permanent CLI and UI regression correction | [Merged PR #6](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/pull/6); audit owner commit [`ab2e61d`](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/commit/ab2e61d11c037cd9080d84590cf0a5dac8e5a344). Public Windows suite: 155 tests passed, 47 private-evidence tests skipped. No claim of a complete private-evidence suite. |
-| Remote observation | [Successful run #5 / 46146239397](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/actions/runs/46146239397), at audit owner commit `ab2e61d11c037cd9080d84590cf0a5dac8e5a344`; duration 1 min 04 s; artifact produced. |
+| Public Pages deployment | [Successful run 46097058483](https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/46097058483); deployment confirmed separately from local scanning. |
+| Permanent CLI and UI regression correction | [Merged PR #6](https://github.com/Rejean-McCormick/kOA-Audit/pull/6); audit owner commit [`ab2e61d`](https://github.com/Rejean-McCormick/kOA-Audit/commit/ab2e61d11c037cd9080d84590cf0a5dac8e5a344). Public Windows suite: 155 tests passed, 47 private-evidence tests skipped. No claim of a complete private-evidence suite. |
+| Remote observation | [Successful run #5 / 46146239397](https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/46146239397), at audit owner commit `ab2e61d11c037cd9080d84590cf0a5dac8e5a344`; duration 1 min 04 s; artifact produced. |
 | Metadata coverage | 55 in observed scope, 55 observed, 0 without metadata. The scope includes public-owner discovery and is not proof of exact identity equivalence with the 55-entry C0 inventory. |
 | Security coverage | CodeQL, Dependabot alerts, code scanning alerts and secret scanning alerts: unknown for all 55 repositories. Observed lower bound zero is not a verified zero-alert count. |
 | Maintenance | Nonblocking Node.js 20 action deprecation warning in run #5; modernization remains owner maintenance. Windows scheduled local scans were not configured by this evidence. |

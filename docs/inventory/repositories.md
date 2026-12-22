@@ -163,7 +163,7 @@ Descriptive local checkout metadata only; a Wiki clone is not an independent rep
 | `Rejean-McCormick/Iconik.wiki` | `C:\mycode\Iconik\Iconik.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Inkuisite.wiki` | `C:\mycode\Ekole\Inkuisite.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Karacter.wiki` | `C:\mycode\Ekole\Karacter.wiki` | `local_git_marker_seen` |
-| `Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit.wiki` | `C:\mycode\kOA-Digital-Ecosystem-GitHub-Audit\kOA-Digital-Ecosystem-GitHub-Audit.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/kOA-Audit.wiki` | `C:\mycode\kOA_Digital_Ecosystem\kOA-Audit\kOA-Audit.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/kOA-Linux_Koali.wiki` | `C:\mycode\kOA-Linux\koa-linux-wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/kOA_Digital_Ecosystem.wiki` | `C:\mycode\kOA_Digital_Ecosystem\kOA_Digital_Ecosystem.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Kolor.wiki` | `C:\mycode\Ekole\Kolor.wiki` | `local_git_marker_seen` |

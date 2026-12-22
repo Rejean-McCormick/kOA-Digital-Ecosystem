@@ -1537,9 +1537,9 @@
       "local_git_marker": "C:\\mycode\\Interaction-Kernel\\Daat.wiki\\.git"
     },
     {
-      "github_repo": "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit.wiki",
-      "github_url": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit.wiki",
-      "local_root": "C:\\mycode\\kOA-Digital-Ecosystem-GitHub-Audit\\kOA-Digital-Ecosystem-GitHub-Audit.wiki",
+      "github_repo": "Rejean-McCormick/kOA-Audit.wiki",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-Audit.wiki",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Audit\\kOA-Audit.wiki",
       "scope": "UNKNOWN",
       "status": "local_git_marker_seen",
       "evidence": "Exact local Git checkout and origin checked by installer; no GitHub/network verification.",
@@ -1547,7 +1547,7 @@
       "publication_authority": false,
       "qualification_authority": false,
       "code_capture_authority": false,
-      "local_git_marker": "C:\\mycode\\kOA-Digital-Ecosystem-GitHub-Audit\\kOA-Digital-Ecosystem-GitHub-Audit.wiki\\.git"
+      "local_git_marker": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Audit\\kOA-Audit.wiki\\.git"
     },
     {
       "github_repo": "Rejean-McCormick/kOA-Linux_Koali.wiki",

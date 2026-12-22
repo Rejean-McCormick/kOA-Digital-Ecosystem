@@ -39,14 +39,14 @@
       "writes": "Its own diagnostic reports and opt-in private audit exports; explicitly authorized isolated E2E tests may change test data"
     },
     {
-      "name": "kOA-Digital-Ecosystem-GitHub-Audit",
-      "github_repo": "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
-      "github_url": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
+      "name": "kOA-Audit",
+      "github_repo": "Rejean-McCormick/kOA-Audit",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-Audit",
       "public_dashboard_url": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/",
-      "local_root": "C:\\mycode\\kOA-Digital-Ecosystem-GitHub-Audit\\kOA-D-E-GitHub-Audit",
-      "identity_status": "github_repository_verified_local_working_root_reported_origin_unverified",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Audit\\kOA-Audit",
+      "identity_status": "github_repository_verified_local_origin_checked_by_migration",
       "evidence": "2026-11-28: operator-reported Windows scan and aggregate sync; Pages deployment run 46097058483 verified; correction PR #6 merged; remote observation run 46146239397 succeeded at ab2e61d11c037cd9080d84590cf0a5dac8e5a344; 55/55 metadata observations, security coverage unknown for all 55.",
-      "role": "Local static repository audit, read-only remote GitHub observation, independent aggregate dashboard and dated graph publication",
+      "role": "Private audit orchestration, local and remote read-only observations, evidence and aggregate export",
       "authority": "Observation only; no product certification, owner release authority, canonical state mutation or automatic evidence promotion",
       "reads": [
         "C0 repository inventory and pinned graph registries",
@@ -66,6 +66,21 @@
         "security_coverage": "UNKNOWN",
         "artifact_retention_days": 14
       }
+    },
+    {
+      "name": "kOA-Graph",
+      "github_repo": "Rejean-McCormick/kOA-Graph",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-Graph",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Graph",
+      "identity_status": "github_repository_verified_local_origin_checked_by_migration",
+      "role": "Public read-only architecture, documentation graph and approved aggregate projection",
+      "authority": "Derived observation only; no canonical inventory, certification or private evidence authority",
+      "reads": [
+        "C0 public registries",
+        "reviewed public snapshots"
+      ],
+      "writes": "Public projection candidates only",
+      "reference": "docs/inventory/GRAPH_REGISTRY.md"
     }
   ],
   "related_hinges": [

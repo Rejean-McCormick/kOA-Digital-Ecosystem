@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit"
+REPO = "Rejean-McCormick/kOA-Audit"
 PUBLIC = "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/"
 
 class GitHubAuditReferenceTests(unittest.TestCase):

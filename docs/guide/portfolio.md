@@ -111,7 +111,7 @@ These rows are outside the 55-role architecture baseline. An external namespace 
 
 | Repository | Declared role |
 |---|---|
-| [Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit) | Local static repository audit, read-only remote GitHub observation, independent aggregate dashboard and dated graph publication |
+| [Rejean-McCormick/kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) | Local static repository audit, read-only remote GitHub observation, independent aggregate dashboard and dated graph publication |
 | [Rejean-McCormick/kOA-Doc-Server](https://github.com/Rejean-McCormick/kOA-Doc-Server) | Local documentation browser, AI documentation viewer, wiki reader, RepoSurveyor launcher and provenance-aware ZIP exporter |
 | [Rejean-McCormick/kOADiag](https://github.com/Rejean-McCormick/kOADiag) | Cross-repository static boundaries, API and event observations, C0 port probes, IK contract checks, provenance-scoped E2E evidence and optional isolated test-only validation |
 
