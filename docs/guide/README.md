@@ -35,10 +35,11 @@ flowchart LR
 
 Arrows express *possible owner-governed flows*, not active connectors, deployment or transfer of authority. Consult the [26 target interfaces](../target/BOUNDARIES.md) and the exact bilateral owner contracts before implementation. Daat is the external interoperability boundary; as declared on 12 December 2026 it has no active connection.
 
-## The three distinct perimeters
+## Distinct inventory and evidence perimeters
 
 - **Target architecture:** 55 repository roles, 24 functional chains and 26 target interfaces. The [formal portfolio](../target/PORTFOLIO.md) and [chain coverage](../target/functional-chains/05-repository-coverage.md) retain this normative *design* scope.
 - **Declared discovery inventory:** on 21 December, 55 canonical + 30 additional Git identities + 3 companions + 11 local-only code roots = 99 roots. Additional registration includes selected external reference projects; it does not add architecture roles. Wiki clones are associated documentary sources.
+- **GitHub identity observation:** 115 public repositories observed in the owner namespace (112 not archived, 3 archived). Existing registers cover them all; 11 additional remote-only observations and supplemental documentary identities do not increase the 99 declared code roots. [Dated reconciliation](../inventory/github-owner-reconciliation-2026-12-21.v1.json).
 - **Observed documentary export:** 98 selected catalogue projects, 39 wikis and 7,657 manifest-listed files, not all code checkouts. The export is PARTIAL; its exact coverage and limits are in the [dated evidence view](current-landscape.md).
 
 ## Three rules for humans and AI assistants

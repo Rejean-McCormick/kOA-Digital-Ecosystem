@@ -24,6 +24,10 @@ The [dated source ledger](../inventory/documentary-landscape-observation-2026-12
 
 The export's category still lists **28** additional Git identities, omitting kOA-Workflow and kOA-Wormhole from the post-registration scope. The registered `kristal-public` identity is also absent from the selection. Two documentary-only entries (historical GF audit reports and secondary Médiathèque references) are outside the code capture perimeter. None of these differences implies deletion, product retirement or source failure. A new local Doc Server discovery/export is needed to reconcile the catalogue; no root or authority is changed here.
 
+## GitHub repository reconciliation — 21 December 2026
+
+A separate read-only owner search returned 115 public repository identities, including 3 archived. The current source ZIP already included Guild and Construire-Efficacite-Quebec in the supplemental documentary portfolio. The remaining 11 remote identities are now recorded separately within the existing additional register. All 55 canonical identities were observed; the 99 declared code roots remain unchanged. Eight non-Wiki declared identities returned 404 (not found or inaccessible); their local history is retained. GitHub search does not verify private repositories, local origin/HEAD, or Wiki Git remotes. Konductor and Konductor-Diag default-branch package files report 0.4.0.dev0 and 0.2.0; the latter is a separate specialist diagnostic, not a runtime owner. See the [dated observation](../inventory/github-owner-reconciliation-2026-12-21.v1.json).
+
 ## Recent developments: evidence and limits
 
 | Subject | Current documentary or recorded evidence | Limit / next gate |

@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Consulter [l’intégration et l’état réel](../../../SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](../../../ai/SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Voir aussi [architecture bidirectionnelle commune](SENTIENT_LINGUISTIC_ARCHITECTURE.md). Le rôle optionnel de SenTient pour les sources déjà structurées reste inchangé.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # Registre consolidé — adaptations du code multilingue
 
 Inventaire de vérifications et travaux, pas un audit de code. Chaque dépôt contient `docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md`. Les P0 concernent la chaîne sémantique et de publication; les autres produits s’alignent ensuite selon leurs responsabilités. Les contrôles existants sont réutilisés avant tout nouveau développement.

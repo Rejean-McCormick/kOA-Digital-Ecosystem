@@ -133,4 +133,52 @@ These are disclosed identifiers from the existing C0 registry, not new GitHub UR
 | `LocalSnapshot/UCKK_Publisher` | Explicit read-only local code capture; no GitHub identity |
 | `LocalSnapshot/UCKK_SecurityDiag` | Explicit read-only local code capture; no GitHub identity |
 
+## GitHub identity reconciliation — outside the selected code scope
+
+The dated observation covers **115 public owner repositories**, including 3 archived repositories. All observed identities are represented in the existing registers; 11 were added as remote identity observations, not selected code roots. A repository's archive flag does not establish its implementation maturity.
+
+| Repository | Relationship | GitHub state |
+|---|---|---|
+| [Rejean-McCormick/Daat_Diag](https://github.com/Rejean-McCormick/Daat_Diag) | Independent Daat information-bridge diagnostics; local scope and evidence, not an active connector or release authority. | Not archived |
+| [Rejean-McCormick/Konductor-Diag](https://github.com/Rejean-McCormick/Konductor-Diag) | Standalone diagnostics for Konductor: static repository checks, local tests, benchmarks, source evidence and qualification-review handoffs. | Not archived |
+| [Rejean-McCormick/Konnaxion-LevelUpDiag](https://github.com/Rejean-McCormick/Konnaxion-LevelUpDiag) | Historical Konnaxion diagnostic suite, functionally consolidated into KonnaxionDiag. | Archived |
+| [Rejean-McCormick/Konnaxion-SecurityDiag](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag) | Historical Konnaxion security diagnostics, functionally consolidated into KonnaxionDiag. | Archived |
+| [Rejean-McCormick/Kristal-Kollection](https://github.com/Rejean-McCormick/Kristal-Kollection) | Public repository identity verified; GitHub reported an empty repository. Intended product role not independently established. | Not archived |
+| [Rejean-McCormick/Kristal-Reference](https://github.com/Rejean-McCormick/Kristal-Reference) | Archived Kristal v6 reference/conformance adapter; no new authority. | Archived |
+| [Rejean-McCormick/Kristal_Thematic_Charter](https://github.com/Rejean-McCormick/Kristal_Thematic_Charter) | Proposed universal thematic charter in a standalone Kristal workspace; its README reports no admitted canonical artifacts. | Not archived |
+| [Rejean-McCormick/KristalV10](https://github.com/Rejean-McCormick/KristalV10) | Kristal hosted knowledge-network standard reference; described baseline 10.0.0-draft.2, not a new C0 owner or revised normative pin. | Not archived |
+| [Rejean-McCormick/LevelUpDiag-Kristal](https://github.com/Rejean-McCormick/LevelUpDiag-Kristal) | Kristal v6 diagnostics predecessor; functionality consolidated into KristalDiag, GitHub repository not archived. | Not archived |
+| [Rejean-McCormick/Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) | Public repository identity verified; README unavailable in the observed default branch. Role and checkout unknown. | Not archived |
+| [Rejean-McCormick/OurAI](https://github.com/Rejean-McCormick/OurAI) | Public repository identity verified; README unavailable in the observed default branch. Role and checkout unknown. | Not archived |
+
+### Supplemental public identities
+
+These are independently declared documentary checkout identities, not extra architecture roles or selected code roots.
+
+| Repository | GitHub state |
+|---|---|
+| [Rejean-McCormick/Ame-Artificielle](https://github.com/Rejean-McCormick/Ame-Artificielle) | Not archived |
+| [Rejean-McCormick/Book-Civilizational-Coherence](https://github.com/Rejean-McCormick/Book-Civilizational-Coherence) | Not archived |
+| [Rejean-McCormick/Book-Colin-Row](https://github.com/Rejean-McCormick/Book-Colin-Row) | Not archived |
+| [Rejean-McCormick/Conclave_des_Sept](https://github.com/Rejean-McCormick/Conclave_des_Sept) | Not archived |
+| [Rejean-McCormick/Construire-Efficacite-Quebec](https://github.com/Rejean-McCormick/Construire-Efficacite-Quebec) | Not archived |
+| [Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework](https://github.com/Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework) | Not archived |
+| [Rejean-McCormick/Guild](https://github.com/Rejean-McCormick/Guild) | Not archived |
+| [Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal](https://github.com/Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal) | Not archived |
+| [Rejean-McCormick/King-Klown-Canon](https://github.com/Rejean-McCormick/King-Klown-Canon) | Not archived |
+| [Rejean-McCormick/kOA-Obama-Foundation-Briefing](https://github.com/Rejean-McCormick/kOA-Obama-Foundation-Briefing) | Not archived |
+| [Rejean-McCormick/Konnaxion-Ashoka-Systems-Change-Dossier](https://github.com/Rejean-McCormick/Konnaxion-Ashoka-Systems-Change-Dossier) | Not archived |
+| [Rejean-McCormick/Kristal-Farms](https://github.com/Rejean-McCormick/Kristal-Farms) | Not archived |
+| [Rejean-McCormick/Omni-Wiki-Rejean-King-Klown](https://github.com/Rejean-McCormick/Omni-Wiki-Rejean-King-Klown) | Not archived |
+| [Rejean-McCormick/Partners-for-Public-Good-Pressure-Test-Koali](https://github.com/Rejean-McCormick/Partners-for-Public-Good-Pressure-Test-Koali) | Not archived |
+| [Rejean-McCormick/Pi-Theory](https://github.com/Rejean-McCormick/Pi-Theory) | Not archived |
+| [Rejean-McCormick/Power-Dynamics](https://github.com/Rejean-McCormick/Power-Dynamics) | Not archived |
+| [Rejean-McCormick/Profondeur_Dossier_Artistique](https://github.com/Rejean-McCormick/Profondeur_Dossier_Artistique) | Not archived |
+| [Rejean-McCormick/Projet-ORPHEE-Walk-Straight](https://github.com/Rejean-McCormick/Projet-ORPHEE-Walk-Straight) | Not archived |
+| [Rejean-McCormick/public-contracts-subsidies-accountability](https://github.com/Rejean-McCormick/public-contracts-subsidies-accountability) | Not archived |
+| [Rejean-McCormick/Science-Silk-Road-Koali](https://github.com/Rejean-McCormick/Science-Silk-Road-Koali) | Not archived |
+| [Rejean-McCormick/VotingMachine](https://github.com/Rejean-McCormick/VotingMachine) | Not archived |
+
+See the [dated remote observation](../inventory/github-owner-reconciliation-2026-12-21.v1.json) for unconfirmed non-Wiki identities, coverage and limits.
+
 Associated Wiki roots and extra documentary-only sources are not additional code identities. See [declared inventory and verification rules](../inventory/README.md).

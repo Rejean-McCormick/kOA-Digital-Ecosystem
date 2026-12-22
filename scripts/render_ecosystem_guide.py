@@ -29,6 +29,8 @@ def render(root: Path = ROOT) -> str:
     if set(by) != {r["repository"] for r in target} or len(by) != len(canonical):
         raise ValueError("Canonical inventory/target portfolio mismatch")
     all_ids = [r["github_repo"].casefold() for r in canonical + additional + companions]
+    remote_only = extra.get("remote_identity_observations", [])
+    all_ids += [r["github_repo"].casefold() for r in remote_only]
     all_ids += [r["id"].casefold() for r in local]
     if len(all_ids) != len(set(all_ids)):
         raise ValueError("Duplicate discovery identity")
@@ -83,6 +85,32 @@ def render(root: Path = ROOT) -> str:
                   "|---|---|"])
     for r in sorted(local, key=lambda x: x["id"].casefold()):
         lines.append(f"| `{cell(r['id'])}` | Explicit read-only local code capture; no GitHub identity |")
+    if remote_only:
+        evidence = load(root, "docs/inventory/github-owner-reconciliation-2026-12-21.v1.json")
+        counts = evidence["counts"]
+        lines.extend(["", "## GitHub identity reconciliation — outside the selected code scope", "",
+                      f"The dated observation covers **{counts['observed_owner_repositories']} public owner repositories**, "
+                      f"including {counts['archived']} archived repositories. All observed identities are represented in the existing registers; "
+                      f"{counts['new_remote_identity_observations']} were added as remote identity observations, not selected code roots. "
+                      "A repository's archive flag does not establish its implementation maturity.", "",
+                      "| Repository | Relationship | GitHub state |", "|---|---|---|"])
+        for r in sorted(remote_only, key=lambda x: x["github_repo"].casefold()):
+            state = "Archived" if r["github_archived"] else "Not archived"
+            lines.append(f"| {label(r)} | {cell(r['role'])} | {state} |")
+        # Reflect verified supplemental public owner identities without disclosing local paths.
+        supplemental = {r["github_repo"].casefold(): r for r in extra.get("supplemental_git_checkouts", [])}
+        rows = [r for r in evidence["remote_observations"] if r["inventory_section"] == "supplemental_git_checkouts"]
+        lines.extend(["", "### Supplemental public identities", "",
+                      "These are independently declared documentary checkout identities, not extra architecture roles or selected code roots.", "",
+                      "| Repository | GitHub state |", "|---|---|"])
+        for r in sorted(rows, key=lambda x: x["github_repo"].casefold()):
+            identity = r["github_repo"]
+            if identity.casefold() not in supplemental:
+                raise ValueError("Observed supplemental identity absent from inventory: " + identity)
+            state = "Archived" if r["archived"] else "Not archived"
+            lines.append(f"| [{identity}](https://github.com/{identity}) | {state} |")
+        lines.extend(["", "See the [dated remote observation](../inventory/github-owner-reconciliation-2026-12-21.v1.json) "
+                      "for unconfirmed non-Wiki identities, coverage and limits."])
     lines.extend(["", "Associated Wiki roots and extra documentary-only sources are not additional code identities. "
                   "See [declared inventory and verification rules](../inventory/README.md).", ""])
     return "\n".join(lines)

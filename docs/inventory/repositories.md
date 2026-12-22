@@ -123,6 +123,105 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 | UCKK_Publisher | `LocalSnapshot/UCKK_Publisher` | `C:\mycode\UCKK\UCKK_Publisher` | `Unknown` · — | Authorized · local only |
 | UCKK_SecurityDiag | `LocalSnapshot/UCKK_SecurityDiag` | `C:\mycode\UCKK\UCKK_SecurityDiag` | `Unknown` · — | Authorized · local only |
 
+## Additional GitHub identity observations (not selected checkouts)
+
+Read-only remote identity metadata; no code-capture or Git operation authority. Reported paths are hints, not enrolled Git roots. Historical lifecycle and remote archive status are independent.
+
+| Repository | Classification / GitHub state | Reported path (unverified) | Role |
+|---|---|---|---|
+| [Daat_Diag](https://github.com/Rejean-McCormick/Daat_Diag) | `specialist_diagnostic` · Not archived | `C:\mycode\Interaction-Kernel\Daat_Diag` | Independent Daat information-bridge diagnostics; local scope and evidence, not an active connector or release authority. |
+| [Konductor-Diag](https://github.com/Rejean-McCormick/Konductor-Diag) | `specialist_diagnostic` · Not archived | `C:\mycode\Konductor\Konductor-Diag` | Standalone diagnostics for Konductor: static repository checks, local tests, benchmarks, source evidence and qualification-review handoffs. |
+| [Konnaxion-LevelUpDiag](https://github.com/Rejean-McCormick/Konnaxion-LevelUpDiag) | `historical_archived` · Archived | — | Historical Konnaxion diagnostic suite, functionally consolidated into KonnaxionDiag. |
+| [Konnaxion-SecurityDiag](https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag) | `historical_archived` · Archived | — | Historical Konnaxion security diagnostics, functionally consolidated into KonnaxionDiag. |
+| [Kristal-Kollection](https://github.com/Rejean-McCormick/Kristal-Kollection) | `unclassified_remote` · Not archived | — | Public repository identity verified; GitHub reported an empty repository. Intended product role not independently established. |
+| [Kristal-Reference](https://github.com/Rejean-McCormick/Kristal-Reference) | `historical_archived` · Archived | — | Archived Kristal v6 reference/conformance adapter; no new authority. |
+| [Kristal_Thematic_Charter](https://github.com/Rejean-McCormick/Kristal_Thematic_Charter) | `candidate_documentary` · Not archived | — | Proposed universal thematic charter in a standalone Kristal workspace; its README reports no admitted canonical artifacts. |
+| [KristalV10](https://github.com/Rejean-McCormick/KristalV10) | `standard_reference_remote` · Not archived | — | Kristal hosted knowledge-network standard reference; described baseline 10.0.0-draft.2, not a new C0 owner or revised normative pin. |
+| [LevelUpDiag-Kristal](https://github.com/Rejean-McCormick/LevelUpDiag-Kristal) | `historical_consolidated` · Not archived | — | Kristal v6 diagnostics predecessor; functionality consolidated into KristalDiag, GitHub repository not archived. |
+| [Omni-Wiki](https://github.com/Rejean-McCormick/Omni-Wiki) | `unclassified_remote` · Not archived | — | Public repository identity verified; README unavailable in the observed default branch. Role and checkout unknown. |
+| [OurAI](https://github.com/Rejean-McCormick/OurAI) | `unclassified_remote` · Not archived | — | Public repository identity verified; README unavailable in the observed default branch. Role and checkout unknown. |
+
+Dated coverage: [GitHub owner reconciliation (2026-12-21)](github-owner-reconciliation-2026-12-21.v1.json).
+
+## Other supplemental Git and Wiki checkout declarations
+
+Descriptive local checkout metadata only; a Wiki clone is not an independent repository owner. No remote or local revision is inferred from a path.
+
+| Identity | Reported local root | Evidence status |
+|---|---|---|
+| `Rejean-McCormick/Akor.wiki` | `C:\mycode\Ekole\Akor\Akor.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Ame-Artificielle` | `C:\mycode\02-Experimental\AmeArtificielle\Ame-Artificielle` | `local_git_marker_seen` |
+| `Rejean-McCormick/Ame-Artificielle.wiki` | `C:\mycode\02-Experimental\AmeArtificielle\Ame-Artificielle.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Ariane` | `C:\mycode\Ariane\Ariane` | `local_git_marker_seen` |
+| `Rejean-McCormick/Arketype.wiki` | `C:\mycode\Kristal\Arketype\Arketype.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Astro-App` | `C:\mycode\02-Experimental\Astro-App\astro_app` | `local_git_marker_seen` |
+| `Rejean-McCormick/Daat.wiki` | `C:\mycode\Interaction-Kernel\Daat.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Ekole-Pastorale.wiki` | `C:\mycode\Ekole\Ekole-Pastorale.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Ekole.wiki` | `C:\mycode\Ekole\Ekole.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/EncyKlopedia.wiki` | `C:\mycode\EncyKlopedia\EncyKlopedia.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Grammatical-Framework-Albanian.wiki` | `C:\mycode\Grammatical-Framework\Grammatical-Framework-Albanian.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Iconik.wiki` | `C:\mycode\Iconik\Iconik.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Inkuisite.wiki` | `C:\mycode\Ekole\Inkuisite.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Karacter.wiki` | `C:\mycode\Ekole\Karacter.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit.wiki` | `C:\mycode\kOA-Digital-Ecosystem-GitHub-Audit\kOA-Digital-Ecosystem-GitHub-Audit.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/kOA-Linux_Koali.wiki` | `C:\mycode\kOA-Linux\koa-linux-wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/kOA_Digital_Ecosystem.wiki` | `C:\mycode\kOA_Digital_Ecosystem\kOA_Digital_Ecosystem.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kolor.wiki` | `C:\mycode\Ekole\Kolor.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kompose.wiki` | `C:\mycode\Ekole\Kompose.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Konfid.wiki` | `C:\mycode\Konfid\Konfid.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Konnaxion.wiki` | `C:\mycode\Konnaxion\Konnaxion.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Konstellation.wiki` | `C:\mycode\Konstellation\Konstellation.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kontainer.wiki` | `C:\mycode\Kristal\Kontainer.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kontexte.wiki` | `C:\mycode\Ekole\Kontexte.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/kristal-framework.wiki` | `C:\mycode\Kristal\kristal-framework.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kristal-Integration-Pack.wiki` | `C:\mycode\Kristal\Kristal-Integration-Pack.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Omni-Wiki-Rejean-King-Klown` | `C:\mycode\OmniWiki\Omni-Wiki-Rejean-King-Klown` | `local_git_marker_seen` |
+| `Rejean-McCormick/Orgo.wiki` | `C:\mycode\Orgo\Orgo.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/SemantiK_Architect.wiki` | `C:\mycode\SemantiK_Architect\SemantiK_Architect.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/SenTient.wiki` | `C:\mycode\SenTient\SenTient.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Skope.wiki` | `C:\mycode\Skope\Skope.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Spek.wiki` | `C:\mycode\Spek_Semantic-publishing\Spek.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/SwarmCraft` | `C:\mycode\SwarmCraft\SwarmCraft` | `local_git_marker_seen` |
+| `Rejean-McCormick/theophile-mini-site` | `C:\mycode\03-Brands\Theophile\theophile-mini-site` | `local_git_marker_seen` |
+| `Rejean-McCormick/VotingMachine` | `C:\mycode\02-Experimental\VotingMachine\VotingMachine` | `local_git_marker_seen` |
+| `Rejean-McCormick/Voxtral-Audiobook-Studio` | `C:\mycode\02-Experimental\Voxtral_Audiobook_Studio\Voxtral_Audiobook_Studio` | `local_git_marker_seen` |
+
+## Text-based Git — documentary portfolio
+
+Supplemental checkout observations only. Wiki checkouts are associated with their parent repository, not separate code owners. Local dossiers have no verified remote. None of these declarations grants code capture or publication authority.
+
+| Identity | Local documentary root | Evidence status |
+|---|---|---|
+| `Rejean-McCormick/Book-Civilizational-Coherence` | `C:\mycode\01-Text_Based_Git\Civilisational_Coherence` | `local_git_marker_seen` |
+| `Rejean-McCormick/Book-Colin-Row` | `C:\mycode\01-Text_Based_Git\Colin_Row` | `local_git_marker_seen` |
+| `Rejean-McCormick/Business-Plan` | `C:\mycode\01-Text_Based_Git\Business-plan` | `local_git_marker_seen` |
+| `Rejean-McCormick/Conclave_des_Sept` | `C:\mycode\01-Text_Based_Git\Conclave_des_Sept` | `local_git_marker_seen` |
+| `Rejean-McCormick/Construire-Efficacite-Quebec` | `C:\mycode\01-Text_Based_Git\Construire-Efficacite-Quebec` | `github_verified_local_snapshot_observed` |
+| `Rejean-McCormick/Construire-Efficacite-Quebec.wiki` | `C:\mycode\01-Text_Based_Git\Construire-Efficacite-Quebec.wiki` | `wiki_checkout_snapshot_observed_remote_unverified` |
+| `Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework` | `C:\mycode\01-Text_Based_Git\FreezeVoteRebuild\Freeze-Vote-Rebuild_Operational-Peace-Framework` | `local_git_marker_seen` |
+| `Rejean-McCormick/Guild` | `C:\mycode\01-Text_Based_Git\Guild` | `github_verified_local_snapshot_observed` |
+| `Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal` | `C:\mycode\01-Text_Based_Git\HelloWorld(Suno)` | `local_git_marker_seen` |
+| `Rejean-McCormick/king-klown-canon` | `C:\mycode\01-Text_Based_Git\King_Klown\king-klown-canon` | `local_git_marker_seen` |
+| `Rejean-McCormick/king-klown-canon.wiki` | `C:\mycode\01-Text_Based_Git\King_Klown\king-klown-canon.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/kOA-International-Strategy` | `C:\mycode\01-Text_Based_Git\International-Strategy` | `local_git_marker_seen` |
+| `Rejean-McCormick/kOA-Obama-Foundation-Briefing` | `C:\mycode\01-Text_Based_Git\kOA-Obama` | `local_git_marker_seen` |
+| `Rejean-McCormick/konnaxion-ashoka-systems-change-dossier` | `C:\mycode\01-Text_Based_Git\Ashoka` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kristal-Farms` | `C:\mycode\01-Text_Based_Git\Kristal_Farms\kristal-farms` | `local_git_marker_seen` |
+| `Rejean-McCormick/Kristal_Farms.wiki` | `C:\mycode\01-Text_Based_Git\Kristal_Farms\Kristal_Farms.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Partners-for-Public-Good-Pressure-Test-Koali` | `C:\mycode\01-Text_Based_Git\PPG` | `local_git_marker_seen` |
+| `Rejean-McCormick/Pi-Theory` | `C:\mycode\01-Text_Based_Git\Pi-theory\Pi_Theory` | `local_git_marker_seen` |
+| `Rejean-McCormick/Pi-Theory.wiki` | `C:\mycode\01-Text_Based_Git\Pi-theory\Pi-Theory.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Power-Dynamics` | `C:\mycode\01-Text_Based_Git\Power_Dynamics\power_dynamics` | `local_git_marker_seen` |
+| `Rejean-McCormick/Power-Dynamics.wiki` | `C:\mycode\01-Text_Based_Git\Power_Dynamics\Power-Dynamics.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Profondeur_Dossier_Artistique` | `C:\mycode\01-Text_Based_Git\Profondeur_Dossier_Artistique` | `local_git_marker_seen` |
+| `Rejean-McCormick/Projet-ORPHEE-Walk-Straight` | `C:\mycode\01-Text_Based_Git\Orphee(Prison)\orphee-walk-straight` | `local_git_marker_seen` |
+| `Rejean-McCormick/public-contracts-subsidies-accountability` | `C:\mycode\01-Text_Based_Git\Public_Contracts` | `local_git_marker_seen` |
+| `Rejean-McCormick/public-contracts-subsidies-accountability.wiki` | `C:\mycode\01-Text_Based_Git\public-contracts-subsidies-accountability.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/science-silk-road-koali` | `C:\mycode\01-Text_Based_Git\Science_Silk_Road\science_silk_road` | `local_git_marker_seen` |
+| `Rejean-McCormick/science-silk-road-koali.wiki` | `C:\mycode\01-Text_Based_Git\Science_Silk_Road\science-silk-road-koali.wiki` | `local_git_marker_seen` |
+| `LocalSnapshot/Commons` | `C:\mycode\01-Text_Based_Git\Commons(Zahra_SFU)\Commons` | `local_documentary_snapshot_observed` |
+| `LocalSnapshot/WebbyAwards` | `C:\mycode\01-Text_Based_Git\WebbyAwards\koa-webby-awards-2027-dossier` | `local_documentary_snapshot_observed` |
+
 ## Interpretation and authority
 
 - `source_root_observed_in_smartdump_remote_unverified`: local path recorded by a snapshot, not proof of current GitHub origin or permissions.
@@ -132,7 +231,7 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 - `github_verified_operator_reported_local_origin`: public repository verified separately; exact local origin reported by operator, not independently rechecked.
 - `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.
 - `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.
-- Repository inclusion defines C0 architectural scope only. Product implementations, contracts and releases belong to their owners.
+- Only the canonical 55-role register defines C0 architectural scope; additional identities do not. Product implementations, contracts and releases belong to their owners.
 - No push, publication, privilege, runtime activation or public-content release follows from this inventory.
 
 For roles and functional boundaries, start with the [target portfolio](../target/PORTFOLIO.md) and [architecture](../target/architecture.md).

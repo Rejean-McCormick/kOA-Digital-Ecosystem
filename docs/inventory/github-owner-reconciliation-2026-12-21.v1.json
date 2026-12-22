@@ -1,0 +1,1069 @@
+{
+  "format": "koa.github-owner-reconciliation.v1",
+  "as_of": "2026-12-21",
+  "owner": "Rejean-McCormick",
+  "scope": "Dated read-only GitHub repository identity and visibility observation for the accessible owner namespace; not a source registry, Git operation, private-repository completeness claim, or owner-code qualification.",
+  "observation_method": {
+    "source": "GitHub API via authenticated connector; owner repository search user:Rejean-McCormick, pages 1–3 (100, 15, 0 results); exact GET for each unconfirmed non-wiki identity returned 404.",
+    "searched_pages": [
+      100,
+      15,
+      0
+    ],
+    "deduplicated_identity_count": 115,
+    "wiki_checkouts_excluded_from_owner_repository_count": true
+  },
+  "counts": {
+    "observed_owner_repositories": 115,
+    "public": 115,
+    "archived": 3,
+    "non_archived": 112,
+    "previously_registered": 104,
+    "new_remote_identity_observations": 11,
+    "canonical_observed": 55,
+    "unconfirmed_declared_non_wiki": 8,
+    "declared_wiki_checkouts_excluded": 35,
+    "declared_code_roots_unchanged": 99
+  },
+  "remote_observations": [
+    {
+      "github_repo": "Rejean-McCormick/Akor",
+      "github_repository_id": "1423618046",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Ame-Artificielle",
+      "github_repository_id": "1115431934",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Arketype",
+      "github_repository_id": "1415544086",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/BoKristal",
+      "github_repository_id": "1412397767",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Book-Civilizational-Coherence",
+      "github_repository_id": "1336400960",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Book-Colin-Row",
+      "github_repository_id": "1337274435",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/calendrier-catholique",
+      "github_repository_id": "1501099017",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Conclave_des_Sept",
+      "github_repository_id": "1424791427",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Construire-Efficacite-Quebec",
+      "github_repository_id": "1497969409",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Daat",
+      "github_repository_id": "1416067327",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Daat_Diag",
+      "github_repository_id": "1506222268",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/diK",
+      "github_repository_id": "1436140924",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Ekole",
+      "github_repository_id": "1413870291",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Ekole-Kalendar",
+      "github_repository_id": "1432631002",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Ekole-Pastorale",
+      "github_repository_id": "1423415532",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Ekole-Quebec",
+      "github_repository_id": "1455602551",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/EncyKlopedia",
+      "github_repository_id": "1392666447",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework",
+      "github_repository_id": "1117642705",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Grammatical-Framework-Albanian",
+      "github_repository_id": "1177283533",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Grammatical-Framework-audit",
+      "github_repository_id": "1179279867",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Guild",
+      "github_repository_id": "1506442544",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal",
+      "github_repository_id": "1348495910",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/HomePage-initkoa.org",
+      "github_repository_id": "999182626",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Iconik",
+      "github_repository_id": "1479877017",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/initkoa-docs",
+      "github_repository_id": "1179902192",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Inkuisite",
+      "github_repository_id": "1488547833",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Interaction-Kernel",
+      "github_repository_id": "1369126216",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Karacter",
+      "github_repository_id": "1438760412",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Katalyse",
+      "github_repository_id": "1478634640",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/KeyFlow",
+      "github_repository_id": "1234316148",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/KeyFlow-Diag",
+      "github_repository_id": "1498352827",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Khorus",
+      "github_repository_id": "1486236668",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kin-City",
+      "github_repository_id": "1426243053",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/King-Klown-Canon",
+      "github_repository_id": "1353603102",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Klinik",
+      "github_repository_id": "1480838497",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Klinik-Pathos-Diag",
+      "github_repository_id": "1503446733",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "github_repository_id": "1154656750",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
+      "github_repository_id": "1437204793",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "companion"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Doc-Server",
+      "github_repository_id": "1467667056",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "companion"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Linux-Koali",
+      "github_repository_id": "1316450583",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Obama-Foundation-Briefing",
+      "github_repository_id": "1408980362",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-UI_Design-Definition",
+      "github_repository_id": "1485320298",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Workflow",
+      "github_repository_id": "1505716525",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-Wormhole",
+      "github_repository_id": "1505905013",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOADiag",
+      "github_repository_id": "1467665079",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "companion"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Koali-Control-Panel",
+      "github_repository_id": "1361910426",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Koali-Scenario-Mosaic",
+      "github_repository_id": "1351640051",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Koali-Spaces",
+      "github_repository_id": "1358392499",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kolor",
+      "github_repository_id": "1438804636",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kompiler",
+      "github_repository_id": "1411853424",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kompose",
+      "github_repository_id": "1416928935",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konductor",
+      "github_repository_id": "1228377130",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konductor-Diag",
+      "github_repository_id": "1506434202",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konfid",
+      "github_repository_id": "1400948914",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konnaxion",
+      "github_repository_id": "996887438",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konnaxion-Ashoka-Systems-Change-Dossier",
+      "github_repository_id": "1337563104",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konnaxion-Capsule-Manager",
+      "github_repository_id": "1225900897",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konnaxion-LevelUpDiag",
+      "github_repository_id": "1354988113",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": true,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konnaxion-SecurityDiag",
+      "github_repository_id": "1358506115",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": true,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konnaxion-Worlds",
+      "github_repository_id": "1359487878",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/KonnaxionDiag",
+      "github_repository_id": "1401885332",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konstellation",
+      "github_repository_id": "1393987192",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konstellation-Light",
+      "github_repository_id": "1410987256",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konstellation-Publisher",
+      "github_repository_id": "1435742067",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kontainer",
+      "github_repository_id": "1414957054",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kontexte",
+      "github_repository_id": "1415632736",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kor",
+      "github_repository_id": "1499927944",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/KorDiag",
+      "github_repository_id": "1499931553",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Authoring-Kit",
+      "github_repository_id": "1411854783",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Farms",
+      "github_repository_id": "1337700188",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Framework",
+      "github_repository_id": "1119559449",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Integration-Pack",
+      "github_repository_id": "1411860384",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Kollection",
+      "github_repository_id": "1400713717",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Manager",
+      "github_repository_id": "1411858923",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/kristal-public",
+      "github_repository_id": "1409244959",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal-Reference",
+      "github_repository_id": "1374451142",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": true,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristal_Thematic_Charter",
+      "github_repository_id": "1492099663",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/KristalDiag",
+      "github_repository_id": "1405021861",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kristalizer",
+      "github_repository_id": "1435807037",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/KristalV10",
+      "github_repository_id": "1409204543",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LattiK",
+      "github_repository_id": "1478457433",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag",
+      "github_repository_id": "1312805666",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag-kOA-Linux",
+      "github_repository_id": "1327164498",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag-Kristal",
+      "github_repository_id": "1373667914",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag-Orgo",
+      "github_repository_id": "1363027482",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/LevelUpDiag_SemantiK-Architect",
+      "github_repository_id": "1387760085",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Mediatheque",
+      "github_repository_id": "1411866571",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Mediatheque-blank",
+      "github_repository_id": "1411868138",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Mediatheque-Catho",
+      "github_repository_id": "1496459258",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/MediKristal",
+      "github_repository_id": "1227677406",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "github_repository_id": "1382451689",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Omni-Wiki",
+      "github_repository_id": "1115868495",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Omni-Wiki-Rejean-King-Klown",
+      "github_repository_id": "1116522332",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Orgo",
+      "github_repository_id": "985546016",
+      "default_branch": "master",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Orgo-Worlds",
+      "github_repository_id": "1366695849",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/OurAI",
+      "github_repository_id": "873885084",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "remote_identity_observations"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Partners-for-Public-Good-Pressure-Test-Koali",
+      "github_repository_id": "1337311758",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Pathos",
+      "github_repository_id": "1503444913",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Pi-Theory",
+      "github_repository_id": "1360447379",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Power-Dynamics",
+      "github_repository_id": "1355334960",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Profondeur_Dossier_Artistique",
+      "github_repository_id": "1447707582",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Projet-ORPHEE-Walk-Straight",
+      "github_repository_id": "1258354476",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/public-contracts-subsidies-accountability",
+      "github_repository_id": "1455507620",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Rejean-McCormick",
+      "github_repository_id": "1097711881",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Science-Silk-Road-Koali",
+      "github_repository_id": "1337338819",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    },
+    {
+      "github_repo": "Rejean-McCormick/SemantiK-Architect",
+      "github_repository_id": "1110127730",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/SemantiK_Runtime_Orchestrator",
+      "github_repository_id": "1388129651",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/SenTient",
+      "github_repository_id": "1115509375",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Skope",
+      "github_repository_id": "1423410947",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Spek",
+      "github_repository_id": "1418894852",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/UCKK",
+      "github_repository_id": "1237168152",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/UCKK-Assets",
+      "github_repository_id": "1239825059",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/UCKK-Ops-Console",
+      "github_repository_id": "1392566785",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "canonical"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Univers-Cite-Chretienne",
+      "github_repository_id": "1501136723",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "additional"
+    },
+    {
+      "github_repo": "Rejean-McCormick/VotingMachine",
+      "github_repository_id": "1036240471",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "inventory_section": "supplemental_git_checkouts"
+    }
+  ],
+  "unconfirmed_declared_non_wiki": [
+    {
+      "github_repo": "Rejean-McCormick/Ariane",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/Astro-App",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/Business-Plan",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/Kamel",
+      "inventory_section": "additional",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/kOA-International-Strategy",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/SwarmCraft",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/theophile-mini-site",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    },
+    {
+      "github_repo": "Rejean-McCormick/Voxtral-Audiobook-Studio",
+      "inventory_section": "supplemental_git_checkouts",
+      "lookup_status": "NOT_FOUND_OR_INACCESSIBLE",
+      "http_status": 404,
+      "local_observation_retained": true
+    }
+  ],
+  "declared_wiki_checkouts_excluded": [
+    "Rejean-McCormick/Akor.wiki",
+    "Rejean-McCormick/Ame-Artificielle.wiki",
+    "Rejean-McCormick/Arketype.wiki",
+    "Rejean-McCormick/Construire-Efficacite-Quebec.wiki",
+    "Rejean-McCormick/Daat.wiki",
+    "Rejean-McCormick/Ekole-Pastorale.wiki",
+    "Rejean-McCormick/Ekole.wiki",
+    "Rejean-McCormick/EncyKlopedia.wiki",
+    "Rejean-McCormick/Grammatical-Framework-Albanian.wiki",
+    "Rejean-McCormick/Iconik.wiki",
+    "Rejean-McCormick/Inkuisite.wiki",
+    "Rejean-McCormick/Karacter.wiki",
+    "Rejean-McCormick/king-klown-canon.wiki",
+    "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit.wiki",
+    "Rejean-McCormick/kOA-Linux_Koali.wiki",
+    "Rejean-McCormick/kOA_Digital_Ecosystem.wiki",
+    "Rejean-McCormick/Kolor.wiki",
+    "Rejean-McCormick/Kompose.wiki",
+    "Rejean-McCormick/Konfid.wiki",
+    "Rejean-McCormick/Konnaxion.wiki",
+    "Rejean-McCormick/Konstellation.wiki",
+    "Rejean-McCormick/Kontainer.wiki",
+    "Rejean-McCormick/Kontexte.wiki",
+    "Rejean-McCormick/kristal-framework.wiki",
+    "Rejean-McCormick/Kristal-Integration-Pack.wiki",
+    "Rejean-McCormick/Kristal_Farms.wiki",
+    "Rejean-McCormick/Orgo.wiki",
+    "Rejean-McCormick/Pi-Theory.wiki",
+    "Rejean-McCormick/Power-Dynamics.wiki",
+    "Rejean-McCormick/public-contracts-subsidies-accountability.wiki",
+    "Rejean-McCormick/science-silk-road-koali.wiki",
+    "Rejean-McCormick/SemantiK_Architect.wiki",
+    "Rejean-McCormick/SenTient.wiki",
+    "Rejean-McCormick/Skope.wiki",
+    "Rejean-McCormick/Spek.wiki"
+  ],
+  "preserved_existing_supplemental_additions": [
+    "Rejean-McCormick/Guild",
+    "Rejean-McCormick/Construire-Efficacite-Quebec"
+  ],
+  "github_version_observations": [
+    {
+      "github_repo": "Rejean-McCormick/Konductor",
+      "path": "pyproject.toml",
+      "observed_version": "0.4.0.dev0",
+      "url": "https://github.com/Rejean-McCormick/Konductor/blob/main/pyproject.toml"
+    },
+    {
+      "github_repo": "Rejean-McCormick/Konductor-Diag",
+      "path": "pyproject.toml",
+      "observed_version": "0.2.0",
+      "url": "https://github.com/Rejean-McCormick/Konductor-Diag/blob/main/pyproject.toml"
+    }
+  ],
+  "local_origins_verified": false,
+  "local_heads_verified": false,
+  "wiki_git_remotes_verified": false,
+  "code_capture_authority": false,
+  "publication_authority": false,
+  "qualification_authority": false
+}

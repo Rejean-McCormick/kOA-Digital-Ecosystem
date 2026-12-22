@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Consulter [l’intégration et l’état réel](docs/SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](docs/ai/SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Voir aussi [architecture bidirectionnelle commune](docs/2-Technical-Reference/40-integration/multilingual/SENTIENT_LINGUISTIC_ARCHITECTURE.md). Le rôle optionnel de SenTient pour les sources déjà structurées reste inchangé.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 <!-- koa-multilingual-v6-20261129:begin -->
 > **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
 <!-- koa-multilingual-v6-20261129:end -->
@@ -10,6 +14,8 @@
 
 
 This repository documents **the intended final kOA system-of-systems architecture**: products, responsibilities, interfaces, user journeys, release and activation gates, and the code changes required to reach that design. It remains a **C0 coordination repository**, not the owner of a product’s semantic or operational state.
+
+**GitHub inventory reconciliation — 21 December 2026:** all 115 public owner repository identities observed through GitHub are represented in the existing inventory, including 3 archived repositories. The 55 canonical roles and 99 declared code roots are unchanged. Eleven newly recorded identities are remote-only observations, not authorized code roots. See the [identity inventory](docs/inventory/repositories.md) and [dated observation](docs/inventory/github-owner-reconciliation-2026-12-21.v1.json).
 
 **Read the [ecosystem navigation guide](docs/guide/README.md)** for a task-first introduction, the [repository navigator](docs/guide/portfolio.md) and [21 December documentary landscape](docs/guide/current-landscape.md). These views cover additional owner projects and companions without changing the formal 55-role target.
 

@@ -9,6 +9,7 @@ This directory documents **the currently declared kOA repository perimeter**, ke
 - [`GRAPH_FOCUS.md`](GRAPH_FOCUS.md) — guide to focused graph views.
 - [`graph-focus.v1.json`](graph-focus.v1.json) — typed focused paths, branches, contracts, documentary evidence, and maturity levels (separate from application qualification).
 - [`repositories.json`](repositories.json) — **Canonical machine-readable inventory**, 55 registered repositories.
+- [`github-owner-reconciliation-2026-12-21.v1.json`](github-owner-reconciliation-2026-12-21.v1.json) — dated, read-only observation of 115 public owner repository identities; not a separate authority or code selection.
 - [`additional-repositories.v1.json`](additional-repositories.v1.json) — additional registered owner repositories, selected external references and associated documentation checkouts; shown separately in [`repositories.md`](repositories.md), outside the current 55-role architecture baseline.
 - [**Key ecosystem repositories and tooling**](ECOSYSTEM_TOOLING.md) and [`companion-tools.v1.json`](companion-tools.v1.json) — verified GitHub links for **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)**, declared local checkouts, and their hinge roles. These companion tools do not change the 55-entry canonical inventory.
 - [**GitHub Audit operations and evidence**](GITHUB_AUDIT.md) — [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/), local scan and weekly GitHub observation.
@@ -210,3 +211,68 @@ Both public GitHub repository identities, their default branches and their indep
 Both identities are additional, not new canonical architecture roles. Wiki clones are associated documentary checkouts, not independent code identities. Local Git origins, exact local HEADs, Wiki Git revisions and full snapshot-to-remote equivalence remain unverified. See [dated repository and snapshot evidence](workflow-wormhole-repository-observations-2026-12-21.v1.json). No owner product code was published or integration qualified by this registration.
 
 **Current declared scope:** 55 canonical + 30 additional Git identities + 3 companions + 11 explicit local-only code roots = **99 code roots**, subject to local audit.
+
+
+## Text-based Git documentary portfolio — 2026-12-21
+
+The supplied `01-Text_Based_Git` snapshot contains 20 registered documentary repository roots, 7 associated Wiki checkouts, and 2 local-only dossiers without a verified remote. The existing `supplemental_git_checkouts` section of [the additional register](additional-repositories.v1.json) now includes Guild, Construire-Efficacite-Quebec and its Wiki. The snapshot establishes local content, not a clean Git checkout or exact HEAD. The previously reported checkout identities remain historical; a fresh Git root/origin check is required before any Git operation. Commons and Webby Awards are recorded separately as `text_based_local_sources` with no attributed remote.
+
+Doc Server reads these explicit roots as a new **Text-based Git** documentary working context, attaches Wiki rows to their declared parent (including the retained historical Kristal_Farms Wiki identity), and uses a bundled documentary fallback when C0 is unavailable. The 55-role C0 baseline and authorized code-capture perimeter do not change. No architecture admission, publication, remote mutation, or qualification is implied. [Rendered inventory](repositories.md).
+
+
+## GitHub owner reconciliation — 2026-12-21 (read-only)
+
+The [dated GitHub observation](github-owner-reconciliation-2026-12-21.v1.json)
+records the accessible public owner namespace from paginated GitHub API search:
+**115 distinct repositories (112 not archived, 3 archived)**. The 55 canonical
+identities all appear in that observation. The supplied later ZIP already
+contained Guild and Construire-Efficacite-Quebec; both remain supplemental
+documentary entries with their existing reported roots. No duplicate is created.
+
+| Registry scope | Public owner identities observed |
+|---|---:|
+| Canonical target roles | 55 |
+| Additional selected Git identities | 25 |
+| Engineering companions | 3 |
+| Supplemental documentary Git identities | 21 |
+| Newly recorded remote-only identity observations | 11 |
+| **Total** | **115** |
+
+The additional registry now includes `remote_identity_observations` for the
+remaining 11 identities; [rendered inventory](repositories.md) and the
+[reader navigator](../guide/portfolio.md) expose them without duplicating the
+canonical registry. This section is not a selection list for Doc Server code
+exports or GitSink. Identity metadata comes from GitHub; role descriptions are
+from observed owner READMEs where available. No role is invented for the empty
+Kristal-Kollection repository or unavailable Omni-Wiki and OurAI READMEs.
+The existing local naming declaration for Daat_Diag and the previous
+Konductor-Diag snapshot provide reported path hints; local origin, HEAD and
+Wiki Git revisions remain unknown. No new local root is enrolled.
+
+The public default-branch package declarations identify Konductor as
+`0.4.0.dev0` and Konductor-Diag as `0.2.0`. Daat_Diag's README describes 1.4.0
+and no active connection. These are remote documentation/source observations,
+not production deployment or newly qualified integration.
+
+Konnaxion-LevelUpDiag and Konnaxion-SecurityDiag are archived on GitHub and
+remain functionally consolidated into KonnaxionDiag; Kristal-Reference is
+archived. LevelUpDiag-Kristal is not archived but remains a historical
+predecessor consolidated into KristalDiag. Existing documentary lifecycle rules
+are preserved; remote availability and lifecycle are distinct.
+
+Eight declared non-Wiki identities (Ariane, Astro-App, Business-Plan, Kamel,
+kOA-International-Strategy, SwarmCraft, theophile-mini-site and
+Voxtral-Audiobook-Studio) returned HTTP 404: **not found or inaccessible**.
+Do not delete local observations or infer repository deletion. The 35 explicitly
+declared owner Wiki checkout identities in the supplemental register are
+excluded from the GitHub repository count and are not reverified by this audit.
+Private or inaccessible repositories may exist outside the observed scope.
+
+**Selected code-discovery scope stays 99 declared roots:** 55 canonical + 30
+additional + 3 companions + 11 explicit local-only code roots. The dated
+remote-only observations and supplemental documentary rows are not additional
+authorized code-capture roots. Existing snapshots, architectural role counts,
+contracts and owner authority stay unchanged. No repository was cloned, pushed,
+published, qualified or activated.
+
+[Validation record and safe overlay instructions](../audit/2026-12-21-github-owner-inventory-validation.md).

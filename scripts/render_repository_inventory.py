@@ -3,7 +3,7 @@
 from __future__ import annotations
 import argparse
 import json
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'docs/inventory/repositories.json'
@@ -85,6 +85,51 @@ def render(root: Path = ROOT) -> str:
                 version = row['observed_version']
                 authorization = 'Authorized · local only' if row.get('code_capture_authority') is True else 'Not authorized'
                 lines.append(f'| {row["name"]} | `{row["id"]}` | `{row["local_root"]}` | `{version}` · {_offline_observation(row)} | {authorization} |')
+        document = json.loads(additional_path.read_text(encoding='utf-8'))
+        anchor = PureWindowsPath(r'C:\mycode\01-Text_Based_Git')
+        def text_root(row):
+            try:
+                return bool(PureWindowsPath(row['local_root']).relative_to(anchor).parts)
+            except (KeyError, ValueError, TypeError):
+                return False
+        # Remote identity registration is deliberately separate from selected code roots.
+        remote_rows = document.get('remote_identity_observations', [])
+        if remote_rows:
+            lines += ['', '## Additional GitHub identity observations (not selected checkouts)', '',
+                      'Read-only remote identity metadata; no code-capture or Git operation authority. Reported paths are hints, not enrolled Git roots. Historical lifecycle and remote archive status are independent.', '',
+                      '| Repository | Classification / GitHub state | Reported path (unverified) | Role |',
+                      '|---|---|---|---|']
+            for row in sorted(remote_rows, key=lambda x: x['github_repo'].casefold()):
+                key = row['github_repo'].casefold()
+                if key in seen or any(row.get(x) is not False for x in ('code_capture_authority', 'git_operation_authority', 'publication_authority', 'qualification_authority')):
+                    raise ValueError('Duplicate or unsafe remote-only identity: ' + row['github_repo'])
+                seen.add(key)
+                label = row['github_repo'].split('/')[-1]
+                state = 'Archived' if row['github_archived'] else 'Not archived'
+                hint = row.get('reported_local_root')
+                path_cell = f'`{hint}`' if hint else '—'
+                role = row['role'].replace('|', r'\|')
+                lines.append(f'| [{label}]({row["github_url"]}) | `{row["classification"]}` · {state} | {path_cell} | {role} |')
+            lines += ['', 'Dated coverage: [GitHub owner reconciliation (2026-12-21)](github-owner-reconciliation-2026-12-21.v1.json).']
+        other_rows = [r for r in document.get('supplemental_git_checkouts', []) if not text_root(r)]
+        if other_rows:
+            lines += ['', '## Other supplemental Git and Wiki checkout declarations', '',
+                      'Descriptive local checkout metadata only; a Wiki clone is not an independent repository owner. No remote or local revision is inferred from a path.', '',
+                      '| Identity | Reported local root | Evidence status |',
+                      '|---|---|---|']
+            for row in sorted(other_rows, key=lambda x: x['github_repo'].casefold()):
+                lines.append(f'| `{row["github_repo"]}` | `{row["local_root"]}` | `{row["status"]}` |')
+        text_rows = [r for r in document.get('supplemental_git_checkouts', []) if text_root(r)]
+        dossiers = document.get('text_based_local_sources', [])
+        if text_rows or dossiers:
+            lines += ['', '## Text-based Git — documentary portfolio', '',
+                      'Supplemental checkout observations only. Wiki checkouts are associated with their parent repository, not separate code owners. Local dossiers have no verified remote. None of these declarations grants code capture or publication authority.', '',
+                      '| Identity | Local documentary root | Evidence status |',
+                      '|---|---|---|']
+            for row in sorted(text_rows, key=lambda x: x['github_repo'].casefold()):
+                lines.append(f'| `{row["github_repo"]}` | `{row["local_root"]}` | `{row["status"]}` |')
+            for row in sorted(dossiers, key=lambda x: x['id'].casefold()):
+                lines.append(f'| `{row["id"]}` | `{row["local_root"]}` | `{row["status"]}` |')
     lines += [
         '', '## Interpretation and authority', '',
         '- `source_root_observed_in_smartdump_remote_unverified`: local path recorded by a snapshot, not proof of current GitHub origin or permissions.',
@@ -94,7 +139,7 @@ def render(root: Path = ROOT) -> str:
         '- `github_verified_operator_reported_local_origin`: public repository verified separately; exact local origin reported by operator, not independently rechecked.',
         '- `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.',
         '- `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.',
-        '- Repository inclusion defines C0 architectural scope only. Product implementations, contracts and releases belong to their owners.',
+        '- Only the canonical 55-role register defines C0 architectural scope; additional identities do not. Product implementations, contracts and releases belong to their owners.',
         '- No push, publication, privilege, runtime activation or public-content release follows from this inventory.', '',
         'For roles and functional boundaries, start with the [target portfolio](../target/PORTFOLIO.md) and [architecture](../target/architecture.md).', '',
     ]

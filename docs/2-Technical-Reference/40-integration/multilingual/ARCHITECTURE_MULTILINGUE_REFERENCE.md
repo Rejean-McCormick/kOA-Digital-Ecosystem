@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Consulter [l’intégration et l’état réel](../../../SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](../../../ai/SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Voir aussi [architecture bidirectionnelle commune](SENTIENT_LINGUISTIC_ARCHITECTURE.md). Le rôle optionnel de SenTient pour les sources déjà structurées reste inchangé.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # kOA — architecture multilingue de référence
 
 **Référentiel de développement cible — 29 novembre 2026 (heure locale), export du 30 novembre UTC.** Les énoncés fonctionnels décrivent le système achevé à construire; ils ne sont pas un rapport de mise en service. Les seuls écarts, vérifications et adaptations de code sont recensés dans [registre consolidé](CODE_A_METTRE_A_JOUR_MULTILINGUE.md). Les anciens guides de version et rapports demeurent des preuves historiques. Les contrats versionnés, pins, locks, autorisations et décisions propriétaires en vigueur gouvernent l'exécution jusqu'à adoption formelle de leur révision.
