@@ -2,6 +2,8 @@
 
 For **all repository roles in the final-system design**, see the [target portfolio](../target/PORTFOLIO.md) and [target architecture](../target/architecture.md). This inventory remains an identity and declared-path registry, not evidence of integration.
 
+A [reader-facing repository navigator](../guide/portfolio.md) derives its roles and identities from these registers without duplicating local paths or creating another registry. The [21 December landscape](../guide/current-landscape.md) compares the declared inventory against the supplied documentary export.
+
 This directory documents **the currently declared kOA repository perimeter**, keeping repository identities separate from archived surveys, third-party clones, and personal research projects.
 
 - [`GRAPH_FOCUS.md`](GRAPH_FOCUS.md) — guide to focused graph views.

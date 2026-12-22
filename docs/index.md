@@ -2,6 +2,12 @@
 
 The central documentation is organized around the **intended final system**, not around prior implementation generations. The source repositories remain the owners of their code, exact contracts and releases.
 
+## Find your way through the ecosystem
+
+- [Task-oriented ecosystem guide](guide/README.md) — knowledge, language, governed work, Workflow/Wormhole navigation, learning, experience and engineering evidence.
+- [Repository navigator](guide/portfolio.md) — derived from the existing C0 inventory, including additional projects, companions and local-only identities.
+- [21 December documentary landscape](guide/current-landscape.md) — dated source reconciliation, current evidence and gaps.
+
 ## Final-system entry point
 
 - **[Cumulative functional architecture (24 chains)](target/functional-chains/README.md)** — complete destination model, dependencies, 55-repository coverage and acceptance scenarios

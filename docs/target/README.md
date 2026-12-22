@@ -2,6 +2,8 @@
 
 **Classification:** `TARGET_DESIGN`. This directory documents the **intended final kOA system** and how its owner-governed capabilities compose. It is not a claim of deployment, a superseding owner contract or permission to publish.
 
+For a task-oriented introduction covering also additional projects and companions, see the [ecosystem guide](../guide/README.md). It does not alter the 55-role/24-chain/26-boundary target model.
+
 ## Start here
 
 1. [Complete functional-chain specification](functional-chains/README.md) — 24 bounded capabilities and shared rules.

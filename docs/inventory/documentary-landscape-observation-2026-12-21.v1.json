@@ -1,0 +1,332 @@
+{
+  "format": "koa.documentary-landscape-observation.v1",
+  "as_of": "2026-12-21",
+  "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+  "c0_github_main_observed": "9046d93dcbe2a323f899a423bf66e785c27a61e4",
+  "archive": {
+    "name": "kOA_IA_TOTAL_STRUCTURE_20261221_211733_69b4908e.zip",
+    "sha256": "610f498c8ce94d5676ac4269b5b1aff2b9357da4a63e37faeed81e792a0b3d15",
+    "created_at": "2026-12-21T21:17:57+00:00",
+    "format": "koa.doc-server.structured-ai-export.v1",
+    "status": "PARTIAL",
+    "projects_selected": 98,
+    "wikis_detected": 39,
+    "document_files": 6530,
+    "wiki_pages": 1127,
+    "files_included": 7657,
+    "manifest_files_verified": 7657,
+    "skipped_files": 138,
+    "security_exclusions": 135,
+    "missing_sources": 0,
+    "intentional_directory_exclusions": 1,
+    "include_history": false
+  },
+  "c0_declared_code_scope": {
+    "canonical": 55,
+    "additional": 30,
+    "companions": 3,
+    "local_only": 11,
+    "total": 99
+  },
+  "comparison": {
+    "registered_code_identities_absent_from_export": [
+      "Rejean-McCormick/kOA-Workflow",
+      "Rejean-McCormick/kOA-Wormhole",
+      "Rejean-McCormick/kristal-public"
+    ],
+    "documentary_only_entries_outside_code_scope": [
+      "LocalSnapshot/gf-audit-reports",
+      "LocalSnapshot/mediatheque-references"
+    ]
+  },
+  "wiki_snapshot": {
+    "archive": "znapshot_kOA_Digital_Ecosystem.wiki_12211616.zip",
+    "sha256": "ba9ab7b9cbcaf1b5d5d68b33367565e373809117a15a32177e3a9402333490e8",
+    "generated_pages_stale_before_update": 47,
+    "generated_pages_missing_before_update": 5,
+    "remote_git_revision": "UNKNOWN"
+  },
+  "selected_documentary_sources": [
+    {
+      "repository": "Rejean-McCormick/Kristal-Framework",
+      "document": "README.md",
+      "sha256": "539e2ec9c50f1e1ba345b5d6182a84dffbf6752229ceb5dc4849f8776c9d0c32",
+      "bytes": 8623,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/kristal-framework-e1b4d9f9/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Kristal-Authoring-Kit",
+      "document": "README.md",
+      "sha256": "17aee11caf088365e660c0983c0fe335e97d32a69bc2fc010b9d363a11fe8b42",
+      "bytes": 12584,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/kristal-authoring-kit-a625380d/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/KristalDiag",
+      "document": "README.md",
+      "sha256": "dfb4557d42a95ca7647cd74960b516c98f96c3dcfb03452acb2578edd5bbd96a",
+      "bytes": 7171,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/kristaldiag-cfb186ca/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Konstellation",
+      "document": "README.md",
+      "sha256": "96814caca9ac39579c067da7ddf3156819c10278d080fe472ec48df068d0180f",
+      "bytes": 10444,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/konstellation-cd8da366/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Konstellation-Light",
+      "document": "README.md",
+      "sha256": "383f5d76d68d804360465d23aed5cb18629f8da68f28666165530a5367832c10",
+      "bytes": 13210,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/konstellation-light-5d070809/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Konstellation-Publisher",
+      "document": "README.md",
+      "sha256": "dcd0c5017cf198127d4d0f7a8bd3e3531691d87fe4a35537eb8b1171f6aa72aa",
+      "bytes": 7183,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/konstellation-publisher-3f52e8ab/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Skope",
+      "document": "README.md",
+      "sha256": "6e4966d200307405107ac6a4bda76b68d36e5c5182ed724c39727fd96dfe8a1e",
+      "bytes": 7217,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/skope-4a44eeed/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Mediatheque",
+      "document": "README.md",
+      "sha256": "985c98fae169eb68d6788958501435ade478cebb2b2645298bd79c8fc72a8990",
+      "bytes": 6533,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/mediatheque-e35ba7a1/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/diK",
+      "document": "README.md",
+      "sha256": "ddaf7ec1b390b6843c24b013bdc3757aa166eb2c0b84b77fbdc3186a2e8e07f7",
+      "bytes": 28450,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/dik-d8e8ff24/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Kristalizer",
+      "document": "README.md",
+      "sha256": "ea3658b77c22844c23ccabdd9dd8e2eb8f39213aa470978514fca6c72d4d0e47",
+      "bytes": 7844,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/kristalizer-92c93339/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Daat",
+      "document": "README.md",
+      "sha256": "f2fe2d53bfdcd831227e83fc73c4dec85ff6e8feda1fa82dfba3e2b85dc811c3",
+      "bytes": 14829,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/daat-5aa95fe3/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Katalyse",
+      "document": "README.md",
+      "sha256": "7b700aadb5272e4606faafdadd00976236c9c6e479cf6add775d7a5d5be6175a",
+      "bytes": 6299,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/katalyse-a98a1737/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Konnaxion",
+      "document": "README.md",
+      "sha256": "a0638151b1ae8073e6ebccc16b0edad2e3eeb94b1255e961b4d62587423b966a",
+      "bytes": 23527,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/konnaxion-ec9cb6bd/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Orgo",
+      "document": "README.md",
+      "sha256": "43b5050baa59d0a1068a43843bfa0e7e5065eded22b2158d142739ab37cc80cc",
+      "bytes": 9219,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/orgo-f3c6e92d/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Kor",
+      "document": "README.md",
+      "sha256": "e9f5d638665360c81a18385f550b9a5806588f1a2736f906fde351c92323761f",
+      "bytes": 3755,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/kor-9c71fc56/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/KeyFlow",
+      "document": "README.md",
+      "sha256": "0d1442e3e0de42a36d7951e96424be25d7ee1bb3f48844f807ba7bd529c806fe",
+      "bytes": 2209,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/keyflow-8c6761a2/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Koali-Spaces",
+      "document": "README.md",
+      "sha256": "e63a126ddf4dd48a8fcec97ea685a05c05ae2735b49feb535017223f6c3453a5",
+      "bytes": 8340,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/koali-spaces-21ba902c/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Koali-Scenario-Mosaic",
+      "document": "README.md",
+      "sha256": "ca4fbfc1844b3162991bf3cdcd57d32e0ab936c638e8c0ee07b03b345aa51424",
+      "bytes": 7909,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/koali-scenario-mosaic-04a751ef/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/kOA-Doc-Server",
+      "document": "README.md",
+      "sha256": "7147fa474ac4b7f2d95602de73b0f34c1879ed6a07c9a159c1d92cbf801587f4",
+      "bytes": 21749,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/koa-doc-server-21bfa667/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
+      "document": "README.md",
+      "sha256": "aed7ceabb4869c36e838c9114b6d7ac192e64e7bd81bbe25623ad6c80190197a",
+      "bytes": 39456,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/koa-digital-ecosystem-github-audit-075aead2/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/kOADiag",
+      "document": "README.md",
+      "sha256": "f79cfa1a3c74be4512fd64c3dc1166351872422a839a145e4fafa0c4885cc318",
+      "bytes": 4052,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/koadiag-22cd7109/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/SemantiK-Architect",
+      "document": "README.md",
+      "sha256": "bf5bb6cec88134e2ef2184a66371b4cead4663157dfd785c7b111b36e8ce45be",
+      "bytes": 9750,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/semantik-architect-02b30d24/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/SemantiK_Runtime_Orchestrator",
+      "document": "README.md",
+      "sha256": "2808c0fad615f823b087d6dc2b620c19c89af1b7c90cec8515040aff990f7998",
+      "bytes": 3075,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/semantik_runtime_orchestrator-be366348/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Spek",
+      "document": "README.md",
+      "sha256": "4207dcb1af2782aa967baa74e0ccaa35f9614ef93f85844af79b8f6e189a5c3e",
+      "bytes": 22809,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/spek-907a856d/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Ekole",
+      "document": "README.md",
+      "sha256": "eb92a7bf161dc0248065d5e18bfa2ec148668fac46ad7deeadb97da2b1a442cf",
+      "bytes": 5258,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/ekole-fa066701/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Inkuisite",
+      "document": "README.md",
+      "sha256": "98cf4bddf999fbf2640edda5940c4873bb804aa0e8bf35217045cb6336628f55",
+      "bytes": 7013,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/inkuisite-4a060161/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Klinik",
+      "document": "README.md",
+      "sha256": "3bd3b020abf93aaebf25cd5eeb95550027f3bd7a7ba15f2f22d205ca44525660",
+      "bytes": 6029,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/klinik-14e13fd0/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Klinik-Pathos-Diag",
+      "document": "README.md",
+      "sha256": "5581505d909b7846bdc4a1327cd3df9990a8eecb7f535ae7711e96943d82987a",
+      "bytes": 2007,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/klinik-pathos-diag-b2400be1/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/kOA-UI_Design-Definition",
+      "document": "README.md",
+      "sha256": "94d59b173834211936f6aa39acdafb05c66877411f770d714bc02f5ff8d115de",
+      "bytes": 8386,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/koa-ui_design-definition-55e793ee/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/LattiK",
+      "document": "README.md",
+      "sha256": "ba6a29aa24f75cb1445c20df2f424f288fdd893f10ab1bdaf121797b513a012d",
+      "bytes": 4264,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/lattik-6b5f05f6/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Khorus",
+      "document": "README.md",
+      "sha256": "53af94b3f85110f77b9326595d81cd23bf481d5702f58a488bb1d85f0bd7b0dd",
+      "bytes": 12172,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/khorus-79a805d6/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Univers-Cite-Chretienne",
+      "document": "README.md",
+      "sha256": "818473100d2b561df96535b6ec243c0a4ca7dea57edaace40d3845767abbcb22",
+      "bytes": 8643,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/univers-cite-chretienne-30bc766b/documents/README.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Klinik",
+      "document": "docs/CONSOLIDATION.md",
+      "sha256": "ae92758df67685f2aa2648335ce9ee8d64c698b3f85e9dfdb28c039ebc53f24c",
+      "bytes": 1108,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/klinik-14e13fd0/documents/docs/CONSOLIDATION.md"
+    },
+    {
+      "repository": "Rejean-McCormick/Mediatheque",
+      "document": "docs/TEXTOMETRY_ARCHITECTURE.md",
+      "sha256": "28e92f70972700c67e1d805faadc485742b5c417419582ffd9e49e3abafa1144",
+      "bytes": 15110,
+      "classification": "OBSERVED_DOCUMENTARY_SNAPSHOT",
+      "archive_member": "projets/mediatheque-e35ba7a1/documents/docs/TEXTOMETRY_ARCHITECTURE.md"
+    }
+  ],
+  "notes": [
+    "Archive index and manifest describe local document selection, not the complete code inventory or live GitHub.",
+    "All manifest-listed original file bytes matched the SHA-256 values; integrity is not document accuracy, code conformity, owner qualification or runtime evidence.",
+    "The supplied export lists the pre-Workflow/Wormhole documentary catalogue; absence of a registered item is not a retirement or failed deployment.",
+    "No raw documentary corpus, local root list, credential, private routing or corpus material copied into this ledger."
+  ],
+  "owner_git_revisions_verified_from_export": false,
+  "qualification_authority": false,
+  "publication_authority": false
+}

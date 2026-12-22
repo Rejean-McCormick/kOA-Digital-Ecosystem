@@ -11,6 +11,8 @@
 
 This repository documents **the intended final kOA system-of-systems architecture**: products, responsibilities, interfaces, user journeys, release and activation gates, and the code changes required to reach that design. It remains a **C0 coordination repository**, not the owner of a product’s semantic or operational state.
 
+**Read the [ecosystem navigation guide](docs/guide/README.md)** for a task-first introduction, the [repository navigator](docs/guide/portfolio.md) and [21 December documentary landscape](docs/guide/current-landscape.md). These views cover additional owner projects and companions without changing the formal 55-role target.
+
 **Start with [the cumulative final-system functional chains](docs/target/functional-chains/README.md)**, [the final-system architecture](docs/target/README.md), [the target ownership model](docs/target/architecture.md), [all 55 repository roles](docs/target/PORTFOLIO.md), [26 target interfaces](docs/target/BOUNDARIES.md), and [the code-alignment instructions](docs/target/CODE_ALIGNMENT_INSTRUCTIONS.md), plus [the 53-snapshot reconciliation](docs/target/SNAPSHOT_RECONCILIATION.md). **Target design is not proof of deployment**; compare [the available maturity evidence](docs/status/current.md) before asserting that an integration is operational.
 
 [November 2026 owner-branch source consolidation](docs/integration/2026-11-09-branch-consolidation.md) records nine offline deliveries covering 46 registered repositories, the missing branch 05 and still-unqualified owner handoffs. This is not a deployment status update.
@@ -30,7 +32,7 @@ Use these views together:
 - **Layer model** — conceptual classification/orientation only: [`docs/3-Layer-Model/README.md`](docs/3-Layer-Model/README.md)
 - **Repository inventory** — current kOA repository perimeter: [`docs/inventory/README.md`](docs/inventory/README.md)
 - **[LattiK](https://github.com/Rejean-McCormick/LattiK)** — proposed crystalline knowledge navigation and recursive complexity management; [owner boundaries and qualification gates](docs/2-Technical-Reference/40-integration/lattik/README.md) · [owner Wiki](https://github.com/Rejean-McCormick/LattiK/wiki). Registered outside the existing 55-role baseline; not a qualified integration.
-- **Documentation, diagnostics and audit hinges** — **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)** ([public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)); verified repository identities, local checkout declarations, authority boundaries, and related tools: [ecosystem tooling map](docs/inventory/ECOSYSTEM_TOOLING.md). The 55-entry C0 inventory and 53-role final-system design remain unchanged.
+- **Documentation, diagnostics and audit hinges** — **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit)** ([public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)); verified repository identities, local checkout declarations, authority boundaries, and related tools: [ecosystem tooling map](docs/inventory/ECOSYSTEM_TOOLING.md). The 55-role target baseline is unchanged by companion registration; the historical 53-snapshot ledger remains separate.
 - **Local development ports (proposed)** — C0 [versioned registry](config/local-dev-ports.v1.json), [policy](docs/2-Technical-Reference/50-operations/local-development-ports.md) and [owner migration gates](docs/2-Technical-Reference/50-operations/owner-port-migration.md). These are target allocations, not deployed listeners.
 - **diK & Kristalizer mapping** — snapshot-backed local roots and proposed lexical/authoring handoffs: [`docs/2-Technical-Reference/40-integration/dik-kristalizer/README.md`](docs/2-Technical-Reference/40-integration/dik-kristalizer/README.md)
 
@@ -141,11 +143,11 @@ The [public target metadata export](docs/target/public-architecture.v1.json) is 
 
 The [offline v4 integration report](docs/integration/FINAL_SYSTEM_INTEGRATION_2026-11-09.md) records the central/wiki reconciliation and its limits.
 
-The final-system corpus under [`docs/target/functional-chains/`](docs/target/functional-chains/README.md) is also exportable as **47 linked GitHub Wiki pages** without forking the source of truth. See the [wiki synchronization and publication procedure](docs/wiki/README.md) and run `python scripts/render_target_wiki.py --validate` before publishing either repository. The wiki is a second Git repository and will not update merely because the central repository changes.
+The final-system corpus under [`docs/target/functional-chains/`](docs/target/functional-chains/README.md) is also exportable as **linked GitHub Wiki pages** (including the task-oriented guide) without forking the source of truth. See the [wiki synchronization and publication procedure](docs/wiki/README.md) and run `python scripts/render_target_wiki.py --validate` before publishing either repository. The wiki is a second Git repository and will not update merely because the central repository changes.
 
 The [GitHub Wiki](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki) is a navigational explanation of this repository, **not a separate source of truth**. For current engineering claims, consult `docs/status/current.md` and the owner-specific contract/evidence pages. Keep dated wiki status pages as historical records; do not reinterpret the frozen Kristal v6/IK v2/UCKK lane as the latest v9/v10 release.
 
-The 2026-10-27 documentation reconciliation is summarized in [wiki synchronization notes](docs/status/wiki-synchronization-2026-10-27.md). Remote wiki publication and current GitHub HEAD are **not verified** by the supplied ZIP snapshots.
+The 2026-10-27 documentation reconciliation is summarized in [wiki synchronization notes](docs/status/wiki-synchronization-2026-10-27.md). Remote wiki publication and GitHub HEAD are **not verified by ZIP snapshots**; the dated landscape records separately observed central GitHub metadata.
 
 ## Start here
 

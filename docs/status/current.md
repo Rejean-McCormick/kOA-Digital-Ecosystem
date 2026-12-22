@@ -1,5 +1,7 @@
 # kOA ecosystem maturity map
 
+**21 December 2026 cross-reference:** the [current documentary landscape](../guide/current-landscape.md) separates the latest C0 inventory, the PARTIAL Doc Server export, owner README observations and dated qualification records. The [task-oriented guide](../guide/README.md) explains the current work paths without promoting design or deployment claims. The earlier maturity tables and versioned compatibility lanes below are time-scoped.
+
 **Dated private-hosting supplement (2026-12-18):** [Kristal federation coordination](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md) records the separate Manager routing and Bootstrap host-adoption paths. It does not promote publication, C1/C2/C3 qualification or production readiness. Historical table entries below remain time-scoped.
 
 <!-- koa-docs-validation-2026-11-27 -->
@@ -32,7 +34,7 @@ specified / architected
     ≠ production-proven
 ```
 
-## Current maturity map
+## Historical maturity map and scoped baseline
 
 | System / boundary | Architecture / contracts | Implementation / qualification | Ecosystem integration | Production / operational caution |
 |---|---|---|---|---|

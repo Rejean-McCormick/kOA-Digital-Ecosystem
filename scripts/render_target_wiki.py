@@ -34,10 +34,14 @@ def page_name(relative: Path) -> str:
         "docs/target/functional-chains/README.md": "Functional-Chains",
         "docs/status/current.md": "Implementation-Status",
         "docs/inventory/README.md": "Repository-Inventory",
+        "docs/guide/README.md": "Ecosystem-Guide",
     }
     if s in explicit:
         return explicit[s]
     base = Path(s).stem
+    if s.startswith("docs/guide/"):
+        # Task-oriented reader guides are separate from the normative target.
+        return "Guide-" + "-".join(relative.relative_to("docs/guide").with_suffix("").parts)
     if s.startswith("docs/target/functional-chains/chains/"):
         return base
     if s.startswith("docs/target/functional-chains/"):
@@ -50,7 +54,7 @@ def page_name(relative: Path) -> str:
 
 
 def build_map(root: Path = ROOT) -> dict[Path, str]:
-    files = sorted((root / "docs/target").rglob("*.md")) + [
+    files = sorted((root / "docs/target").rglob("*.md")) + sorted((root / "docs/guide").rglob("*.md")) + [
         root / "docs/status/current.md", root / "docs/inventory/README.md"
     ]
     mapping = {f.resolve(): page_name(f.relative_to(root)) for f in files}

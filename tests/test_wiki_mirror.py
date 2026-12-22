@@ -19,7 +19,10 @@ class WikiMirrorTests(unittest.TestCase):
         expected = list((ROOT / "docs/target").rglob("*.md"))
         for f in expected:
             self.assertIn(f.resolve(), self.mapping)
-        self.assertEqual(len(self.pages), len(expected) + 2)
+        guide = list((ROOT / "docs/guide").rglob("*.md"))
+        for f in guide:
+            self.assertIn(f.resolve(), self.mapping)
+        self.assertEqual(len(self.pages), len(expected) + len(guide) + 2)
 
     def test_all_24_functional_chains_are_mirrored(self):
         self.assertEqual(len(list((ROOT / "docs/target/functional-chains/chains").glob("FC-*.md"))), 24)
