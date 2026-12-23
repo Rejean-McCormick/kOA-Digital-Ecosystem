@@ -18,8 +18,16 @@ class EcosystemGuideTests(unittest.TestCase):
         extra = MODULE.load(ROOT, "docs/inventory/additional-repositories.v1.json")
         rows = [r["github_repo"] for r in MODULE.load(ROOT, "docs/inventory/repositories.json") + extra["repositories"] + MODULE.load(ROOT, "docs/inventory/companion-tools.v1.json")["repositories"]]
         rows += [r["id"] for r in extra["local_snapshot_repositories"]]
+        policy = MODULE.load(ROOT, "docs/inventory/documentary-sources.v1.json")
+        archived = {x["catalog_identity"].casefold() for x in policy["observations"]
+                    if x["status"] == "archived"}
+        retired = {n for n in rows if n.casefold() in archived}
+        self.assertEqual(retired, {"Rejean-McCormick/MediKristal",
+                                   "Rejean-McCormick/MediKristal-LevelUpDiag-"})
         for name in rows:
-            self.assertTrue(any(f"[{name}]" in line or f"`{name}`" in line for line in guide.splitlines()), name)
+            visible = any(f"[{name}]" in line or f"`{name}`" in line
+                          for line in guide.splitlines())
+            self.assertEqual(visible, name not in retired, name)
         self.assertEqual(len(rows), len(set(s.casefold() for s in rows)))
         self.assertNotRegex(guide, r"[A-Za-z]:\\\\")
         self.assertIn("not another", (ROOT / "docs/guide/README.md").read_text(encoding="utf-8"))
