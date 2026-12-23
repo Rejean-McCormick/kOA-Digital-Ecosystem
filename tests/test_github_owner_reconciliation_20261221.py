@@ -29,6 +29,13 @@ class OwnerReconciliationTests(unittest.TestCase):
                     continue
                 self.assertNotIn(key, identities)
                 identities[key] = section
+        # Reconcile the observation dated 2026-12-21 against the 2026-12-22
+        # rename/split, without changing its historical IDs or counts.
+        aliases = {
+            'rejean-mccormick/koa-digital-ecosystem-github-audit': 'rejean-mccormick/koa-audit',
+            'rejean-mccormick/koa-digital-ecosystem-github-audit.wiki': 'rejean-mccormick/koa-audit.wiki',
+        }
+        normalize = lambda identity: aliases.get(identity.casefold(), identity.casefold())
         obs = self.ledger['remote_observations']
         self.assertEqual(len(obs), 115)
         self.assertEqual(len({r['github_repository_id'] for r in obs}), 115)
@@ -36,12 +43,12 @@ class OwnerReconciliationTests(unittest.TestCase):
         self.assertTrue(all(r['visibility'] == 'public' for r in obs))
         self.assertEqual(sum(r['archived'] for r in obs), 3)
         for r in obs:
-            self.assertEqual(identities[r['github_repo'].casefold()], r['inventory_section'])
+            self.assertEqual(identities[normalize(r['github_repo'])], r['inventory_section'])
         self.assertEqual(sum(r['inventory_section'] == 'canonical' for r in obs), 55)
         unconfirmed = self.ledger['unconfirmed_declared_non_wiki']
         wikis = self.ledger['declared_wiki_checkouts_excluded']
-        expected = set(identities) - {r['github_repo'].casefold() for r in obs}
-        self.assertEqual(expected, {r['github_repo'].casefold() for r in unconfirmed} | {r.casefold() for r in wikis})
+        expected = set(identities) - {normalize(r['github_repo']) for r in obs}
+        self.assertEqual(expected, {normalize(r['github_repo']) for r in unconfirmed} | {normalize(r) for r in wikis} | {'rejean-mccormick/koa-graph'})
         self.assertEqual(len(unconfirmed), 8)
         self.assertTrue(all(r['http_status'] == 404 and r['local_observation_retained'] for r in unconfirmed))
         self.assertEqual(len(wikis), 35)
@@ -50,7 +57,7 @@ class OwnerReconciliationTests(unittest.TestCase):
         remote = self.sections['remote_identity_observations']
         self.assertEqual(len(remote), 11)
         self.assertEqual(sum(len(self.sections[k]) for k in ('canonical','additional','companion')) +
-                         len(self.additional['local_snapshot_repositories']), 99)
+                         len(self.additional['local_snapshot_repositories']), 100)
         by = {r['github_repo']: r for r in self.ledger['remote_observations']}
         for r in remote:
             matched = by[r['github_repo']]
@@ -80,7 +87,7 @@ class OwnerReconciliationTests(unittest.TestCase):
             if row['reported_local_root']:
                 self.assertIn(row['reported_local_root'],rendered)
                 self.assertNotIn(row['reported_local_root'],guide)
-        self.assertIn('99 declared code roots',guide)
+        self.assertIn('100 declared code roots',guide)
         self.assertIn('115 public owner repositories',guide)
         self.assertNotIn('C:\\mycode',guide)
 

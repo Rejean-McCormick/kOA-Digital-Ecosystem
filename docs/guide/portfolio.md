@@ -4,7 +4,7 @@
 
 This is a reader-oriented projection of the existing inventory and target portfolio. It does not create a new register, admit a project to the architecture, certify a Git identity or authorize a Git operation. Local filesystem paths, raw snapshots, restricted host routing, credentials and deployment claims are intentionally omitted.
 
-**55 canonical target roles · 30 additional Git identities · 3 engineering companions · 11 explicit local-only code roots = 99 declared code roots.**
+**55 canonical target roles · 30 additional Git identities · 4 engineering companions · 11 explicit local-only code roots = 100 declared code roots.**
 
 Use the [guide](README.md) for task-based routes, [canonical portfolio](../target/PORTFOLIO.md) for formal role coverage, [inventory](../inventory/README.md) for declared paths/status, and [evidence](current-landscape.md) for dated observations.
 
@@ -111,8 +111,9 @@ These rows are outside the 55-role architecture baseline. An external namespace 
 
 | Repository | Declared role |
 |---|---|
-| [Rejean-McCormick/kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) | Local static repository audit, read-only remote GitHub observation, independent aggregate dashboard and dated graph publication |
+| [Rejean-McCormick/kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) | Private audit orchestration, local and remote read-only observations, evidence and aggregate export |
 | [Rejean-McCormick/kOA-Doc-Server](https://github.com/Rejean-McCormick/kOA-Doc-Server) | Local documentation browser, AI documentation viewer, wiki reader, RepoSurveyor launcher and provenance-aware ZIP exporter |
+| [Rejean-McCormick/kOA-Graph](https://github.com/Rejean-McCormick/kOA-Graph) | Public read-only architecture, documentation graph and approved aggregate projection |
 | [Rejean-McCormick/kOADiag](https://github.com/Rejean-McCormick/kOADiag) | Cross-repository static boundaries, API and event observations, C0 port probes, IK contract checks, provenance-scoped E2E evidence and optional isolated test-only validation |
 
 ## Local-only code capture identities
@@ -135,7 +136,7 @@ These are disclosed identifiers from the existing C0 registry, not new GitHub UR
 
 ## GitHub identity reconciliation — outside the selected code scope
 
-The dated observation covers **115 public owner repositories**, including 3 archived repositories. All observed identities are represented in the existing registers; 11 were added as remote identity observations, not selected code roots. A repository's archive flag does not establish its implementation maturity.
+The dated observation covers **115 public owner repositories**, including 3 archived repositories. The former kOA-Digital-Ecosystem-GitHub-Audit identity now corresponds to kOA-Audit; kOA-Graph is a subsequent separate registration; 11 were added as remote identity observations, not selected code roots. A repository's archive flag does not establish its implementation maturity.
 
 | Repository | Relationship | GitHub state |
 |---|---|---|

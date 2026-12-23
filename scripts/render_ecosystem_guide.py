@@ -90,7 +90,7 @@ def render(root: Path = ROOT) -> str:
         counts = evidence["counts"]
         lines.extend(["", "## GitHub identity reconciliation — outside the selected code scope", "",
                       f"The dated observation covers **{counts['observed_owner_repositories']} public owner repositories**, "
-                      f"including {counts['archived']} archived repositories. All observed identities are represented in the existing registers; "
+                      f"including {counts['archived']} archived repositories. The former kOA-Digital-Ecosystem-GitHub-Audit identity now corresponds to kOA-Audit; kOA-Graph is a subsequent separate registration; "
                       f"{counts['new_remote_identity_observations']} were added as remote identity observations, not selected code roots. "
                       "A repository's archive flag does not establish its implementation maturity.", "",
                       "| Repository | Relationship | GitHub state |", "|---|---|---|"])
