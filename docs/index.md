@@ -48,7 +48,7 @@ The GitHub Wiki is a secondary navigation surface. The [2026-10-27 wiki reconcil
 - [Repository inventory](inventory/README.md)
 - [Companion engineering tools](inventory/ECOSYSTEM_TOOLING.md)
 - [Kristal diagnostic identities and authority](inventory/KRISTAL_DIAGNOSTICS.md) — historical consolidation, independent examiner and local navigation observation.
-- **[Public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** — [audit repository, operations and dated observations](inventory/GITHUB_AUDIT.md); not product qualification.
+- **[Public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations)** — [audit repository, operations and dated observations](inventory/GITHUB_AUDIT.md); not product qualification.
 
 ## Start here
 

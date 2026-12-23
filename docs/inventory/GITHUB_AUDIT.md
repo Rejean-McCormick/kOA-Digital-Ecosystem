@@ -1,6 +1,6 @@
 # kOA GitHub Audit — companion observation and public dashboard
 
-**[Open the public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** · [Owner repository](https://github.com/Rejean-McCormick/kOA-Audit) · [Weekly observation workflow](https://github.com/Rejean-McCormick/kOA-Audit/actions/workflows/observe.yml)
+**[Open the public kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations)** · [Owner repository](https://github.com/Rejean-McCormick/kOA-Audit) · [Weekly observation workflow](https://github.com/Rejean-McCormick/kOA-Audit/actions/workflows/observe.yml)
 
 ## Role and ownership
 

@@ -38,13 +38,13 @@ Use these views together:
 - **Layer model** — conceptual classification/orientation only: [`docs/3-Layer-Model/README.md`](docs/3-Layer-Model/README.md)
 - **Repository inventory** — current kOA repository perimeter: [`docs/inventory/README.md`](docs/inventory/README.md)
 - **[LattiK](https://github.com/Rejean-McCormick/LattiK)** — proposed crystalline knowledge navigation and recursive complexity management; [owner boundaries and qualification gates](docs/2-Technical-Reference/40-integration/lattik/README.md) · [owner Wiki](https://github.com/Rejean-McCormick/LattiK/wiki). Registered outside the existing 55-role baseline; not a qualified integration.
-- **Documentation, diagnostics and audit hinges** — **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Audit)** ([public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)); verified repository identities, local checkout declarations, authority boundaries, and related tools: [ecosystem tooling map](docs/inventory/ECOSYSTEM_TOOLING.md). The 55-role target baseline is unchanged by companion registration; the historical 53-snapshot ledger remains separate.
+- **Documentation, diagnostics and audit hinges** — **[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)**, **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** and **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Audit)** ([public dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations)); verified repository identities, local checkout declarations, authority boundaries, and related tools: [ecosystem tooling map](docs/inventory/ECOSYSTEM_TOOLING.md). The 55-role target baseline is unchanged by companion registration; the historical 53-snapshot ledger remains separate.
 - **Local development ports (proposed)** — C0 [versioned registry](config/local-dev-ports.v1.json), [policy](docs/2-Technical-Reference/50-operations/local-development-ports.md) and [owner migration gates](docs/2-Technical-Reference/50-operations/owner-port-migration.md). These are target allocations, not deployed listeners.
 - **diK & Kristalizer mapping** — snapshot-backed local roots and proposed lexical/authoring handoffs: [`docs/2-Technical-Reference/40-integration/dik-kristalizer/README.md`](docs/2-Technical-Reference/40-integration/dik-kristalizer/README.md)
 
 ## Public ecosystem audit
 
-**[Open the live kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** — the independent GitHub Audit companion exposes approved aggregate observations and dated graph publications. [Audit tooling and operating evidence](docs/inventory/GITHUB_AUDIT.md) describes the local Windows audit, weekly read-only GitHub observation, publication boundary and limits. Observation is not product qualification.
+**[Open the live kOA audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations)** — the independent GitHub Audit companion exposes approved aggregate observations and dated graph publications. [Audit tooling and operating evidence](docs/inventory/GITHUB_AUDIT.md) describes the local Windows audit, weekly read-only GitHub observation, publication boundary and limits. Observation is not product qualification.
 
 ## Purpose
 
@@ -143,7 +143,7 @@ The [public target metadata export](docs/target/public-architecture.v1.json) is 
 
 ### Local documentation and diagnostic workspaces
 
-**[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)** reads owner documentation, independent wiki checkouts, proposed AI navigation, and on-demand RepoSurveyor engineering profiles. **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** examines cross-repository interfaces, declared C0 services, and scoped evidence without promoting a proof. **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Audit)** observes local repository code and GitHub metadata in separate modes, with an independently published [public dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/). All three are companion tools, **not new C0 product owners**. See the [companion inventory and hinge map](docs/inventory/ECOSYSTEM_TOOLING.md), with a separate reader [wiki tooling page](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki/Ecosystem-Tooling).
+**[kOA Doc Server](https://github.com/Rejean-McCormick/kOA-Doc-Server)** reads owner documentation, independent wiki checkouts, proposed AI navigation, and on-demand RepoSurveyor engineering profiles. **[kOADiag](https://github.com/Rejean-McCormick/kOADiag)** examines cross-repository interfaces, declared C0 services, and scoped evidence without promoting a proof. **[GitHub Audit](https://github.com/Rejean-McCormick/kOA-Audit)** observes local repository code and GitHub metadata in separate modes, with an independently published [public dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations). All three are companion tools, **not new C0 product owners**. See the [companion inventory and hinge map](docs/inventory/ECOSYSTEM_TOOLING.md), with a separate reader [wiki tooling page](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki/Ecosystem-Tooling).
 
 
 
@@ -231,3 +231,7 @@ See the [dated private-hosting federation coordination note](docs/integration/KR
 ## Klinik and Pathos repository alignment (2026-12-19)
 
 The medical-domain workspace now declares three distinct source repositories: [Klinik](https://github.com/Rejean-McCormick/Klinik), [Pathos](https://github.com/Rejean-McCormick/Pathos), and [Klinik-Pathos-Diag](https://github.com/Rejean-McCormick/Klinik-Pathos-Diag). The two newly registered Git identities replace four former local-only capture roots. See [current repository paths and wiki addresses](docs/inventory/KLINIK_TRANSITION.md) and the [dated reconciliation](docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json). The 55-role architecture baseline is unchanged; the inventory records identity and paths rather than deployment, semantic admission or clinical qualification.
+
+<!-- koa-public-audit-links:begin -->
+**Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
+<!-- koa-public-audit-links:end -->
