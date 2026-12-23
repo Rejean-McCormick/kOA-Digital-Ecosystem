@@ -1,0 +1,27 @@
+{
+  "status": "UNAPPROVED",
+  "registry_sha256": "1a8e898a927ecfc7be72e9323d23043a3f7b2449d05a07432aa45822a356dee5",
+  "entries": 103,
+  "references": {
+    "docs/2-Technical-Reference/40-integration/contract-map.md": {
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "baseline": "127a96fa699cdf75bef0f95296057e1c915e3cdcd0dbda358386479440cb9b3a",
+      "observed": "2688b098cac5188f26bf2907aa7a06c084aba553061d6cbbbe78fe7b15ccb0b5"
+    },
+    "docs/2-Technical-Reference/40-integration/orchestration-c0/interfaces.json": {
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "baseline": "3e925e02214f574b243de412c1e0186c8cc6f395d355e01ff0e896cfdded0e8f",
+      "observed": "b1aa620e890acb648aef9b97f5ac02cf143498161857648a1c2c74b927ee7704"
+    },
+    "docs/2-Technical-Reference/90-reference/adr/adr-0010-interaction-kernel-boundary.md": {
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "baseline": "b347adc84834cf46e8d624beadcbae61577cded44fb3d3e4c1146218e30e92ff",
+      "observed": "0bef5e0992be65963ea9f7ae1e666807d41746c9d85fe34b5bbbf2e420bd2fa3"
+    },
+    "docs/2-Technical-Reference/10-system/authority-map.md": {
+      "owner": "Rejean-McCormick/kOA-Digital-Ecosystem",
+      "baseline": "5044cf04b7f25ca2b20907cd0db8a563f5da34781e760d4876c6f02d690644db",
+      "observed": "8524b0a3e418dd22c1facbefe6c2f8f4d32a7d675723fd159c070bd7cc3103a8"
+    }
+  }
+}

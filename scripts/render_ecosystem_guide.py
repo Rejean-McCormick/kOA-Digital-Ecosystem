@@ -42,6 +42,9 @@ def render(root: Path = ROOT) -> str:
         url = r.get("github_url")
         # Do not advertise unverified remote availability as a confirmed link.
         return f"[{ident}]({url})" if url and r.get("scope") != "UNKNOWN" else f"`{ident}` (declared; remote unverified)"
+    policy = load(root, 'docs/inventory/documentary-sources.v1.json')
+    retired = {r['catalog_identity'].casefold() for r in policy['observations'] if r['status'] == 'archived'}
+    retired_count = sum(r['github_repo'].casefold() in retired for r in canonical + additional + companions)
     n = len(canonical) + len(additional) + len(companions) + len(local)
     lines = [
         "# Repository navigator — the declared ecosystem",
@@ -53,7 +56,7 @@ def render(root: Path = ROOT) -> str:
         "Local filesystem paths, raw snapshots, restricted host routing, credentials and deployment claims are intentionally omitted.",
         "",
         f"**{len(canonical)} canonical target roles · {len(additional)} additional Git identities · "
-        f"{len(companions)} engineering companions · {len(local)} explicit local-only code roots = {n} declared code roots.**",
+        f"{len(companions)} engineering companions · {len(local)} explicit local-only code roots = {n} declared historical/current roots; {n - retired_count} selectable roots.**",
         "",
         "Use the [guide](README.md) for task-based routes, [canonical portfolio](../target/PORTFOLIO.md) for formal role coverage, "
         "[inventory](../inventory/README.md) for declared paths/status, and [evidence](current-landscape.md) for dated observations.",
@@ -66,13 +69,18 @@ def render(root: Path = ROOT) -> str:
         "|---|---|---|",
     ]
     for r in sorted(target, key=lambda x: (x["family"], x["repository"].casefold())):
+        if r["repository"].casefold() in retired:
+            continue
         lines.append(f"| {label(by[r['repository']])} | {cell(r['family'].replace('_', ' '))} | {cell(r['target_role'])} |")
     lines.extend(["", "## Additional owner and selected reference identities", "",
                   "These rows are outside the 55-role architecture baseline. An external namespace is not a kOA owner; a declared remote is not a new qualified integration.", "",
                   "| Repository | Declared role or relationship |",
                   "|---|---|"])
     for r in sorted(additional, key=lambda x: (x["github_repo"].casefold())):
+        if r["github_repo"].casefold() in retired:
+            continue
         lines.append(f"| {label(r)} | {cell(r.get('role', 'Declared additional identity'))} |")
+    lines.extend(["", "Retired medical identities are excluded from current selections; see [Klinik transition](../inventory/KLINIK_TRANSITION.md) for historical evidence."])
     lines.extend(["", "## Engineering companion tools", "",
                   "| Repository | Declared role |",
                   "|---|---|"])

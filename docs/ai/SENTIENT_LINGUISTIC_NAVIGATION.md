@@ -1,3 +1,7 @@
+<!-- koa-lexical-patrimony-20261223:begin -->
+> **Actualisation linguistique — 23 décembre 2026.** Le patrimoine lexical est désormais inventorié avec sources datées, chemins et accès existants. C0 reste autorité de localisation des dépôts; la feuille de route distingue l’existant du complément proposé. Lire [le guide du patrimoine lexical et des compléments](../2-Technical-Reference/40-integration/multilingual/RESSOURCES_LEXICALES_ET_COMPLEMENT_2026-12-23.md) avant ce chantier. Les contrats propriétaires, verrous, pins et décisions explicites restent prioritaires. Aucun build, test terrain, admission, activation ou publication n’est déclenché par cette note.
+<!-- koa-lexical-patrimony-20261223:end -->
+
 # Navigation IA — kOA-Digital-Ecosystem / SenTient et ressources linguistiques
 
 **Commencer ici uniquement pour ce chantier.** Conserver la priorité d'AGENTS, pins/locks et contrats propriétaires. La présente navigation est un index, pas une autorisation. Pour un autre chantier utiliser les routes existantes.

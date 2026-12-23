@@ -4,7 +4,7 @@
 
 This is a reader-oriented projection of the existing inventory and target portfolio. It does not create a new register, admit a project to the architecture, certify a Git identity or authorize a Git operation. Local filesystem paths, raw snapshots, restricted host routing, credentials and deployment claims are intentionally omitted.
 
-**55 canonical target roles · 30 additional Git identities · 4 engineering companions · 11 explicit local-only code roots = 100 declared code roots.**
+**55 canonical target roles · 30 additional Git identities · 4 engineering companions · 11 explicit local-only code roots = 100 declared historical/current roots; 98 selectable roots.**
 
 Use the [guide](README.md) for task-based routes, [canonical portfolio](../target/PORTFOLIO.md) for formal role coverage, [inventory](../inventory/README.md) for declared paths/status, and [evidence](current-landscape.md) for dated observations.
 
@@ -27,7 +27,6 @@ The roles below are design descriptions from the canonical portfolio, not eviden
 | [Rejean-McCormick/LevelUpDiag-kOA-Linux](https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux) | diagnostics | Independent platform profile and release-readiness diagnostics; no permission to deploy. |
 | [Rejean-McCormick/LevelUpDiag-Orgo](https://github.com/Rejean-McCormick/LevelUpDiag-Orgo) | diagnostics | Independent tests and diagnostics of Orgo operational effects and task lifecycles. |
 | [Rejean-McCormick/LevelUpDiag_SemantiK-Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) | diagnostics | Independent tests and language-runtime qualification for SemantiK Architect profiles. |
-| [Rejean-McCormick/MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | diagnostics | Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification. |
 | [Rejean-McCormick/Klinik](https://github.com/Rejean-McCormick/Klinik) | domain application | Clinical reasoning through cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization; intended read-only consumption of Kristal Pathologie, subject to independent clinical authorization. |
 | [Rejean-McCormick/Akor](https://github.com/Rejean-McCormick/Akor) | education | Collaborative educational missions and role-based learning experiences; real operational Tasks remain owned by Orgo. |
 | [Rejean-McCormick/Ekole](https://github.com/Rejean-McCormick/Ekole) | education | Curriculum-neutral learning engine and student/teacher experience; institution and Moodle data stay separate. |
@@ -101,11 +100,12 @@ These rows are outside the 55-role architecture baseline. An external namespace 
 | [Rejean-McCormick/LattiK](https://github.com/Rejean-McCormick/LattiK) | Recursive crystalline knowledge navigation and strategic acquisition maps (proposed) |
 | [Rejean-McCormick/LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) | Local documentary and code-capture checkout; no new architectural role or qualification inferred. |
 | [Rejean-McCormick/Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) | Private local Catholic research instance and acquisition/textometry tooling; no corpus redistribution grant. |
-| [Rejean-McCormick/MediKristal](https://github.com/Rejean-McCormick/MediKristal) | Independent MediKristal application; separate checkout from its diagnostics and Klinik integration |
 | [Rejean-McCormick/Pathos](https://github.com/Rejean-McCormick/Pathos) | Medical knowledge source intake, deterministic alignment compiler, private semantic staging and read-only medical evidence model; distinct from Klinik patient state. No canonical admission or clinical qualification inferred. |
 | [Rejean-McCormick/Rejean-McCormick](https://github.com/Rejean-McCormick/Rejean-McCormick) | Public GitHub profile and ecosystem atlas; navigation across registered, additional, companion and independent public repositories. Documentary and source capture only; no architecture, product state, contract, publication or qualification authority. |
 | [Rejean-McCormick/UCKK](https://github.com/Rejean-McCormick/UCKK) | Local documentary and code-capture checkout; no new architectural role or qualification inferred. |
 | [Rejean-McCormick/Univers-Cite-Chretienne](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne) | Independent relational encyclopaedia of human thought. Thinkers and authors form the primary view, linking works, sources and concepts; the derived glossary provides transversal navigation. Christian heritage, including a substantial Catholic corpus, is the starting point, not a doctrinal or intellectual boundary. The local_uckk Moodle module is implementation evidence, not an institutional affiliation. |
+
+Retired medical identities are excluded from current selections; see [Klinik transition](../inventory/KLINIK_TRANSITION.md) for historical evidence.
 
 ## Engineering companion tools
 

@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-23",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -408,9 +408,9 @@
     },
     {
       "catalog_identity": "Rejean-McCormick/MediKristal",
-      "status": "active",
+      "status": "archived",
       "local_root": "C:\\mycode\\Kristal\\-MediKristal\\MediKristal",
-      "source": "Operator reported exact current Git checkout and wiki origin on 2026-12-18; workspace parent, delivery copies and Klinik backend are not this repository.",
+      "source": "USER_DECIDED 2026-12-23: obsolete; excluded from current catalogue and code capture. Historical Git identity and snapshot evidence retained; no GitHub archive or deletion inferred.",
       "publication_authority": false,
       "qualification_authority": false,
       "local_origin_observation": {
@@ -421,7 +421,8 @@
         "observed_origin": "Rejean-McCormick/MediKristal",
         "git_head": "UNKNOWN",
         "exact_revision_independently_verified": false
-      }
+      },
+      "lifecycle_decided_on": "2026-12-23"
     },
     {
       "catalog_identity": "LocalSnapshot/Univers-Cite-Catho",
@@ -609,6 +610,35 @@
       "source": "Owner-declared relocation and observed source snapshots; docs/inventory/klinik-repository-reconciliation-2026-12-19.v1.json",
       "code_authority": false,
       "code_capture_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "status": "archived",
+      "source": "USER_DECIDED 2026-12-23: obsolete; excluded from current catalogue and code capture. Historical Git identity and snapshot evidence retained; no GitHub archive or deletion inferred.",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "lifecycle_decided_on": "2026-12-23"
+    },
+    {
+      "catalog_identity": "LocalSnapshot/MediKristal",
+      "status": "archived",
+      "source": "Historical SmartDump alias of retired medical software; USER_DECIDED 2026-12-23. No current capture or selection.",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/LevelUpDiag-MediKristal",
+      "status": "archived",
+      "source": "Historical SmartDump alias of retired medical software; USER_DECIDED 2026-12-23. No current capture or selection.",
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/MediKristal-LevelUpDiag-",
+      "status": "archived",
+      "source": "Historical SmartDump alias of retired medical software; USER_DECIDED 2026-12-23. No current capture or selection.",
       "publication_authority": false,
       "qualification_authority": false
     }

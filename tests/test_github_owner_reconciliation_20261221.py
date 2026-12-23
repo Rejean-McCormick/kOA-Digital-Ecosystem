@@ -87,7 +87,7 @@ class OwnerReconciliationTests(unittest.TestCase):
             if row['reported_local_root']:
                 self.assertIn(row['reported_local_root'],rendered)
                 self.assertNotIn(row['reported_local_root'],guide)
-        self.assertIn('100 declared code roots',guide)
+        self.assertIn('100 declared historical/current roots; 98 selectable roots',guide)
         self.assertIn('115 public owner repositories',guide)
         self.assertNotIn('C:\\mycode',guide)
 

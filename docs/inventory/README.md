@@ -276,3 +276,7 @@ contracts and owner authority stay unchanged. No repository was cloned, pushed,
 published, qualified or activated.
 
 [Validation record and safe overlay instructions](../audit/2026-12-21-github-owner-inventory-validation.md).
+
+## Legacy medical retirement — 2026-12-23
+
+Operator decision: both MediKristal and MediKristal-LevelUpDiag- are obsolete. The documentary lifecycle policy excludes both from active catalogue and code capture; recorded Git identities and historical snapshot evidence are retained. The 100 declared historical/current roots now yield 98 selectable roots (54 canonical, 29 additional Git identities, 4 companions and 11 local-only roots), subject to local availability. See [Klinik transition](KLINIK_TRANSITION.md). No GitHub archive or deletion is performed.

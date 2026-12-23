@@ -443,7 +443,7 @@
       "scope": "PUBLIC",
       "status": "github_verified_operator_reported_local_origin",
       "github_identity_verified_on": "2026-12-18",
-      "role": "Independent MediKristal application; separate checkout from its diagnostics and Klinik integration",
+      "role": "Retired historical application; replaced by Klinik; no current code capture.",
       "local_origin_observation": {
         "status": "USER_REPORTED_GIT_CHECKOUT",
         "date": "2026-12-18",
@@ -469,7 +469,9 @@
           "git_head": "UNKNOWN",
           "exact_revision_independently_verified": false
         }
-      }
+      },
+      "lifecycle": "retired",
+      "lifecycle_decided_on": "2026-12-23"
     },
     {
       "github_repo": "Rejean-McCormick/calendrier-catholique",

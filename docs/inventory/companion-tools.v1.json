@@ -42,7 +42,7 @@
       "name": "kOA-Audit",
       "github_repo": "Rejean-McCormick/kOA-Audit",
       "github_url": "https://github.com/Rejean-McCormick/kOA-Audit",
-      "public_dashboard_url": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/",
+      "public_dashboard_url": "https://rejean-mccormick.github.io/kOA-Graph/index.html#validations",
       "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Audit\\kOA-Audit",
       "identity_status": "github_repository_verified_local_origin_checked_by_migration",
       "evidence": "2026-11-28: operator-reported Windows scan and aggregate sync; Pages deployment run 46097058483 verified; correction PR #6 merged; remote observation run 46146239397 succeeded at ab2e61d11c037cd9080d84590cf0a5dac8e5a344; 55/55 metadata observations, security coverage unknown for all 55.",

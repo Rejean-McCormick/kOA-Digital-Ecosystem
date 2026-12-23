@@ -3,7 +3,7 @@
 > **Generated file:** edit `repositories.json` and run `python scripts/render_repository_inventory.py`.
 > Snapshot-derived local roots and offline records do not verify Git remote, HEAD, public visibility, integration or deployment.
 
-**Repositories in the declared C0 perimeter:** 55.
+**Repositories in the historical/current C0 perimeter:** 55; selectable: 54.
 Source-of-truth for this list: [`repositories.json`](repositories.json).
 Offline code snapshot digests: [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json).
 Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Audit](ECOSYSTEM_TOOLING.md). [Public audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations).
@@ -55,7 +55,7 @@ Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Aud
 | [LevelUpDiag_SemantiK-Architect](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\LevelUpDiag_SemantiK_Architect` | — |
 | [Mediatheque](https://github.com/Rejean-McCormick/Mediatheque) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque` | — |
 | [Mediatheque-blank](https://github.com/Rejean-McCormick/Mediatheque-blank) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque-blank` | — |
-| [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | `github_verified_operator_reported_local_origin` | `C:\mycode\Kristal\-MediKristal\LevelUpDiag-MediKristal` | — |
+| [MediKristal-LevelUpDiag-](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | `retired (historical only)` | `C:\mycode\Kristal\-MediKristal\LevelUpDiag-MediKristal` | — |
 | [Orgo](https://github.com/Rejean-McCormick/Orgo) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo` | — |
 | [Orgo-Worlds](https://github.com/Rejean-McCormick/Orgo-Worlds) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo_Worlds` | — |
 | [SemantiK-Architect](https://github.com/Rejean-McCormick/SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\SemantiK_Architect` | — |
@@ -99,7 +99,7 @@ Source: [`additional-repositories.v1.json`](additional-repositories.v1.json).
 | [LattiK](https://github.com/Rejean-McCormick/LattiK) | `C:\mycode\Kristal\LattiK` | [LattiK.wiki](https://github.com/Rejean-McCormick/LattiK/wiki) · `C:\mycode\Kristal\LattiK.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `user_reported_path_remote_unverified` |
 | [LevelUpDiag](https://github.com/Rejean-McCormick/LevelUpDiag) | `C:\mycode\LevelUpDiag\LevelUpDiag` | — | `github_and_local_origin_observed` |
 | [Mediatheque-Catho](https://github.com/Rejean-McCormick/Mediatheque-Catho) | `C:\mycode\KatholiK\Mediatheque-Catho` | [Mediatheque-Catho.wiki](https://github.com/Rejean-McCormick/Mediatheque-Catho/wiki) · `C:\mycode\KatholiK\Mediatheque-Catho.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `snapshot_root_observed_remote_unverified`; version `acquisition v0.2` · 2026-12-17 · [offline record](docserver-ucc-chretienne-inventory-2026-12-17.v1.json) |
-| [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | `C:\mycode\Kristal\-MediKristal\MediKristal` | [MediKristal.wiki](https://github.com/Rejean-McCormick/MediKristal/wiki) · `C:\mycode\Kristal\-MediKristal\MediKristal.wiki` | `github_verified_operator_reported_local_origin`; wiki: `operator_reported_local_wiki_origin` |
+| [MediKristal](https://github.com/Rejean-McCormick/MediKristal) | `C:\mycode\Kristal\-MediKristal\MediKristal` | [MediKristal.wiki](https://github.com/Rejean-McCormick/MediKristal/wiki) · `C:\mycode\Kristal\-MediKristal\MediKristal.wiki` | `retired (historical only)`; wiki: `operator_reported_local_wiki_origin` |
 | [Pathos](https://github.com/Rejean-McCormick/Pathos) | `C:\mycode\Klinik\Pathos` | [Pathos.wiki](https://github.com/Rejean-McCormick/Pathos/wiki) · `C:\mycode\Klinik\Pathos.wiki\Home.md` | `github_verified_local_origin_unverified`; wiki: `snapshot_observed_remote_git_unverified`; version `Unknown` · 2026-12-19 · [offline record](klinik-repository-reconciliation-2026-12-19.v1.json) |
 | [Rejean-McCormick](https://github.com/Rejean-McCormick/Rejean-McCormick) | `C:\mycode\Rejean-McCormick` | — | `github_verified_local_origin_unverified` |
 | [UCKK](https://github.com/Rejean-McCormick/UCKK) | `C:\mycode\UCKK\uckk-moodle` | — | `github_redirect_verified_local_origin_observed` |

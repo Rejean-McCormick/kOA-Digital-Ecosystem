@@ -360,7 +360,9 @@
       "exact_revision_independently_verified": false
     },
     "publication_authority": false,
-    "qualification_authority": false
+    "qualification_authority": false,
+    "lifecycle": "retired",
+    "lifecycle_decided_on": "2026-12-23"
   },
   {
     "github_repo": "Rejean-McCormick/Orgo",

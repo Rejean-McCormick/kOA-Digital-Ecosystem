@@ -29,24 +29,29 @@ def _offline_observation(row: dict) -> str:
 
 def render(root: Path = ROOT) -> str:
     inventory = json.loads((root/'docs/inventory/repositories.json').read_text(encoding='utf-8'))
+    policy_path = root/'docs/inventory/documentary-sources.v1.json'
+    policy = json.loads(policy_path.read_text(encoding='utf-8')) if policy_path.is_file() else {'observations': []}
+    retired = {r['catalog_identity'].casefold() for r in policy['observations'] if r['status'] == 'archived'}
+    active = sum(r['github_repo'].casefold() not in retired for r in inventory)
     lines = [
         '# kOA repository identity inventory', '',
         '> **Generated file:** edit `repositories.json` and run `python scripts/render_repository_inventory.py`.',
         '> Snapshot-derived local roots and offline records do not verify Git remote, HEAD, public visibility, integration or deployment.', '',
-        f'**Repositories in the declared C0 perimeter:** {len(inventory)}.',
+        f'**Repositories in the historical/current C0 perimeter:** {len(inventory)}; selectable: {active}.',
         'Source-of-truth for this list: [`repositories.json`](repositories.json).',
         'Offline code snapshot digests: [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json).',
-        'Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Audit](ECOSYSTEM_TOOLING.md). [Public audit dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/).', '',
+        'Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Audit](ECOSYSTEM_TOOLING.md). [Public audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations).', '',
         '| Repository | Declared verification status | Reported local checkout root | Latest offline source evidence |',
         '|---|---|---|---|',
     ]
     for row in sorted(inventory, key=lambda x: x['github_repo'].lower()):
         repo = row['github_repo']
+        status = 'retired (historical only)' if repo.casefold() in retired else row['status']
         slug = repo.split('/')[-1].replace('|', r'\|')
         rootpath = row['local_root'].replace('|', r'\|')
         wiki = row.get('wiki')
         wiki_suffix = f' · [Wiki]({wiki["github_url"]})' if wiki else ''
-        lines.append(f'| [{slug}]({row["github_url"]}){wiki_suffix} | `{row["status"]}` | `{rootpath}` | {_offline_observation(row)} |')
+        lines.append(f'| [{slug}]({row["github_url"]}){wiki_suffix} | `{status}` | `{rootpath}` | {_offline_observation(row)} |')
     additional_path = root / 'docs/inventory/additional-repositories.v1.json'
     if additional_path.is_file():
         additional = json.loads(additional_path.read_text(encoding='utf-8'))['repositories']
@@ -65,7 +70,7 @@ def render(root: Path = ROOT) -> str:
             seen.add(key)
             wiki = row.get('wiki')
             wiki_cell = f'[{row["github_repo"].split("/")[-1]}.wiki]({wiki["github_url"]}) · `{wiki.get("local_home") or wiki["local_root"]}`' if wiki else '—'
-            status = f'`{row["status"]}`' + (f'; wiki: `{wiki["status"]}`' if wiki else '')
+            status = ('`retired (historical only)`' if key in retired else f'`{row["status"]}`') + (f'; wiki: `{wiki["status"]}`' if wiki else '')
             if row.get('latest_snapshot_observation'):
                 status += f'; version `{row["observed_version"]}` · {_offline_observation(row)}'
             label = row["github_repo"].split("/")[-1]

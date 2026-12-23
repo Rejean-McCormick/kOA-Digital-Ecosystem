@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "Rejean-McCormick/kOA-Audit"
-PUBLIC = "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/"
+PUBLIC = "https://rejean-mccormick.github.io/kOA-Graph/index.html#validations"
 
 class GitHubAuditReferenceTests(unittest.TestCase):
     def test_companion_is_separate_from_canonical_inventory(self):

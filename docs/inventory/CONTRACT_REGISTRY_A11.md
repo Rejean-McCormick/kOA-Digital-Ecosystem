@@ -54,3 +54,11 @@ Use the [A14/A15 companion guide](KOADIAG_OPERATIONS.md) for direct Contracts, M
 ## Additional owner candidates — 2026-12-16
 
 The existing catalogue includes an `additional_owner_candidates` section referencing the dated offline source metadata for Kor, Khorus and Inkuisite. It is separate from the original canonical `contracts` index; it does not claim normative owner authority or active IK entries. Kor now has a verified public GitHub repository identity (local origin and HEAD remain unknown). KorDiag has a separate verified public GitHub repository identity; local origin and HEAD remain unverified; its four diagnostic artifact/seal references do not constitute a qualified integration or release gate. The Orgo binding has copied upstream profile material and must be compared with the authoritative Orgo/IK revisions independently. See [coordination supplement](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).
+
+## Read-only reconciliation of the 22 December 2026 observation
+
+The historic candidate remains unchanged. The unapproved review list in `reference-drift-2026-12-22.json` records four documentary differences, bound to their original hashes and the exact registry. It cannot override strict validation. The ADR-0010 boundary, the authority map, contract map and non-normative interfaces inventory need individual owner decisions. Compare the previous approved bytes and versions before changing a pin.
+
+Run `python -B scripts/reconcile_contracts.py C:\mycode` against the actual portfolio. It checks all 103 reference occurrences, including copies and owner candidates. It returns 0 for exact agreement, 2 for the listed differences alone, and 1 for missing or newly changed files. The optional `--json` prints per-file details. This is supplementary to both native registry commands. The historical `--additional-only` check cannot validate the original catalogue. No candidate is promoted.
+
+Run `python -B scripts/validate_reprise_scope.py <extracted-manifest>` to verify the canonical inventory against actual code archives. Data-only inventory entries do not supply code coverage. Unselected identities never become successful by matching an aggregate count.

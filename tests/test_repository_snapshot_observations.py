@@ -51,7 +51,7 @@ class RepositorySnapshotObservationsTests(unittest.TestCase):
     def test_readable_inventory_generated_deterministically(self):
         expected = (ROOT / 'docs/inventory/repositories.md').read_text(encoding='utf-8')
         self.assertEqual(expected, render(ROOT))
-        self.assertIn('55.', expected)
+        self.assertIn('55; selectable: 54.', expected)
         self.assertEqual(expected.split('## Additional registered repositories and wiki checkouts',1)[0].count('· [offline record]'), 3)
 
 
