@@ -48,7 +48,14 @@ class OwnerReconciliationTests(unittest.TestCase):
         unconfirmed = self.ledger['unconfirmed_declared_non_wiki']
         wikis = self.ledger['declared_wiki_checkouts_excluded']
         expected = set(identities) - {normalize(r['github_repo']) for r in obs}
-        self.assertEqual(expected, {normalize(r['github_repo']) for r in unconfirmed} | {normalize(r) for r in wikis} | {'rejean-mccormick/koa-graph'})
+        # The 23 December local Konductor wiki declaration postdates this ledger.
+        later_wiki = {'rejean-mccormick/konductor.wiki'}
+        self.assertEqual(expected, {normalize(r['github_repo']) for r in unconfirmed} | {normalize(r) for r in wikis} | {'rejean-mccormick/koa-graph'} | later_wiki)
+        row = next(r for r in self.sections['supplemental_git_checkouts'] if r['github_repo'].casefold() in later_wiki)
+        self.assertEqual(row['evidence_date'], '2026-12-23')
+        self.assertEqual(row['status'], 'wiki_checkout_snapshot_observed_remote_unverified')
+        self.assertFalse(row['publication_authority'])
+        self.assertFalse(row['code_capture_authority'])
         self.assertEqual(len(unconfirmed), 8)
         self.assertTrue(all(r['http_status'] == 404 and r['local_observation_retained'] for r in unconfirmed))
         self.assertEqual(len(wikis), 35)

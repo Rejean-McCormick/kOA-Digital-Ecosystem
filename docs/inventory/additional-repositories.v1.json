@@ -979,6 +979,18 @@
   ],
   "supplemental_git_checkouts": [
     {
+      "github_repo": "Rejean-McCormick/Konductor.wiki",
+      "github_url": "https://github.com/Rejean-McCormick/Konductor/wiki",
+      "local_root": "C:\\mycode\\Konductor\\Konductor.wiki",
+      "scope": "UNKNOWN",
+      "status": "wiki_checkout_snapshot_observed_remote_unverified",
+      "evidence": "2026-12-23 supplied Wiki SmartDump and successful operator-reported local update; public GitHub wiki page observed. Local Git root, direct origin and HEAD must be verified by GitSink before any operation.",
+      "evidence_date": "2026-12-23",
+      "publication_authority": false,
+      "qualification_authority": false,
+      "code_capture_authority": false
+    },
+    {
       "github_repo": "Rejean-McCormick/konnaxion-ashoka-systems-change-dossier",
       "github_url": "https://github.com/Rejean-McCormick/konnaxion-ashoka-systems-change-dossier",
       "local_root": "C:\\mycode\\01-Text_Based_Git\\Ashoka",

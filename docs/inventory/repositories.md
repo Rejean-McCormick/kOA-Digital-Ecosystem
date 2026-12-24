@@ -168,6 +168,7 @@ Descriptive local checkout metadata only; a Wiki clone is not an independent rep
 | `Rejean-McCormick/kOA_Digital_Ecosystem.wiki` | `C:\mycode\kOA_Digital_Ecosystem\kOA_Digital_Ecosystem.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Kolor.wiki` | `C:\mycode\Ekole\Kolor.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Kompose.wiki` | `C:\mycode\Ekole\Kompose.wiki` | `local_git_marker_seen` |
+| `Rejean-McCormick/Konductor.wiki` | `C:\mycode\Konductor\Konductor.wiki` | `wiki_checkout_snapshot_observed_remote_unverified` |
 | `Rejean-McCormick/Konfid.wiki` | `C:\mycode\Konfid\Konfid.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Konnaxion.wiki` | `C:\mycode\Konnaxion\Konnaxion.wiki` | `local_git_marker_seen` |
 | `Rejean-McCormick/Konstellation.wiki` | `C:\mycode\Konstellation\Konstellation.wiki` | `local_git_marker_seen` |
