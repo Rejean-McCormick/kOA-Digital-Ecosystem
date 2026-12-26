@@ -1,0 +1,222 @@
+{
+  "authority": "coordination_only_non_normative",
+  "classification": "OBSERVED_SNAPSHOT",
+  "date": "2026-12-25",
+  "format": "koa.c0-target-validation-observation/1.0",
+  "gate_status": {
+    "I001": "BLOCKED_ROLE_ADMISSION",
+    "I002": "BLOCKED_ENVIRONMENT_ADMISSION",
+    "I003": "BLOCKED_SUCCESSOR_ADMISSION",
+    "I004": "BLOCKED_NATIVE_QUALIFICATION",
+    "I005": "BLOCKED_OWNER_ACCESS_AND_HOST_QUALIFICATION",
+    "I006": "BLOCKED_RELEASE_ADMISSION"
+  },
+  "native_effect": false,
+  "prior_observation": "docs/inventory/orkestra-installation-observation-2026-12-25.v1.json",
+  "publication_authority": false,
+  "qualification_authority": false,
+  "release_admission": "BLOCKED",
+  "sources": {
+    "c0_snapshot": {
+      "file": "znapshot_kOA_Digital_Ecosystem_12251244.zip",
+      "sha256": "86c3680e4fead4e1f584a6becd87f0c58b2d993dfbfd00561a122c7c09d519c4"
+    },
+    "installed_checkpoint": {
+      "file": "OrKestra_C0_I001_Checkpoint_20261225.zip",
+      "sha256": "d1c5c3973d0b98ef26d3954194c40cc0f7e5f2701a72bffee82babe6cdfea155",
+      "windows_focused_checks_passed": 19,
+      "windows_installation": "operator_reported_success"
+    },
+    "target_archive": {
+      "file": "target.zip",
+      "files": 53,
+      "member_file_pins": {
+        "docs/target/BOUNDARIES.md": "7cb5d56bdc076a1bbd2a75ea6dd877c2299809308dc4fcf51c8c3aa464350de0",
+        "docs/target/CODE_ALIGNMENT_INSTRUCTIONS.md": "49d2de8d40116aedc70bd7cf05bae654f97d80fc8155def38de9ae978b78693f",
+        "docs/target/PORTFOLIO.md": "a89d785401536ce9d8a0c1904955505aca706230e8dd58b31a845b790e91de65",
+        "docs/target/README.md": "30677e7f28ce7791c4f0f4e74902c6bcbd023a1bdca88ea094f25e4362567d84",
+        "docs/target/SNAPSHOT_RECONCILIATION.md": "01b0dc3cfb6820c782151b5c28b3f81c3ede14c2eda5cae67c543fd5f04284a6",
+        "docs/target/adjacent-projects.md": "4fdbb4d07fd9e228b3d3cf8e81738fb66df826e7807ebd1de7acdc1b856e15a6",
+        "docs/target/architecture.md": "35b94b1805e19b18cea43a755224dbf89b34f1905f3102667d94e331eb2372e9",
+        "docs/target/boundaries.v1.json": "0caa0f24cf6889135cbfc668dfc1b6edb703c6194ada71163e9887289076c029",
+        "docs/target/daat/README.md": "362a22089214cc844319c508e13db29aed0bfa6a2ed8f4e5ef24546d7c4719c7",
+        "docs/target/daat/authority-and-handoffs.md": "01a145669cee671a7c3805f063f90549a2a276eec4432b3b886fd99a4a603c30",
+        "docs/target/daat/qualification-and-delivery.md": "388745c3f0f12457196d20c65209b33df47175b0ef2e86efa34f7c6f0db1c28a",
+        "docs/target/daat/source-landscape.md": "9ce218ece4098d931b26b38b8cf32d7b02c592166df52f41e52708dabc212246",
+        "docs/target/functional-chains/00-system-model.md": "15ffbb7094a65a21855de8a2229cf333e4acf17b4d69cb6552d0c067736daaf6",
+        "docs/target/functional-chains/01-authority-and-ownership.md": "a9ed8d509599e70fe04394df4334cb88dcd0b8f5fe5c31d21016e0abfb846b99",
+        "docs/target/functional-chains/02-contract-and-receipts.md": "cf52c056fdf82477b84cf28c412b4b3d07ede5d591a95631e6a149f43df6f32f",
+        "docs/target/functional-chains/03-state-trust-and-failure.md": "f219a16e2b53538fca833ba872ca2852638c4e8771abbea5add76f0630940d1f",
+        "docs/target/functional-chains/04-cross-chain-compositions.md": "816a6ba5588a55669e4feaffb500542b02c021ea8cf16182ec0d232a9c8f895d",
+        "docs/target/functional-chains/05-repository-coverage.md": "118d56545768ffa4d056ea4637db57d0735ef423f5eb79054cd41d71323c9c2b",
+        "docs/target/functional-chains/06-qualification-and-acceptance.md": "a6433d84d401541e1bd891c33078bb51ffbd44bb87e3a39444a46d619b91cee0",
+        "docs/target/functional-chains/07-code-alignment-backlog.md": "0fa0e75a8d86acc9800de763d080ae4eba561c0903c9c534ff0360306220d603",
+        "docs/target/functional-chains/08-glossary.md": "20495088343ebf4063f8159cc8b42d76596b3ec9d3770087001785e12557fd55",
+        "docs/target/functional-chains/09-reference-deployment-profiles.md": "c06d3f7217e4f0e7b0bd97e09731a3f582dfe6336ec8b8bfc1b3f1dd8e461923",
+        "docs/target/functional-chains/10-quality-attributes.md": "a0dc14adbfaa6e0fffaf8c7a0c717ac6b117c183858284d4ef06c2fb9bdb9fdc",
+        "docs/target/functional-chains/11-boundary-traceability.md": "1904b43ee6eea1e9fa28107cc52a145e49393c40069a86498c8ce8c8df8e2a37",
+        "docs/target/functional-chains/12-implementation-evidence-2026-11-09.md": "a5ef76fea49a5df69bae537a485de2a3cf677448256d17580c7354657939a9a2",
+        "docs/target/functional-chains/README.md": "0c38e1a02207a0e07d798955385f39617da631de6499a7f83fbc25f8f951968a",
+        "docs/target/functional-chains/chains/FC-01-research-and-acquisition.md": "7741e08114fbcdf98c1a6ce5cd36b2ef3f7145eb50c5dd61c53818e92505dd83",
+        "docs/target/functional-chains/chains/FC-02-source-custody.md": "a427d478aa42e1d5194c3bc2be9f287fd2b455ff91b0343f957b7082f386c9ec",
+        "docs/target/functional-chains/chains/FC-03-mapping-and-lexical-preparation.md": "4edb595d640d3a6008f70a197a5788f4ee9b7611b189ecd9802f15bcad178625",
+        "docs/target/functional-chains/chains/FC-04-semantic-authoring.md": "1330ab7bddde5502ae368d62c7b48a26457b1a25f3149fd64b320ae1b64dda7e",
+        "docs/target/functional-chains/chains/FC-05-knowledge-release.md": "cf1447038926fe3bd9e49c794b5316aa63ca78a933510baf4e765f48f855cd62",
+        "docs/target/functional-chains/chains/FC-06-knowledge-consumption.md": "ef3161cbb679c6627a4b291e3c0af6833a747582fe2421ac12a9a8582422f7d1",
+        "docs/target/functional-chains/chains/FC-07-civic-deliberation.md": "c275542a3c68217daf22b4bb5aec4179b40d846ae4c66bca9fdcc40cfe582a50",
+        "docs/target/functional-chains/chains/FC-08-governed-execution.md": "0b04de814ca9a373a6e0ce38dfd18c2b2db64a90f39c1b3baf0dc14793280208",
+        "docs/target/functional-chains/chains/FC-09-world-contexts.md": "2d7adac080a79059595da0d4f9145e6b0ef4b3919b657b5211f00566fc926e57",
+        "docs/target/functional-chains/chains/FC-10-education-design.md": "12969e9b3983e9988f16e95b14f5fe5500f9cdd9ea3b918b761db27079f36882",
+        "docs/target/functional-chains/chains/FC-11-learning-delivery.md": "ea195fb9079040ab64d4ee467cbc21fa2517452fea1422245afc84d1e84ccb45",
+        "docs/target/functional-chains/chains/FC-12-language-runtime.md": "706e218c3ae464eed15750bd42ab906392e0f0601c39a30aaa16a89079a13a81",
+        "docs/target/functional-chains/chains/FC-13-editorial-publishing.md": "2da14f73d7284a57a53bd05f2036ac82625c748530bba0ccf79aa8ef289c3238",
+        "docs/target/functional-chains/chains/FC-14-identity-and-policy.md": "5de09c47b11af7952e918c214b1d5761bc3e1163ff62537b28bb24b88bf19828",
+        "docs/target/functional-chains/chains/FC-15-agentic-workflows.md": "b933341faf12ab46fbfe5742f39354f11eec75b89e74fbca933a0fc18b65e259",
+        "docs/target/functional-chains/chains/FC-16-platform-lifecycle.md": "2d948f3e9df8d13a1bffe7938e07ade9296ffbbe0548b313f6f68b2b27b72da0",
+        "docs/target/functional-chains/chains/FC-17-application-composition.md": "e5c287bb22d721ec653a6c4cb0ecf80b1cb81227f8a9c79331d663191e11d947",
+        "docs/target/functional-chains/chains/FC-18-diagnostics-and-audit.md": "988e03807bf6d9434867cbba460190018c613371da8b73d4c838d4ec629a2650",
+        "docs/target/functional-chains/chains/FC-19-offline-portability.md": "865a6973abeb5d8a7d8dd760d279d5ae4c8f7faee87c48ea69b9bf1a11fe462c",
+        "docs/target/functional-chains/chains/FC-20-medical-domain.md": "9c4a01aa707c3ed2d677655f77dcf03cffbc6ee1a343a5e9249f3e732b7fc91d",
+        "docs/target/functional-chains/chains/FC-21-creative-assets.md": "487bdc6ef526ec30e3adb8572548def5fb8b86290c782342bdd63883505c9168",
+        "docs/target/functional-chains/chains/FC-22-public-presence.md": "7372adbf771f5f2a01833a37539d79c1ac8e0920caaffdaea7fcd4c64315d7d4",
+        "docs/target/functional-chains/chains/FC-23-external-interop.md": "c4555c47007a480df39babd2f24dca7822b2da277c5ee6dad4c0b1c360dc1b3d",
+        "docs/target/functional-chains/chains/FC-24-operations-and-recovery.md": "e65f728394ab997df298ccb9a5e41552fc03f20c0d5021b8fefc939f8efd8e3d",
+        "docs/target/journeys.md": "f89ed1d12485994edce5427d604bad86da26b8f3fa8eedac97edfb6c727246cf",
+        "docs/target/portfolio.v1.json": "5b270e7b0cd4273f44436b4ca4e9f8a39f9829d428f593e84ba62f319796468a",
+        "docs/target/public-architecture.v1.json": "39d265929135db0ba79b0162d17a218633a55389816f56597042588f604b748d"
+      },
+      "sha256": "0ff82a0f70dd4737f6170f03a38e7e1b7ce2fa22cd0ae0250bc365072e715221"
+    }
+  },
+  "target_corpus_gap": "RESOLVED_IN_SUPPLIED_RECONSTRUCTION",
+  "validation": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "prior_missing_corpus_errors_resolved": 24,
+    "python": "3.12.16",
+    "scope": "Local reconstruction of supplied C0 snapshot with installed checkpoint overlay and exact supplied target bytes, not Windows full-suite re-execution or native qualification.",
+    "test_result": {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "errors": 0,
+      "failures": 0,
+      "log": "tests-clean.log",
+      "log_sha256": "75c5b937aee9486c514ec7f986542cb858396d37806e5695c4b762b2c7c9218e",
+      "passed": 159
+    },
+    "validator_results": [
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/render_target_wiki.py",
+          "--validate"
+        ],
+        "exit": 0,
+        "log": "render_target_wiki.py.log",
+        "log_sha256": "b158077c9ef03a354b7a6b2d39cf8fd61e7e0bedeed7e25a770d5cf9fc6b48e5"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/render_repository_inventory.py",
+          "--check"
+        ],
+        "exit": 0,
+        "log": "render_repository_inventory.py.log",
+        "log_sha256": "7a8ab7ccdabf9c7e40597bfb096d66a3559e11fd2ff8d6e29a2c8f708b1beb57"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/validate_c0_coordination.py"
+        ],
+        "exit": 0,
+        "log": "validate_c0_coordination.py.log",
+        "log_sha256": "07a8e6a8e7474ae6fcc0f5c0fd2586341f3e2cc35ee34f6d74e43f4e4f07a616"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/validate_target_architecture.py"
+        ],
+        "exit": 0,
+        "log": "validate_target_architecture.py.log",
+        "log_sha256": "2c61a97bddff1020ce186a8429c81d724930b1c4ecfe9befbf2837f1767fc6c2"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/render_target_portfolio.py",
+          "--check"
+        ],
+        "exit": 0,
+        "log": "render_target_portfolio.py.log",
+        "log_sha256": "a3adcb751a06835f1b85ff88f4f891908eb0f3b1042be0b16662fd6b47fd0b50"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/render_target_boundaries.py",
+          "--check"
+        ],
+        "exit": 0,
+        "log": "render_target_boundaries.py.log",
+        "log_sha256": "a00cf003e2a1d4f5b4f02be271b193b8b553adfcc90ebdf9cd5d09af9f62cb68"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/export_public_architecture.py",
+          "--check"
+        ],
+        "exit": 0,
+        "log": "export_public_architecture.py.log",
+        "log_sha256": "168b5f8bc992b302352a8828aa20a5d10b5dc63aa4a055d4d9ee2d0533a62840"
+      },
+      {
+        "command": [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/dev_ports.py",
+          "validate"
+        ],
+        "exit": 0,
+        "log": "dev_ports.py.log",
+        "log_sha256": "f7f966ce71a3d01a3ae13b5a5735110758b5620b2bad2a58a7c6cefd8b21f0e8"
+      }
+    ],
+    "wiki_pages_validated": 61
+  }
+}

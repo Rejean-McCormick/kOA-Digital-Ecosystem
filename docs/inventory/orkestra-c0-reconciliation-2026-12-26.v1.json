@@ -1,0 +1,344 @@
+{
+  "authority": "coordination_only_non_normative",
+  "classification": "OBSERVED_SNAPSHOT",
+  "current_baseline_validation": {
+    "command": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "errors": 0,
+    "failures": 0,
+    "scope": "Exact supplied C0 archive, before this documentation delta; Python 3.12 on Linux; local suite only.",
+    "tests_passed": 163
+  },
+  "current_c0_snapshot": {
+    "archive_sha256": "12f44c650a5918d1b18b7d32cfdbe1983ff62ceb1184d3275d978ac2a8b7ea10",
+    "filename": "C0_Current.zip",
+    "git_archive_comment_commit": "9c00cb1b30018b2ac7830658cb020e15143c9cf4",
+    "operator_reported_clean_status": true,
+    "remote_head_independently_verified": false,
+    "tracked_file_count": 487
+  },
+  "date": "2026-12-26",
+  "format": "koa.c0-orkestra-documentary-reconciliation/1.0",
+  "gate_status": {
+    "I001": "BLOCKED_ROLE_ADMISSION",
+    "I002": "BLOCKED_ENVIRONMENT_ADMISSION",
+    "I003": "BLOCKED_SUCCESSOR_ADMISSION",
+    "I004": "BLOCKED_NATIVE_QUALIFICATION",
+    "I005": "BLOCKED_OWNER_ACCESS_AND_HOST_QUALIFICATION",
+    "I006": "BLOCKED_RELEASE_ADMISSION"
+  },
+  "historical_target_observation": {
+    "changed_target_files": 8,
+    "current_target_files_present": 53,
+    "historical_tests_passed": 159,
+    "member_comparison": {
+      "docs/target/BOUNDARIES.md": {
+        "current_sha256": "7cb5d56bdc076a1bbd2a75ea6dd877c2299809308dc4fcf51c8c3aa464350de0",
+        "historical_sha256": "7cb5d56bdc076a1bbd2a75ea6dd877c2299809308dc4fcf51c8c3aa464350de0",
+        "unchanged": true
+      },
+      "docs/target/CODE_ALIGNMENT_INSTRUCTIONS.md": {
+        "current_sha256": "49d2de8d40116aedc70bd7cf05bae654f97d80fc8155def38de9ae978b78693f",
+        "historical_sha256": "49d2de8d40116aedc70bd7cf05bae654f97d80fc8155def38de9ae978b78693f",
+        "unchanged": true
+      },
+      "docs/target/PORTFOLIO.md": {
+        "current_sha256": "710fd9116973e0d05d0b306b033671b6491873719438f1cebfa2bf68bf84992b",
+        "historical_sha256": "a89d785401536ce9d8a0c1904955505aca706230e8dd58b31a845b790e91de65",
+        "unchanged": false
+      },
+      "docs/target/README.md": {
+        "current_sha256": "30677e7f28ce7791c4f0f4e74902c6bcbd023a1bdca88ea094f25e4362567d84",
+        "historical_sha256": "30677e7f28ce7791c4f0f4e74902c6bcbd023a1bdca88ea094f25e4362567d84",
+        "unchanged": true
+      },
+      "docs/target/SNAPSHOT_RECONCILIATION.md": {
+        "current_sha256": "6edf90505eeb5beedba37832494b37879a42767f3638866a4e3fa70f72c94bfe",
+        "historical_sha256": "01b0dc3cfb6820c782151b5c28b3f81c3ede14c2eda5cae67c543fd5f04284a6",
+        "unchanged": false
+      },
+      "docs/target/adjacent-projects.md": {
+        "current_sha256": "4fdbb4d07fd9e228b3d3cf8e81738fb66df826e7807ebd1de7acdc1b856e15a6",
+        "historical_sha256": "4fdbb4d07fd9e228b3d3cf8e81738fb66df826e7807ebd1de7acdc1b856e15a6",
+        "unchanged": true
+      },
+      "docs/target/architecture.md": {
+        "current_sha256": "35b94b1805e19b18cea43a755224dbf89b34f1905f3102667d94e331eb2372e9",
+        "historical_sha256": "35b94b1805e19b18cea43a755224dbf89b34f1905f3102667d94e331eb2372e9",
+        "unchanged": true
+      },
+      "docs/target/boundaries.v1.json": {
+        "current_sha256": "0caa0f24cf6889135cbfc668dfc1b6edb703c6194ada71163e9887289076c029",
+        "historical_sha256": "0caa0f24cf6889135cbfc668dfc1b6edb703c6194ada71163e9887289076c029",
+        "unchanged": true
+      },
+      "docs/target/daat/README.md": {
+        "current_sha256": "362a22089214cc844319c508e13db29aed0bfa6a2ed8f4e5ef24546d7c4719c7",
+        "historical_sha256": "362a22089214cc844319c508e13db29aed0bfa6a2ed8f4e5ef24546d7c4719c7",
+        "unchanged": true
+      },
+      "docs/target/daat/authority-and-handoffs.md": {
+        "current_sha256": "01a145669cee671a7c3805f063f90549a2a276eec4432b3b886fd99a4a603c30",
+        "historical_sha256": "01a145669cee671a7c3805f063f90549a2a276eec4432b3b886fd99a4a603c30",
+        "unchanged": true
+      },
+      "docs/target/daat/qualification-and-delivery.md": {
+        "current_sha256": "388745c3f0f12457196d20c65209b33df47175b0ef2e86efa34f7c6f0db1c28a",
+        "historical_sha256": "388745c3f0f12457196d20c65209b33df47175b0ef2e86efa34f7c6f0db1c28a",
+        "unchanged": true
+      },
+      "docs/target/daat/source-landscape.md": {
+        "current_sha256": "9ce218ece4098d931b26b38b8cf32d7b02c592166df52f41e52708dabc212246",
+        "historical_sha256": "9ce218ece4098d931b26b38b8cf32d7b02c592166df52f41e52708dabc212246",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/00-system-model.md": {
+        "current_sha256": "15ffbb7094a65a21855de8a2229cf333e4acf17b4d69cb6552d0c067736daaf6",
+        "historical_sha256": "15ffbb7094a65a21855de8a2229cf333e4acf17b4d69cb6552d0c067736daaf6",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/01-authority-and-ownership.md": {
+        "current_sha256": "a9ed8d509599e70fe04394df4334cb88dcd0b8f5fe5c31d21016e0abfb846b99",
+        "historical_sha256": "a9ed8d509599e70fe04394df4334cb88dcd0b8f5fe5c31d21016e0abfb846b99",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/02-contract-and-receipts.md": {
+        "current_sha256": "cf52c056fdf82477b84cf28c412b4b3d07ede5d591a95631e6a149f43df6f32f",
+        "historical_sha256": "cf52c056fdf82477b84cf28c412b4b3d07ede5d591a95631e6a149f43df6f32f",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/03-state-trust-and-failure.md": {
+        "current_sha256": "f219a16e2b53538fca833ba872ca2852638c4e8771abbea5add76f0630940d1f",
+        "historical_sha256": "f219a16e2b53538fca833ba872ca2852638c4e8771abbea5add76f0630940d1f",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/04-cross-chain-compositions.md": {
+        "current_sha256": "816a6ba5588a55669e4feaffb500542b02c021ea8cf16182ec0d232a9c8f895d",
+        "historical_sha256": "816a6ba5588a55669e4feaffb500542b02c021ea8cf16182ec0d232a9c8f895d",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/05-repository-coverage.md": {
+        "current_sha256": "88b24d29d7886fa4f5483b34d1fbb884cc21eb11a4ee86ca222072fb348e4132",
+        "historical_sha256": "118d56545768ffa4d056ea4637db57d0735ef423f5eb79054cd41d71323c9c2b",
+        "unchanged": false
+      },
+      "docs/target/functional-chains/06-qualification-and-acceptance.md": {
+        "current_sha256": "a6433d84d401541e1bd891c33078bb51ffbd44bb87e3a39444a46d619b91cee0",
+        "historical_sha256": "a6433d84d401541e1bd891c33078bb51ffbd44bb87e3a39444a46d619b91cee0",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/07-code-alignment-backlog.md": {
+        "current_sha256": "5d76a1331cc3ef8787692a08cfac2f701342fc5ca0b46167b7a6d1da66f0f55d",
+        "historical_sha256": "0fa0e75a8d86acc9800de763d080ae4eba561c0903c9c534ff0360306220d603",
+        "unchanged": false
+      },
+      "docs/target/functional-chains/08-glossary.md": {
+        "current_sha256": "20495088343ebf4063f8159cc8b42d76596b3ec9d3770087001785e12557fd55",
+        "historical_sha256": "20495088343ebf4063f8159cc8b42d76596b3ec9d3770087001785e12557fd55",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/09-reference-deployment-profiles.md": {
+        "current_sha256": "c06d3f7217e4f0e7b0bd97e09731a3f582dfe6336ec8b8bfc1b3f1dd8e461923",
+        "historical_sha256": "c06d3f7217e4f0e7b0bd97e09731a3f582dfe6336ec8b8bfc1b3f1dd8e461923",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/10-quality-attributes.md": {
+        "current_sha256": "a0dc14adbfaa6e0fffaf8c7a0c717ac6b117c183858284d4ef06c2fb9bdb9fdc",
+        "historical_sha256": "a0dc14adbfaa6e0fffaf8c7a0c717ac6b117c183858284d4ef06c2fb9bdb9fdc",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/11-boundary-traceability.md": {
+        "current_sha256": "1904b43ee6eea1e9fa28107cc52a145e49393c40069a86498c8ce8c8df8e2a37",
+        "historical_sha256": "1904b43ee6eea1e9fa28107cc52a145e49393c40069a86498c8ce8c8df8e2a37",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/12-implementation-evidence-2026-11-09.md": {
+        "current_sha256": "a5ef76fea49a5df69bae537a485de2a3cf677448256d17580c7354657939a9a2",
+        "historical_sha256": "a5ef76fea49a5df69bae537a485de2a3cf677448256d17580c7354657939a9a2",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/README.md": {
+        "current_sha256": "0c38e1a02207a0e07d798955385f39617da631de6499a7f83fbc25f8f951968a",
+        "historical_sha256": "0c38e1a02207a0e07d798955385f39617da631de6499a7f83fbc25f8f951968a",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-01-research-and-acquisition.md": {
+        "current_sha256": "7741e08114fbcdf98c1a6ce5cd36b2ef3f7145eb50c5dd61c53818e92505dd83",
+        "historical_sha256": "7741e08114fbcdf98c1a6ce5cd36b2ef3f7145eb50c5dd61c53818e92505dd83",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-02-source-custody.md": {
+        "current_sha256": "a427d478aa42e1d5194c3bc2be9f287fd2b455ff91b0343f957b7082f386c9ec",
+        "historical_sha256": "a427d478aa42e1d5194c3bc2be9f287fd2b455ff91b0343f957b7082f386c9ec",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-03-mapping-and-lexical-preparation.md": {
+        "current_sha256": "4edb595d640d3a6008f70a197a5788f4ee9b7611b189ecd9802f15bcad178625",
+        "historical_sha256": "4edb595d640d3a6008f70a197a5788f4ee9b7611b189ecd9802f15bcad178625",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-04-semantic-authoring.md": {
+        "current_sha256": "1330ab7bddde5502ae368d62c7b48a26457b1a25f3149fd64b320ae1b64dda7e",
+        "historical_sha256": "1330ab7bddde5502ae368d62c7b48a26457b1a25f3149fd64b320ae1b64dda7e",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-05-knowledge-release.md": {
+        "current_sha256": "cf1447038926fe3bd9e49c794b5316aa63ca78a933510baf4e765f48f855cd62",
+        "historical_sha256": "cf1447038926fe3bd9e49c794b5316aa63ca78a933510baf4e765f48f855cd62",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-06-knowledge-consumption.md": {
+        "current_sha256": "ef3161cbb679c6627a4b291e3c0af6833a747582fe2421ac12a9a8582422f7d1",
+        "historical_sha256": "ef3161cbb679c6627a4b291e3c0af6833a747582fe2421ac12a9a8582422f7d1",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-07-civic-deliberation.md": {
+        "current_sha256": "c275542a3c68217daf22b4bb5aec4179b40d846ae4c66bca9fdcc40cfe582a50",
+        "historical_sha256": "c275542a3c68217daf22b4bb5aec4179b40d846ae4c66bca9fdcc40cfe582a50",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-08-governed-execution.md": {
+        "current_sha256": "0b04de814ca9a373a6e0ce38dfd18c2b2db64a90f39c1b3baf0dc14793280208",
+        "historical_sha256": "0b04de814ca9a373a6e0ce38dfd18c2b2db64a90f39c1b3baf0dc14793280208",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-09-world-contexts.md": {
+        "current_sha256": "2d7adac080a79059595da0d4f9145e6b0ef4b3919b657b5211f00566fc926e57",
+        "historical_sha256": "2d7adac080a79059595da0d4f9145e6b0ef4b3919b657b5211f00566fc926e57",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-10-education-design.md": {
+        "current_sha256": "12969e9b3983e9988f16e95b14f5fe5500f9cdd9ea3b918b761db27079f36882",
+        "historical_sha256": "12969e9b3983e9988f16e95b14f5fe5500f9cdd9ea3b918b761db27079f36882",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-11-learning-delivery.md": {
+        "current_sha256": "ea195fb9079040ab64d4ee467cbc21fa2517452fea1422245afc84d1e84ccb45",
+        "historical_sha256": "ea195fb9079040ab64d4ee467cbc21fa2517452fea1422245afc84d1e84ccb45",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-12-language-runtime.md": {
+        "current_sha256": "706e218c3ae464eed15750bd42ab906392e0f0601c39a30aaa16a89079a13a81",
+        "historical_sha256": "706e218c3ae464eed15750bd42ab906392e0f0601c39a30aaa16a89079a13a81",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-13-editorial-publishing.md": {
+        "current_sha256": "2da14f73d7284a57a53bd05f2036ac82625c748530bba0ccf79aa8ef289c3238",
+        "historical_sha256": "2da14f73d7284a57a53bd05f2036ac82625c748530bba0ccf79aa8ef289c3238",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-14-identity-and-policy.md": {
+        "current_sha256": "5de09c47b11af7952e918c214b1d5761bc3e1163ff62537b28bb24b88bf19828",
+        "historical_sha256": "5de09c47b11af7952e918c214b1d5761bc3e1163ff62537b28bb24b88bf19828",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-15-agentic-workflows.md": {
+        "current_sha256": "b933341faf12ab46fbfe5742f39354f11eec75b89e74fbca933a0fc18b65e259",
+        "historical_sha256": "b933341faf12ab46fbfe5742f39354f11eec75b89e74fbca933a0fc18b65e259",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-16-platform-lifecycle.md": {
+        "current_sha256": "2d948f3e9df8d13a1bffe7938e07ade9296ffbbe0548b313f6f68b2b27b72da0",
+        "historical_sha256": "2d948f3e9df8d13a1bffe7938e07ade9296ffbbe0548b313f6f68b2b27b72da0",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-17-application-composition.md": {
+        "current_sha256": "e5c287bb22d721ec653a6c4cb0ecf80b1cb81227f8a9c79331d663191e11d947",
+        "historical_sha256": "e5c287bb22d721ec653a6c4cb0ecf80b1cb81227f8a9c79331d663191e11d947",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-18-diagnostics-and-audit.md": {
+        "current_sha256": "988e03807bf6d9434867cbba460190018c613371da8b73d4c838d4ec629a2650",
+        "historical_sha256": "988e03807bf6d9434867cbba460190018c613371da8b73d4c838d4ec629a2650",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-19-offline-portability.md": {
+        "current_sha256": "865a6973abeb5d8a7d8dd760d279d5ae4c8f7faee87c48ea69b9bf1a11fe462c",
+        "historical_sha256": "865a6973abeb5d8a7d8dd760d279d5ae4c8f7faee87c48ea69b9bf1a11fe462c",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-20-medical-domain.md": {
+        "current_sha256": "73ca0848736a0a365c1e803cb0d7f4eabd59c6c0e7a265c6868a5d1729cf67c8",
+        "historical_sha256": "9c4a01aa707c3ed2d677655f77dcf03cffbc6ee1a343a5e9249f3e732b7fc91d",
+        "unchanged": false
+      },
+      "docs/target/functional-chains/chains/FC-21-creative-assets.md": {
+        "current_sha256": "dfe803f8e6f74a95e1343d00678a3b12a09af590eca1a8d9b5b8c9794dfd8b4a",
+        "historical_sha256": "487bdc6ef526ec30e3adb8572548def5fb8b86290c782342bdd63883505c9168",
+        "unchanged": false
+      },
+      "docs/target/functional-chains/chains/FC-22-public-presence.md": {
+        "current_sha256": "7372adbf771f5f2a01833a37539d79c1ac8e0920caaffdaea7fcd4c64315d7d4",
+        "historical_sha256": "7372adbf771f5f2a01833a37539d79c1ac8e0920caaffdaea7fcd4c64315d7d4",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-23-external-interop.md": {
+        "current_sha256": "c4555c47007a480df39babd2f24dca7822b2da277c5ee6dad4c0b1c360dc1b3d",
+        "historical_sha256": "c4555c47007a480df39babd2f24dca7822b2da277c5ee6dad4c0b1c360dc1b3d",
+        "unchanged": true
+      },
+      "docs/target/functional-chains/chains/FC-24-operations-and-recovery.md": {
+        "current_sha256": "e65f728394ab997df298ccb9a5e41552fc03f20c0d5021b8fefc939f8efd8e3d",
+        "historical_sha256": "e65f728394ab997df298ccb9a5e41552fc03f20c0d5021b8fefc939f8efd8e3d",
+        "unchanged": true
+      },
+      "docs/target/journeys.md": {
+        "current_sha256": "f89ed1d12485994edce5427d604bad86da26b8f3fa8eedac97edfb6c727246cf",
+        "historical_sha256": "f89ed1d12485994edce5427d604bad86da26b8f3fa8eedac97edfb6c727246cf",
+        "unchanged": true
+      },
+      "docs/target/portfolio.v1.json": {
+        "current_sha256": "df4c5a9affcee6d211ca9d4df5a9581cb1d4bf9f883554955096bce72a4d0368",
+        "historical_sha256": "5b270e7b0cd4273f44436b4ca4e9f8a39f9829d428f593e84ba62f319796468a",
+        "unchanged": false
+      },
+      "docs/target/public-architecture.v1.json": {
+        "current_sha256": "d874282aa630b16435858e92236f22c01177b530016ed7888bd05fb85483a9a4",
+        "historical_sha256": "39d265929135db0ba79b0162d17a218633a55389816f56597042588f604b748d",
+        "unchanged": false
+      }
+    },
+    "path": "docs/inventory/orkestra-c0-target-validation-2026-12-25.v1.json",
+    "scope": "Earlier supplied reconstruction only; no reversion of subsequent target changes.",
+    "sha256": "3e0f8c06a6edf827af9a79a1c4ed9267083d2f7ecbacb0afe8c839afdfb6a00b",
+    "unchanged_target_files": 45
+  },
+  "native_effect": false,
+  "orkestra_git_publication_observation": {
+    "classification": "OPERATOR_REPORTED",
+    "current_remote_head_independently_verified": false,
+    "operator_transcript_sha256": "64101ef5bb5f0e62297a220c3b7e3cf22ad467bab25af2b38d986e629540d220",
+    "reported_added_gitattributes": true,
+    "reported_branch": "main",
+    "reported_commit": "dd78aec67b25e059bc1d36e379d74de3ae427af7",
+    "reported_remote_divergence": [
+      0,
+      0
+    ],
+    "reported_reviewed_source_file_count": 3538,
+    "reported_verified_tree_file_count": 3539,
+    "repository": "Rejean-McCormick/OrKestra",
+    "scope": "Git source publication is not native integration, deployment or release admission. The historical unselected source observation is retained; no capture enrolment or new publication grant."
+  },
+  "owner_identity_followup": {
+    "c0_observation": "docs/inventory/kosmark-observation-2026-12-25.v1.json",
+    "current_documented_local_identity": "LocalSnapshot/Kosmark",
+    "frozen_reference_rebound": false,
+    "historical_design_reference": "Konnaxion-Universe-Worlds-Manager",
+    "native_contract_adopted": false,
+    "next_evidence": "Current Kosmark and Konnaxion Worlds owner sources, exact compatible supported preview contract and independent owner qualification; no load or activation inferred."
+  },
+  "publication_authority": false,
+  "qualification_authority": false,
+  "release_admission": "BLOCKED"
+}

@@ -178,7 +178,19 @@ Kor public GitHub identity is now verified; local Git origin and HEAD remain unv
 
 ### Installed-snapshot follow-up — 25 December 2026
 
-The later Windows snapshot confirms all 3,534 OrKestra files and all 421 C0 files against the previous staged byte pins (excluding snapshot export indexes). Revalidation under Linux passed 986 existing tests. I001 independently correlated the remaining 15 supplementary JSON fixtures (9 additional tests); this is not role admission or full behavioral replay. All native gates remain blocked, and the omitted C0 target corpus is still unavailable. [Installation observation](../inventory/orkestra-installation-observation-2026-12-25.v1.json).
+The later Windows snapshot confirms all 3,534 OrKestra files and all 421 C0 files against the previous staged byte pins (excluding snapshot export indexes). Revalidation under Linux passed 986 existing tests. I001 independently correlated the remaining 15 supplementary JSON fixtures (9 additional tests); this is not role admission or full behavioral replay. All native gates remained blocked, and the C0 target corpus was unavailable at that checkpoint. [Installation observation](../inventory/orkestra-installation-observation-2026-12-25.v1.json).
+
+### Target corpus validation follow-up — 25 December 2026
+
+The operator supplied the omitted 53-file target corpus. The reconstructed C0 repository (installed checkpoint overlay plus exact target archive bytes) passed all 159 unit tests and eight local validators, including validation of 61 deterministic Wiki pages. This resolves the prior missing-corpus test errors in the supplied reconstruction. The Windows operator also reported the preceding checkpoint installation with 19 focused tests passing. These observations do not alter the target corpus, admit OrKestra candidates, qualify owner-native interfaces or authorize publication. [Exact source and validation record](../inventory/orkestra-c0-target-validation-2026-12-25.v1.json).
+
+### Documentary reconciliation — 26 December 2026
+
+The operator supplied a clean C0 Git archive (archive comment: `9c00cb1b30018b2ac7830658cb020e15143c9cf4`; not independently verified remote HEAD). All 53 historical target paths are now present; 45 match the earlier archive bytes and eight have subsequently changed. The earlier 159-test result is retained as historical evidence, not as a test of this newer tree. The supplied newer C0 archive passed 163 local unit tests before the documentary delta. Preserve the current target files and the Kosmark coordination update. [Reconciliation evidence](../inventory/orkestra-c0-reconciliation-2026-12-26.v1.json).
+
+**Operator-reported source publication:** OrKestra main was pushed to `Rejean-McCormick/OrKestra` at `dd78aec67b25e059bc1d36e379d74de3ae427af7`; the supplied transcript reports 3,539 Git tree files, exact commit verification and zero remote divergence at that time. This is not independent current-remote verification, capture enrolment, native qualification or release admission. All I001–I006 admission/qualification gates retain their blocked status.
+
+**Owner identity:** [Kosmark](../2-Technical-Reference/40-integration/kosmark/README.md) is the current documented local identity of the former Konnaxion-Universe-Worlds-Manager. Retain the historical OrKestra capability and source pins. Any future preview qualification must check current Kosmark and Konnaxion Worlds contracts and permissions; no automatic rebinding or native load.
 
 ## Kosmark — 25 December 2026
 
