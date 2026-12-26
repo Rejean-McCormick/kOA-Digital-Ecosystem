@@ -84,3 +84,7 @@ Read the [Kor, Khorus and Inkuisite supplement](../2-Technical-Reference/40-inte
 
 ## Kristal hosting coordination — 2026-12-18
 Read the [private federation coordination note](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md). Do not treat the old two-collection model as exhaustive or expose the private Manager routing registry. No C0 contract or qualification is promoted.
+
+## Kosmark — 25 December 2026
+
+For the Konnaxion Universe/World catalogue, use the [current identity and owner-boundary note](../2-Technical-Reference/40-integration/kosmark/README.md) and [source provenance](../inventory/kosmark-observation-2026-12-25.v1.json). Kosmark 5.0 replaces the former local manager discovery entry. Use its owner V5 README and native engine boundaries; read-only observation is neither DEV load, qualification nor publication.

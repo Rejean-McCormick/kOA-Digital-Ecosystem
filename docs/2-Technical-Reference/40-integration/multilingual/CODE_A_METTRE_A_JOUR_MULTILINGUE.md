@@ -60,7 +60,7 @@ Inventaire de vérifications et travaux, pas un audit de code. Chaque dépôt co
 | ML-KONFID | Konfid | P1 | Vérifier séparation messages/codes et admission des adaptateurs, pas d'altération de politiques. |
 | ML-KONNAXION | Konnaxion | P1 | Vérifier surfaces, contrats de messages et catalogues. |
 | ML-KONNAXION-CAPSULE-MANAGER | Konnaxion-Capsule-Manager | P1 | Vérifier manifests, UI, prévols; ne pas contourner le PEP. |
-| ML-KONNAXION-UNIVERSE-WORLDS-MANAGER | Konnaxion-Universe-Worlds-Manager | P1 | Vérifier locale et libellés dans les vues de catalogue, sans créer d'effets supplémentaires. |
+| ML-KONNAXION-UNIVERSE-WORLDS-MANAGER | Kosmark | P1 | Vérifier locale et libellés dans les vues de catalogue, sans créer d'effets supplémentaires. |
 | ML-KONNAXION-WORLDS | Konnaxion-Worlds | P1 | Vérifier formats YAML et manifests, ne pas modifier les fixtures historiques. |
 | ML-KONNAXIONDIAG | KonnaxionDiag | P1 | Inspecter profils et rapports pour la traçabilité langue/révision et adapter les tests des surfaces réellement concernées; pas de qualification par simple présence de fichier. |
 | ML-KONTAINER | Kontainer | P1 | Vérifier contrat de conteneur et compatibilité versionnée; pas de nouveau format concurrent. |

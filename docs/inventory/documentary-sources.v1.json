@@ -1,6 +1,6 @@
 {
   "format": "koa.ecosystem.documentary-sources.v1",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-25",
   "scope": "Supplementary documentary source lifecycle and selection policy; not canonical Git identities, GitSink permissions, or qualification.",
   "observations": [
     {
@@ -345,10 +345,44 @@
     },
     {
       "catalog_identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "status": "functional_view_consolidated",
+      "local_root": null,
+      "documentary_owner": "LocalSnapshot/Kosmark",
+      "documentary_targets": [
+        "LocalSnapshot/Kosmark"
+      ],
+      "owner_root": "C:\\mycode\\Konnaxion\\Kosmark",
+      "historical_local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "source": "Owner snapshot declares Kosmark 5.0 as the active project and the former manager as a compatibility path. Retain historical evidence, not a second selectable root.",
+      "historical_observation": {
+        "catalog_identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+        "status": "active",
+        "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+        "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+        "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+        "publication_authority": false,
+        "qualification_authority": false
+      },
+      "code_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "catalog_identity": "LocalSnapshot/Kosmark",
       "status": "active",
-      "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
-      "source": "Operator reported actual source files at this local project root; code capture authority is separate in additional-repositories.v1.json.",
+      "display_name": "Kosmark",
+      "local_root": "C:\\mycode\\Konnaxion\\Kosmark",
+      "source": "Owner-supplied Kosmark 5.0.0 snapshot index and README; existing read-only selection reconciled to the active path. Installed root/remote/revision not independently verified.",
       "current_code_capture_reference": "additional-repositories.v1.json#local_snapshot_repositories",
+      "evidence_status": "OBSERVED_SNAPSHOT",
+      "source_evidence": {
+        "archive": "znapshot_Kosmark_12251621.zip",
+        "sha256": "fe3adb820dab911fd4ee0af6abdc54a1c026526b27deff2ed4d3748d74c0f8b6",
+        "file_count": 41,
+        "observed_on": "2026-12-25",
+        "declared_source_root": "C:\\mycode\\Konnaxion\\Kosmark",
+        "ledger": "docs/inventory/kosmark-observation-2026-12-25.v1.json"
+      },
       "publication_authority": false,
       "qualification_authority": false
     },

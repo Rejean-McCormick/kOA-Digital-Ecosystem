@@ -23,6 +23,7 @@ The [21 September local bilateral qualification](../status/2026-09-21-konnaxion-
 |---|---|
 | [Konnaxion](https://github.com/Rejean-McCormick/Konnaxion) | Civic consultation, finalized DecisionRecords, collaboration and accountability; Keen Konnect is the stable collaborative core |
 | [Konnaxion Worlds](https://github.com/Rejean-McCormick/Konnaxion-Worlds) | Scoped universe/world definitions for civic context; package presence does not prove an active World |
+| [Kosmark](../2-Technical-Reference/40-integration/kosmark/README.md) | Local Universe/World catalogue and pack review, manifest composition, observed inventory reconciliation and explicit native DEV load; no publication or qualification authority |
 | [Orgo](https://github.com/Rejean-McCormick/Orgo) and [Orgo Worlds](https://github.com/Rejean-McCormick/Orgo-Worlds) | Signals, Cases, Tasks, workflows, organization/tenant state, authorization and durable terminal reconciliation |
 | [Interaction Kernel](https://github.com/Rejean-McCormick/Interaction-Kernel) | Versioned envelopes and adopted profiles; no business state |
 | [Katalyse](https://github.com/Rejean-McCormick/Katalyse) | Specialized knowledge return workbench for authorized contexts; sends evidence-linked candidates to owner review, not completed decisions |

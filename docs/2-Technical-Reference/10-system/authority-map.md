@@ -12,6 +12,7 @@ This page answers one question: **where does authoritative state live?** It is a
 |---|---|---|---|
 | Civic/public domain state, participation, deliberation, finalized `DecisionRecord` | **Konnaxion** | Consumers may receive authenticated projections/events | Orgo, Kristal, Koali and IK do not become civic-state owners |
 | Workflow, Signal, WorkflowVersion, Case, Task, IntegrationOperation, outbox/reconciliation | **Orgo** | Other systems may trigger work or consume durable results | Konnaxion/Koali do not write Orgo work tables |
+| Versioned design recipes, scoped composition/binding plans and local rehearsal evidence | **OrKestra** (observed local candidate) | Owners may separately review exact versioned handoff proposals | No operational state, native release, canon, global identity, permission or navigation authority |
 | Scope discovery, source acquisition and noncanonical evidence intake | **Skope / integrated EncyK** | Médiathèque and approved mapping consumers may accept explicit exports | Research candidates never validate semantic truth or acquire Moodle authority |
 | Durable source, snapshot, representation and physical file custody | **Médiathèque** | Accepted immutable source references may support semantic authoring | Custody does not own KQ/KP identity or learning decisions |
 | Multilingual read-only encyclopedia/articles | **EncyKlopedia** | Admitted derived read surfaces supply searchable presentation | EncyKlopedia does not acquire raw sources or approve semantic truth |
@@ -140,3 +141,7 @@ See [diagnostic lifecycle and source evidence](../../inventory/KRISTAL_DIAGNOSTI
 ### KorDiag — diagnostic authority only
 
 KorDiag owns its run evidence and integrity-linked local verdicts about Kor, not Kor product state, Konnaxion/Orgo state, IK semantics, receiver admission or public release authorization. [Source and verification limits](../40-integration/kor-khorus-inkuisite/README.md).
+
+## OrKestra coordination supplement (2026-12-25)
+
+[Composition authority and readiness](../40-integration/orkestra/README.md). C0 remains the architecture/portfolio authority; each owner controls native records and effects. The original authority-map bytes captured on 23 December remain historical OrKestra source evidence, not a live pin to this revised file. Neither that capture nor this supplement admits a canonical target role or replaces an owner contract.

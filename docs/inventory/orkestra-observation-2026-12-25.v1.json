@@ -1,0 +1,869 @@
+{
+  "format": "koa.c0-orkestra-observation/1.0",
+  "as_of": "2026-12-25",
+  "classification": "OBSERVED_SNAPSHOT",
+  "identity": "LocalSnapshot/OrKestra",
+  "authority": "coordination_only_non_normative",
+  "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\OrKestra",
+  "github_repo": null,
+  "git_origin": null,
+  "git_head": null,
+  "exact_remote_revision_verified": false,
+  "code_capture_authority": false,
+  "git_operation_authority": false,
+  "publication_authority": false,
+  "qualification_authority": false,
+  "native_effect": false,
+  "release_admission": "BLOCKED",
+  "sources": {
+    "c0_snapshot": {
+      "filename": "znapshot_kOA_Digital_Ecosystem_12251130.zip",
+      "sha256": "93589a5d46e41868d3ab4846a91375a3a619b510aecbf54056e4372095cc17bf",
+      "authority_map_before_update_sha256": "8524b0a3e418dd22c1facbefe6c2f8f4d32a7d675723fd159c070bd7cc3103a8",
+      "target_corpus_present": false
+    },
+    "installed_v0_3": {
+      "filename": "znapshot_OrKestra_12251025.zip",
+      "sha256": "afdab7249634980ea7d9a943113079addb102947f5bbbb084b6640727e8c0a50",
+      "status": "OBSERVED_SNAPSHOT",
+      "windows_result": "operator supplied successful installation transcript",
+      "tests_passed": 861,
+      "module_calls": 5777,
+      "successful_directed_pairs": 62,
+      "declared_directed_pairs": 65
+    },
+    "prepared_v0_4": {
+      "filename": "OrKestra_I003_v0.4_I004_Readiness_Consolidated.zip",
+      "sha256": "fd64f918c42a5334e13525cb1fc5d134cd9e6f9a8b0fff5b372edfd992709bf2",
+      "status": "PROPOSED_LOCAL_SUCCESSORS",
+      "linux_install_on_exact_snapshot": "passed",
+      "windows_installation": "UNCONFIRMED",
+      "tests_passed": 986,
+      "new_tests_passed": 125,
+      "additional_traced_module_calls": 729,
+      "original_successful_pairs": 62,
+      "original_declared_pairs": 65,
+      "proposed_graph_pairs": 62,
+      "new_real_pairs": 0,
+      "successors_admitted": false,
+      "validation_evidence_sha256": "258dc40e705e214438125a2d23bcda3ed91948db86493f0d744ed912bacc38d9"
+    },
+    "frozen_source_capture": {
+      "filename": "kOA_SMARTDUMP_1d1c36b1-b34d-4a40-b3cb-7d60d19904db.zip",
+      "sha256": "d3ed7545efe9d3caf6f46755e1acaa8d8bb6f474fc60beefcd333f1b0d73f526",
+      "date": "2026-12-23",
+      "upstream_index": {
+        "path": "library/upstream/index.json",
+        "sha256": "b5185c6e79050a05210c9f7508c788d7708b186d7a8decb2b765a561a3228a8f",
+        "source": "installed-v0.3"
+      },
+      "ecosystem_catalog": {
+        "path": "library/ecosystem/catalog.json",
+        "sha256": "e26a3388ac1531936b3dcac4f99a3f95f057613c8c54118ba5f920cfc8615783",
+        "source": "installed-v0.3"
+      },
+      "upstream_reference_count": 401,
+      "owner_reference_count": 55,
+      "native_contract_adoption_count": 0,
+      "scope": "Historical file-byte evidence only; not the C0 canonical 55-role portfolio or active deployment."
+    }
+  },
+  "campaign": {
+    "edition": "0.3.0 draft ecosystem edition",
+    "assignment_review_artifacts": 170,
+    "role_candidates": 100,
+    "environment_candidates": 40,
+    "starter_packs": 3,
+    "validated_packs": 143,
+    "binding_overlays": 143,
+    "platform_candidates": 24,
+    "integration_review_gates": 6,
+    "scope_contexts": 81,
+    "native_blocked_contexts": 81,
+    "gates": [
+      {
+        "id": "I001",
+        "status": "BLOCKED_ADMISSION_PENDING",
+        "evidence": {
+          "path": "workstreams/integration/role-admission/review-2026-12-24/I001-reviewed-role-manifest.json",
+          "sha256": "06e50d452e8a9673aa0d86b12e7329a324bc844cf21ccc41da0860aa392c8bbf",
+          "source": "installed-v0.3"
+        }
+      },
+      {
+        "id": "I002",
+        "status": "LOCAL_REVIEW_NATIVE_BLOCKED",
+        "evidence": {
+          "path": "workstreams/integration/environment-assembly/final-review-2026-12-24/environment-review.json",
+          "sha256": "143a3fd40dcae9b1989317f8bc95824a3fb6d45d50ccd9082fee90cc54998993",
+          "source": "installed-v0.3"
+        }
+      },
+      {
+        "id": "I003",
+        "status": "LOCAL_REVIEW_SUCCESSORS_PROPOSED",
+        "installed_evidence": {
+          "path": "workstreams/integration/platform-assembly/local-integration-v0.3/expected-evidence.json",
+          "sha256": "5d964347c88a8ef6fe774987fe8eaf68d295339bdf96fe8bf0650b8c137a1beb",
+          "source": "installed-v0.3"
+        },
+        "prepared_evidence": {
+          "path": "workstreams/integration/platform-assembly/local-integration-v0.4/expected-evidence.json",
+          "sha256": "d208b2554c311302ec7a90dc8dc2d6b167d97cfe589460fee92a808bc2a6e75e",
+          "source": "prepared-v0.4"
+        }
+      },
+      {
+        "id": "I004",
+        "status": "BLOCKED_NATIVE_QUALIFICATION",
+        "evidence": {
+          "path": "workstreams/integration/native-qualification/local-readiness-2026-12-25/readiness.json",
+          "sha256": "aa7ad8b8c5825aaad05bfe8d04f5edb4da13973dd5bf67835171a88b96b00f8c",
+          "source": "prepared-v0.4"
+        }
+      },
+      {
+        "id": "I005",
+        "status": "LOCAL_PROJECTION_REVIEW_NATIVE_UX_BLOCKED",
+        "evidence": {
+          "path": "workstreams/integration/personal-knowledge-ui/final-review-2026-12-24/READINESS.md",
+          "sha256": "26d9f8bc2d0c0209e3ed38b7da922f406bfcd4be4e8b79eec3a0af0772db860a",
+          "source": "installed-v0.3"
+        }
+      },
+      {
+        "id": "I006",
+        "status": "BLOCKED_RELEASE_ADMISSION",
+        "evidence": {
+          "path": "workstreams/integration/release-candidate/final-review-2026-12-24/REPORT.md",
+          "sha256": "805ddaab37cef779f03e51f0a739dce1efb09bc4cafffd35b0bb7e8766c80968",
+          "source": "installed-v0.3"
+        }
+      }
+    ]
+  },
+  "owner_source_paths": [
+    {
+      "path": "README.md",
+      "sha256": "f470716109c7040ae1ab144f8336ca08b087a62f8956075ee8b751a37ac8e8b3",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "c844823b63f24ce413fbe5f56b8bd810f552b5a4d87d07dfaa428eaef658627a",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/01-architecture.md",
+      "sha256": "d152b0c42a0dbbd89feaa2f12dfac1567fa14f17bde7d74eeb320d3326649355",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/07-security.md",
+      "sha256": "fbe09c6306d5f5d76455af09e075b7052b8594318f86c8b081475b2f1c4f4893",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/13-parallel-program-170.md",
+      "sha256": "747432571288f18381cdf07f786e9cc1a50e11cfe855bffd82fb828d660a11b1",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/14-workstream-contract.md",
+      "sha256": "58b913930d25fefc76ad66f08f89c8f54688aa1e4eed55252ffde80280835176",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/15-ecosystem-composition.md",
+      "sha256": "b7537b912c52db2ab7e758dea6ce903ae7f9b97e0cbb4e92527a5bfcb2121ab8",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/16-capability-binding-contract.md",
+      "sha256": "f66a7021fe14cd53315be68a9d428632acae057f6e6f425ca03ef1a85cfeaddb",
+      "source": "installed-v0.3"
+    },
+    {
+      "path": "docs/17-ecosystem-owner-map.md",
+      "sha256": "98fedadccf9fdc3c47aecb5b94d8bca9e71028f8f0ef5fce21b9da29281766aa",
+      "source": "installed-v0.3"
+    }
+  ],
+  "local_draft_schema_references": [
+    {
+      "path": "schemas/library-pack.schema.json",
+      "sha256": "da5c38a36743ca41ddd37531509e5266844e9ae5c3077d44715e387c539c9ebd",
+      "source": "installed-v0.3",
+      "format": "orkestra.library-pack/1.0"
+    },
+    {
+      "path": "schemas/capability-bindings.schema.json",
+      "sha256": "c18e7c3d1f10abacb8eb4522ccb63b1992a4696de8801360bed8d8abd19c0323",
+      "source": "installed-v0.3",
+      "format": "orkestra.capability-bindings/1.0"
+    },
+    {
+      "path": "schemas/assembly-request.schema.json",
+      "sha256": "68a9f28a758fe0ff19714658ecaaa8cdb29c057232c2bccd5a77b62b50e2d863",
+      "source": "installed-v0.3",
+      "format": "orkestra.assembly-request/1.0"
+    },
+    {
+      "path": "schemas/composition-request.schema.json",
+      "sha256": "cba73d301fcc5ca3552961f43885c298023620ae18aab5b18548bb9baba2e7d2",
+      "source": "installed-v0.3",
+      "format": "orkestra.composition-request/1.0"
+    },
+    {
+      "path": "schemas/ecosystem-catalog.schema.json",
+      "sha256": "d0a82bc49e74d8b56ea98f10ba9432e715d70c5a169af05e75467c7068616d27",
+      "source": "installed-v0.3",
+      "format": "orkestra.ecosystem-catalog/1.0"
+    },
+    {
+      "path": "schemas/workstream-request.schema.json",
+      "sha256": "31372afc1cfb6711e889027e4a3fcf851dba0458ed9f0c355a6be474cdac2027",
+      "source": "installed-v0.3",
+      "format": "orkestra.workstream-request/1.0"
+    },
+    {
+      "path": "schemas/workstream-result.schema.json",
+      "sha256": "9b05c5cc48d641d5fd8ae881b707b59562ea793538ee85207511b0f0ab5d0453",
+      "source": "installed-v0.3",
+      "format": "orkestra.workstream-result/1.0"
+    },
+    {
+      "path": "schemas/comparison-fixture.schema.json",
+      "sha256": "4655d74e279bb5a8a09bcb5666e4cc02deacc4a5abce4cb2afd6f97460153f73",
+      "source": "installed-v0.3",
+      "format": "orkestra.comparison-fixture/1.0"
+    },
+    {
+      "path": "schemas/view-fixture.schema.json",
+      "sha256": "0a123f3e8d0c2aa603a6ccdbd8a76e9cd1d4e22915155c53be7dec5fc23a1b53",
+      "source": "installed-v0.3",
+      "format": "orkestra.view-fixture/1.0"
+    }
+  ],
+  "platform_contract_references": [
+    {
+      "assignment": "P009",
+      "slug": "access-policy",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/access-policy/contract.json",
+        "sha256": "4dfca08da93078058396db3b050c580485b54c5f683c6902ec2234e3f2880614",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/access-policy/module.py",
+        "sha256": "f3d35d2235d93174c06d0887d1ec99e2329330908a5547f1836538beef265762",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P004",
+      "slug": "composer",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/composer/contract.json",
+        "sha256": "d14e66dffef3645c5ccfebbbfeff511c7214cba62c0bdec73078c034438b4e7b",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/composer/module.py",
+        "sha256": "974efd17d5982b2600f8bc5cd71eff4b00172ade9ad758c742e4bbb87686a3e5",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P002",
+      "slug": "discovery",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/discovery/contract.json",
+        "sha256": "2735e29e319423e6170aa9a5c1f87d7cca401931f6f0093c4b04342b782fd1aa",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/discovery/module.py",
+        "sha256": "3f6b3ba5e07219801df75a3c164a7c8b3a41bcd3b38912e4fe401825e069b83d",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P013",
+      "slug": "dossiers",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/dossiers/contract.json",
+        "sha256": "41e41de644f331786fc2bb88395276dbfc13ff1befdd3583a9fd579a664399d6",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/dossiers/module.py",
+        "sha256": "7f5f24803a949dcdb41314f18f344cde3601a50af612827653a0e5f71f1f2eec",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P018",
+      "slug": "fork-sync",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/fork-sync/contract.json",
+        "sha256": "af985ae120e3266eb4b3925886859a9ab2f22ae8e0d5d238adba533f9a6ccf01",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/fork-sync/module.py",
+        "sha256": "4852ab7dda57c5002b0994c6514a98a9273389e7aef502fe07f5efe7a2764882",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P008",
+      "slug": "identity",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/identity/contract.json",
+        "sha256": "4eb06ef84eb0f0047d3287f6695ba196562e2dea128295f6df0d3e618e74502a",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/identity/module.py",
+        "sha256": "d6af58b40f2627fbacb56d80261b52de1125f717a71e8a1e8ac1e77ecdadd6cd",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P021",
+      "slug": "kernel-delivery",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/kernel-delivery/contract.json",
+        "sha256": "f1ecd67eb108adf3a1a40af955d5ff2c0bb5ec326ca3c8afbd728cc7a8b14df2",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/kernel-delivery/module.py",
+        "sha256": "2f8de093a9c1372be2173cee13c57cb9c0b640d9103a7bffcbf2289863834ea8",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P007",
+      "slug": "lifecycle",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/lifecycle/contract.json",
+        "sha256": "d720b2480014aeb1a4a2a184b69377c87710970f1c601ffc93d885ff2452351c",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/lifecycle/module.py",
+        "sha256": "eaa035219c24be27f07d20bfe69d68a4c0346ce0ba94f92f01e2e22315573da9",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P024",
+      "slug": "localization",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/localization/contract.json",
+        "sha256": "b208e2901f5208ae12bde6a34e2e0a95f88880d4fab63c4e8f12a125dba9f079",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/localization/module.py",
+        "sha256": "13a2fa92dd1ecbb2b04afe390e0fece99bca46f27f60671bed0d388a31ddaf6b",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P003",
+      "slug": "model-graph",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/model-graph/contract.json",
+        "sha256": "49ac084de5e9f60b9c87b48d461da9784facffc75b16320ebbbd357a5953093a",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/model-graph/module.py",
+        "sha256": "673cd4c2c0d843ff4ba806f1032fa2447e7dfe44e4a2f213c5dda88eb75f7ac6",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P006",
+      "slug": "native-compiler",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/native-compiler/contract.json",
+        "sha256": "4de406af000b58211097accf320ab8f06a6364c7643829840d977d73b9d445da",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/native-compiler/module.py",
+        "sha256": "4f7c88957990ab0911ac480f00176ad4ef7166847a490cd99eab0712c4319818",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P022",
+      "slug": "observability",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/observability/contract.json",
+        "sha256": "cefe14649a37d1ad5d1d016feda80f084d55b5decb0a044249701df88e07d5cc",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/observability/module.py",
+        "sha256": "c0b10c50c2654228518f3696412a57f2d41e7f7249d11240faff287312c5e7d0",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P023",
+      "slug": "offline-distribution",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/offline-distribution/contract.json",
+        "sha256": "d75fb4e14dc9bbce46a1a304a8737773d4494fff19fb6cb2a8ffa994835d1d8c",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/offline-distribution/module.py",
+        "sha256": "5ef18be19e3cfeb08e8c568d722a1cfe3fcde6c3932a6275ad44cdf807471f53",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P020",
+      "slug": "orgo-bridge",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/orgo-bridge/contract.json",
+        "sha256": "fc1cb348c1a5f62f999f9f2d74b07e6ad356c546ae322ce9d7ca3b746ffb3e19",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/orgo-bridge/module.py",
+        "sha256": "01cc1623181e53aa7c36598336aaa6ab8c8db7f5ed5673080e5a3108bff1b0d9",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P005",
+      "slug": "parameters",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/parameters/contract.json",
+        "sha256": "48d7078cfc17d29d2abb2e91fffff3fa6f0a37085efc885abfc871215ba50167",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/parameters/module.py",
+        "sha256": "aacd6a2673fce8567021774deb21f7f685ff1097a42328504ed5368d130be1ef",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P012",
+      "slug": "personal-view",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/personal-view/contract.json",
+        "sha256": "7a54d89fdb286f2a1ed85b35d5192aa9447aa79b6fbc299d1ab1708b9381ffd8",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/personal-view/module.py",
+        "sha256": "bba4835532fbe3f0ae4f11016dce084a476edea13d0df9a72d1d1e4e97603720",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P015",
+      "slug": "provenance",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/provenance/contract.json",
+        "sha256": "252315b936c7d3d7cc89344188b026bbdf24c45109c09434ed36295402ebf01a",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/provenance/module.py",
+        "sha256": "b60e7bd790eeef007759280b0fddae42f1f8eede4f1d315c8fc4c38e7c285204",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P010",
+      "slug": "publications",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/publications/contract.json",
+        "sha256": "c67007aae2965f4a0a19708b768534f617a75f8da1436839f982d4ce424225fe",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/publications/module.py",
+        "sha256": "00c729e2ef8e7f8c2a9f2ec2fd8d8d9deb3101023ee59d2af34549fc6d77126a",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P017",
+      "slug": "reconciliation",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/reconciliation/contract.json",
+        "sha256": "7540697d32676cd1ca8287dbf8db35d7f19bfb11d641e5c4d2ff1f99d2ae7821",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/reconciliation/module.py",
+        "sha256": "3e3de43355e2ec71dcb2af5f02ea6203a25fdc091ceeea2e361e2d7ea086843f",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P001",
+      "slug": "registry",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/registry/contract.json",
+        "sha256": "a58b6a0c71ee304a391d7187f7d1669b91ea79318e76e9ffe9b01b7c31d48c85",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/registry/module.py",
+        "sha256": "20feb60bfd7798704731e1fdd518331c523605fb786e3b19bb0cd78cdc658038",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P016",
+      "slug": "semantic-alignment",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/semantic-alignment/contract.json",
+        "sha256": "c3697dd0d0bf40a1e97639487a3e20e22027629f258b09fd4d28b995c1318557",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/semantic-alignment/module.py",
+        "sha256": "2e63839e3dfca3c4f505f6537106aa0de03a6deb25c44897f7fce736cd3a9e31",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P014",
+      "slug": "source-refresh",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/source-refresh/contract.json",
+        "sha256": "c6d9f1314404dcce0810c813c4e9849875055420a76680ae55a3c84b9624cb0b",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/source-refresh/module.py",
+        "sha256": "80dc1792aa21b03d673fd4dc484a95d244c26cc33425def40be02c94fb35c8e0",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P011",
+      "slug": "subscriptions",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/subscriptions/contract.json",
+        "sha256": "5cf2a883e0caf187c15b9c17302339cede407cd214696fc19a6fd30d7498879a",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/subscriptions/module.py",
+        "sha256": "b90e971e58c369529cf6ec8458efb134153bad09c4bb2d840be9cfd1c2bf90bf",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    },
+    {
+      "assignment": "P019",
+      "slug": "workflow-bridge",
+      "version": "0.1.0",
+      "contract": {
+        "path": "workstreams/platform/workflow-bridge/contract.json",
+        "sha256": "e7e23af2a5817bbd4ed1194a245f0a08d5ac740395a0ee10f41a503d18c03b34",
+        "source": "installed-v0.3"
+      },
+      "module": {
+        "path": "workstreams/platform/workflow-bridge/module.py",
+        "sha256": "e6ea39335dc941512dd3131fac811f4596ebfdde950497b8e4d660cb9d4b8a41",
+        "source": "installed-v0.3"
+      },
+      "qualification": "LOCAL_REVIEW_CANDIDATE"
+    }
+  ],
+  "successor_contract_references": [
+    {
+      "assignment": "P007",
+      "version": "0.2.0",
+      "contract": {
+        "path": "workstreams/integration/platform-assembly/local-integration-v0.4/successors/lifecycle/contract.json",
+        "sha256": "7cc8645bee8099ee92d170c9cf2e9d9bc4affe484286268f70867414337d398a",
+        "source": "prepared-v0.4"
+      },
+      "module": {
+        "path": "workstreams/integration/platform-assembly/local-integration-v0.4/successors/lifecycle/module.py",
+        "sha256": "309b7a6a8b408e731a9c34a1ded5fdf49adbb56e319a7c86fe81a7a8851507be",
+        "source": "prepared-v0.4"
+      },
+      "admission": "PROPOSED_NOT_ADMITTED",
+      "deferred_native_dependency": [
+        "P021"
+      ]
+    },
+    {
+      "assignment": "P011",
+      "version": "0.2.0",
+      "contract": {
+        "path": "workstreams/integration/platform-assembly/local-integration-v0.4/successors/subscriptions/contract.json",
+        "sha256": "2da392b4ba6de21bbfb4a782ba8b9babefc74fd028ea56b876a94d44416bc4f2",
+        "source": "prepared-v0.4"
+      },
+      "module": {
+        "path": "workstreams/integration/platform-assembly/local-integration-v0.4/successors/subscriptions/module.py",
+        "sha256": "5eb15bc606a8828bd51c6010dfac1aed2cadd99bc116d32af3a0a7c96d07bec7",
+        "source": "prepared-v0.4"
+      },
+      "admission": "PROPOSED_NOT_ADMITTED",
+      "deferred_native_dependency": [
+        "P021"
+      ]
+    },
+    {
+      "assignment": "P018",
+      "version": "0.2.0",
+      "contract": {
+        "path": "workstreams/integration/platform-assembly/local-integration-v0.4/successors/fork-sync/contract.json",
+        "sha256": "f3fb949666b83af325556dea8fb777aa8513e8e7da8e82239d8df7e444b37555",
+        "source": "prepared-v0.4"
+      },
+      "module": {
+        "path": "workstreams/integration/platform-assembly/local-integration-v0.4/successors/fork-sync/module.py",
+        "sha256": "e90e71555bf04c6327180b0302fb8f4d75083a827ab4940888c2b4aa5b31f9d4",
+        "source": "prepared-v0.4"
+      },
+      "admission": "PROPOSED_NOT_ADMITTED",
+      "deferred_native_dependency": [
+        "P017"
+      ]
+    }
+  ],
+  "native_qualification_references": [
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "874bec17e3c01d920d8acea9c2ab29cdaca5194b8bcf3942a5443dd034ee7f34",
+      "capability_id": "konnaxion-worlds.world-pack",
+      "evidence": [
+        {
+          "locator": "README_UNIVERSES_NESTED_V3.md",
+          "sha256": "ae97f50281234ea948e09a82aa70a7eec76b084acadc90b309d7d1a8bea2a945"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "Konnaxion-Worlds",
+      "required_next_evidence": "Exact WorldRelease acceptance, scope, parser, version/digest and separately authorized activation",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "c3ef6c50a65b5ad60ba6e114fe0009552d5a70960ce8cc480520c45fb37616d5",
+      "capability_id": "konnaxion-universe-worlds-manager.world-review",
+      "evidence": [
+        {
+          "locator": "README_NESTED_MANAGER_V3.md",
+          "sha256": "caff4e05dfa67b0d242c6fb535d4f8f15743e2a97a97bb3699534dee9056909a"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "Konnaxion-Universe-Worlds-Manager",
+      "required_next_evidence": "Owner-local preview/load contract and explicit scoped owner action",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "19623cc260fb0e310b4ea1f85b1d296794ebd8f575b9abb3ca333fab7bf5dec1",
+      "capability_id": "orgo.operational-work",
+      "evidence": [
+        {
+          "locator": "README.md",
+          "sha256": "43b5050baa59d0a1068a43843bfa0e7e5065eded22b2158d142739ab37cc80cc"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "Orgo",
+      "required_next_evidence": "Exact owner case/task handoff, effect permission, independent receipt and recovery protocol",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "eb9617981d15a862164bc91340d2fa28c91ffdd3e7dac9839fad44d2f5d4d7cc",
+      "capability_id": "konnaxion-capsule-manager.capsule-plan",
+      "evidence": [
+        {
+          "locator": "README_UNIVERSES_NESTED_V3_CAPSULE.md",
+          "sha256": "c9cfac50a0a7999a9d698c957f42cff5f62634aa4dc6b581ded8f927b179d882"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "Konnaxion-Capsule-Manager",
+      "required_next_evidence": "Exact capsule plan interface, artifact set, nonprivileged preflight and separate promotion decision",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "b1be2e13aff1641a16479df4f384bdf4321e8364ce15c06fb8b34582dcae01cf",
+      "capability_id": "konnaxiondiag.capsule-qualification",
+      "evidence": [
+        {
+          "locator": "docs/GO_LIVE_V6116_CONTINUATION.md",
+          "sha256": "6e3efa3007dcf91e35a72ae56a71b71abcdecaec42e9460a5e1a3f63566fa6ba"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "KonnaxionDiag",
+      "required_next_evidence": "Fresh independent diagnostic over exact scope/release; historical expired Gate cannot be reused",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "2761deb668724c49c60f83a2dafea620b3e70d8500dab0c9bdf705ea47d2524c",
+      "capability_id": "levelupdiag-orgo.orgo-qualification",
+      "evidence": [
+        {
+          "locator": "README.md",
+          "sha256": "d259af72a26a5ef5d84691475f7e10a545c42e53fa88de9860a3bc7a9b3befe4"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "LevelUpDiag-Orgo",
+      "required_next_evidence": "Independent exact Orgo target qualification and acceptance evidence",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "f022e56e813a9ee4f830a0757eac945d05bc042857a90d27894d72e2162b6887",
+      "capability_id": "interaction-kernel.adopted-profile",
+      "evidence": [
+        {
+          "locator": "README.md",
+          "sha256": "3612e79962888bc04aadf8be51d42b6e497bf6bbe5abe8b4f543c924ba6680fe"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "Interaction-Kernel",
+      "required_next_evidence": "Exact bilateral OrKestra profile/version/schema/digest and TCK, adoption by both owners; unrelated profiles are not substitutes",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "1d79d5f16959d50029295695a9fd53ef273cdc4445890643cc541f4e4feba309",
+      "capability_id": "koa-linux-koali.platform-admission",
+      "evidence": [
+        {
+          "locator": "README.md",
+          "sha256": "7503165e679c4ac19b31cc033115119c4aa880d694f5982342b0d1590f580179"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "kOA-Linux-Koali",
+      "required_next_evidence": "Owner platform admission, explicit scoped effect permission and rollback decision",
+      "status": "blocked"
+    },
+    {
+      "adoption": "unresolved",
+      "archive_sha256": "a27e6dbc74e59ea2bd7f31fdbcdaec6d2f85e65860d254c45efda2a92d5b2663",
+      "capability_id": "daat.external-interop",
+      "evidence": [
+        {
+          "locator": "docs/40-CURRENT-DEPLOYMENT-SCOPE.md",
+          "sha256": "76b6159b9ec057fbcbab80eaac2d08cc09d8e454e3f14a8c516d2cf62bbae9c0"
+        }
+      ],
+      "independent_qualification_receipt": null,
+      "native_contract": null,
+      "owner_contract_digest": null,
+      "owner_contract_version": null,
+      "permission_receipt": null,
+      "repository": "Daat",
+      "required_next_evidence": "External-only use, approved endpoint/rights/contract if ever required; not an internal dependency",
+      "status": "disabled-external-only"
+    }
+  ],
+  "decisions": [
+    "Retain the 55-role target, legacy registries, public projection and historical source pins.",
+    "Record OrKestra as unselected local-only source observation; no GitHub identity or new capture authority inferred.",
+    "Do not copy owner schemas or workstream implementations into C0.",
+    "C0 authority-map update is a new documentary supplement; old OrKestra source pin refers to original captured bytes."
+  ]
+}

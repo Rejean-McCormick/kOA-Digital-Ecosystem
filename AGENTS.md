@@ -58,3 +58,11 @@ Preserve Keen Konnect as stable core; Katalyse is a recursive knowledge transfor
 
 ## Kristal private hosting coordination (2026-12-18)
 Use the [dated coordination record](docs/integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md). Preserve owner contracts and the restricted Manager routing registry; do not create a parallel C0 registry or disclose private host mapping in public architecture projections. No documentation change authorizes adoption or publication.
+
+## OrKestra design-time composition supplement (2026-12-25)
+
+Read [the C0 composition record](docs/2-Technical-Reference/40-integration/orkestra/README.md) and [dated source ledger](docs/inventory/orkestra-observation-2026-12-25.v1.json). OrKestra's recipe and assembly plane is distinct from C0 and owner runtimes. Preserve frozen source pins, owner-native contracts, scope and policy; no implicit authorization, auto-activation, new bus, truth engine or navigation shell. I003 local tests do not qualify I004/I005 or admit I006. Do not infer Git identity or capture authorization from the supplied snapshot.
+
+## Kosmark catalogue workspace supplement (2026-12-25)
+
+Use the [C0 catalogue coordination note](docs/2-Technical-Reference/40-integration/kosmark/README.md) and [dated owner snapshot observation](docs/inventory/kosmark-observation-2026-12-25.v1.json). The old local manager identity resolves to Kosmark; use the existing inventory and documentary policy, not a parallel catalogue. Do not conflate preview, explicit native local DEV load, World promotion, publication and Kristal Runtime Pack activation. No automatic runtime, remote, Git or qualification action.

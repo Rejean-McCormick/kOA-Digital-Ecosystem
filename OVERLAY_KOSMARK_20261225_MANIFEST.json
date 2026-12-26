@@ -1,0 +1,173 @@
+{
+  "format": "koa-offline-overlay-manifest.v1",
+  "as_of": "2026-12-25",
+  "base_archive": "znapshot_kOA_Digital_Ecosystem_12251621.zip",
+  "base_archive_sha256": "c78f8960eb41393a1aceb3a62902e0304c7e545357193f997e2ea4ab124a8209",
+  "application_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA_Digital_Ecosystem",
+  "classification": "C0_DOCUMENTATION_AND_LOCAL_IDENTITY_UPDATE",
+  "delete_paths": [],
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "operation": "replace",
+      "base_sha256": "54895ef64afc3b3367f3609917fd8c880e603c434350a80e0b7ce9b57aca9af6",
+      "updated_sha256": "fc1f2b263d6ed83e7bae27f6fc58d6499d332c4a15846468a0bd24f215f8b5e2"
+    },
+    {
+      "path": "README.md",
+      "operation": "replace",
+      "base_sha256": "3b924a95b4b474da5b70982d28a18fb4496c7e31f6e20e405e7a0c98cf48646f",
+      "updated_sha256": "0a48986bfc6b29217ea1b13083edab50c2e795c26b93c6ddb1a975879a6f45ec"
+    },
+    {
+      "path": "README_UPDATE_KOSMARK_20261225.md",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "27c1b6c660ceff65185bdb19bf31d028e4d6db79a8f0021fd1408da9c65321de"
+    },
+    {
+      "path": "docs/1-Overview/Components-Konnaxion-and-Malkuth.md",
+      "operation": "replace",
+      "base_sha256": "72a23fc991e388f0fcfe5cb35df6b3e20cb57b5fb73c960a4d873f264c33b8ce",
+      "updated_sha256": "33e96b23f280bfa719d8047fd1d618fcc2e9b892f70634ae04e0b840b17783f1"
+    },
+    {
+      "path": "docs/1-Overview/Components.md",
+      "operation": "replace",
+      "base_sha256": "12df7e8bc9bf4ecfdff1610026ee246f5da81b366ba69a8b8fe2b7d9199a7258",
+      "updated_sha256": "1f556bc620e389749b60fdc26b1510565a7c0e38508ee1458d149c87050e8c0c"
+    },
+    {
+      "path": "docs/2-Technical-Reference/10-system/components.md",
+      "operation": "replace",
+      "base_sha256": "11f084a38c736c3ade1b009c187f0fd031441bc33b2f22e56c35a6dd27059377",
+      "updated_sha256": "0dbdf4e6fc2dabdf09621021c2259659c375411203fe075ee6d3dc814c479602"
+    },
+    {
+      "path": "docs/2-Technical-Reference/40-integration/kosmark/README.md",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "dbbede92b11e38f6bc994f5775afade37ce6050cc432d57122f9e27cb7bff242"
+    },
+    {
+      "path": "docs/2-Technical-Reference/40-integration/multilingual/CODE_A_METTRE_A_JOUR_MULTILINGUE.md",
+      "operation": "replace",
+      "base_sha256": "4772aa493e75714ad574d43b1944af591e8a423a8df91f6230b3ff7a46d781ea",
+      "updated_sha256": "e6a2ec5e02ac624923f6a0566a084923b21ff7cf717e49886e95fd45ffa8f02b"
+    },
+    {
+      "path": "docs/2-Technical-Reference/40-integration/multilingual/RESPONSABILITES_DEPOTS_DIK_V6.md",
+      "operation": "replace",
+      "base_sha256": "e938cad62b423a4e9beba69408b629283db1d7e54c45e6095925ab7df2e42b7b",
+      "updated_sha256": "c292634150414a0df1b29bc202afe6926512b43c1b981162cc36d9f71251e4ae"
+    },
+    {
+      "path": "docs/2-Technical-Reference/index.md",
+      "operation": "replace",
+      "base_sha256": "d746f1c6a53887a6c445edda7e6bd7bf8e907ed3453a42baab2d5fccb1ee7ff5",
+      "updated_sha256": "21c89783f3aefb89bba92e5685803cd4bf811f06c09eabf615caeef7b4559aae"
+    },
+    {
+      "path": "docs/ai/AI_CONTEXT.md",
+      "operation": "replace",
+      "base_sha256": "1c8a4d29035a9d3994345d7d1c889a58d0a41edcbbb8c6f215d522db0f3ae757",
+      "updated_sha256": "953dc9c607c145a14546cd8032c31493b9c33c101207d38753ce7ac62466e485"
+    },
+    {
+      "path": "docs/ai/INDEX.md",
+      "operation": "replace",
+      "base_sha256": "fa10664e5f79cca87bedecec632fdfeaa2d37f0f724a3efe414af3f78a320875",
+      "updated_sha256": "e459cff7f773c878d13b7214449f3f7cedcd14c26ce96dc10395219f917a32f8"
+    },
+    {
+      "path": "docs/guide/README.md",
+      "operation": "replace",
+      "base_sha256": "b213f5cbe0443b3dcf297d4c6fb985a98a721692245de792271cd346c5ba0add",
+      "updated_sha256": "ba5cbceb877a2ffae8d872ca6273cf283bdbc4c56d509d069daf3c035c0fdd2b"
+    },
+    {
+      "path": "docs/guide/current-landscape.md",
+      "operation": "replace",
+      "base_sha256": "d8f82b36e73d6f76b58791b2915964a9fa0d7c476ae92b9a9d920d1908ba95db",
+      "updated_sha256": "4fe7847ff6a2f742f2fc8957d4c1d901d2125a454ece704cbffdcb3d2e00610a"
+    },
+    {
+      "path": "docs/guide/portfolio.md",
+      "operation": "replace",
+      "base_sha256": "b5d0d2c74fe870ccab79af7984c048d65e1ffee2722faafb44adcd222e63aad2",
+      "updated_sha256": "c39d6900e75dc1df0311a9d7aaa0107c7e17a508f37ad8fc9b6793d5f7daabe7"
+    },
+    {
+      "path": "docs/guide/work-and-governance.md",
+      "operation": "replace",
+      "base_sha256": "fbd38c94fd0410fd79187bc53d70847f494a40c7355442a0255703a5e324504e",
+      "updated_sha256": "eb8304a56e91a5aa8cc0cc793d0cba87cc128b9504eec89b011f07a0012f061c"
+    },
+    {
+      "path": "docs/index.md",
+      "operation": "replace",
+      "base_sha256": "45afd53bcb4808b89443db43c8ceed5fd8b5f0d2a974e172a307512a6e3d8ab9",
+      "updated_sha256": "e4a0dcd07a248788c55bba418bbfb8c9f74c437e0c41ff1facd822c9ec8fd48a"
+    },
+    {
+      "path": "docs/inventory/GITHUB_DESCRIPTIONS.md",
+      "operation": "replace",
+      "base_sha256": "0d3beae6322fd8edd5af337c85e7e5272d957505d2e2b88fdc4b7a85ca0bba7e",
+      "updated_sha256": "3122d447d52bead6a0b730f919a3b3456ab88d04db6510c4f4753ed2d1c6bf5f"
+    },
+    {
+      "path": "docs/inventory/README.md",
+      "operation": "replace",
+      "base_sha256": "2cbbfe8b15db55d863fb4c6e919ec2b1587f9f7e282658145273970f0e1c59c9",
+      "updated_sha256": "5b15fedf2d2966fa95e29306597d26c70d70f796191bbb7a20256f51d7c7e4e5"
+    },
+    {
+      "path": "docs/inventory/additional-repositories.v1.json",
+      "operation": "replace",
+      "base_sha256": "93fa4b714f2619186b76a55523e5d0c112871235410f881ecf88a409f6a0c421",
+      "updated_sha256": "08e6fa4f03348073c77a09c2897eef1afeecf7f6b8539e992be34db2134d87c2"
+    },
+    {
+      "path": "docs/inventory/documentary-sources.v1.json",
+      "operation": "replace",
+      "base_sha256": "b31eb58124dc1d57afaa1fba4e28a5642840b6bee05b91b6fc50568a22ee186e",
+      "updated_sha256": "947fcad259a55a6efd257533fd38dbd80dcd8ebc280c0ece1ce1dc849f27ec12"
+    },
+    {
+      "path": "docs/inventory/kosmark-observation-2026-12-25.v1.json",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "a2c40d1a256a58b1ebbfad01b985374dabeae25d274c8990b5b4bba5ce06d1c1"
+    },
+    {
+      "path": "docs/inventory/repositories.md",
+      "operation": "replace",
+      "base_sha256": "1aeb767ce6374766f844ceed23562d1f4bb208b977453e48ad94e61ead6d7277",
+      "updated_sha256": "541a85a499a7c69c6a202f55a5c8e5f41a2348ad0600b056211d7ac3172aa12d"
+    },
+    {
+      "path": "docs/status/current.md",
+      "operation": "replace",
+      "base_sha256": "003ed13e45500b42f35aee708a8c69f85309666e28f6a41d732c824df49086d7",
+      "updated_sha256": "60f0d1a1d6915390fa4ea38e5b8303519df95ade4db8f1ae9e59aee505b1f180"
+    },
+    {
+      "path": "scripts/render_ecosystem_guide.py",
+      "operation": "replace",
+      "base_sha256": "3fe565b47f3314834327cc53a0ababb6dba5dac8ca33fabb4af3c54e96f82dd3",
+      "updated_sha256": "8d2ab41fa24bf06b05b88b57ab870755943758c55cdbb2ebf75b7c35c3a24f93"
+    },
+    {
+      "path": "tests/test_kosmark_coordination_20261225.py",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "91f0340e6c5606b43ede3b110d5b0b25397cc0a193cad388693e8685cb6328c8"
+    }
+  ],
+  "preserve_unlisted_paths": true,
+  "manifest_excludes_itself": true,
+  "snapshot_index": "Full derived ZIP updates its archive inventory; the overlay omits export metadata so it does not modify the live checkout index.",
+  "git_operation_authority": false,
+  "publication_authority": false,
+  "qualification_authority": false
+}

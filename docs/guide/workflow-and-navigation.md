@@ -8,6 +8,7 @@
 |---|---|---|
 | [kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) / [Wiki](https://github.com/Rejean-McCormick/kOA-Workflow/wiki) | How should roles exchange a work item, evidence and decisions; what happens when the route is interrupted? | Authentication, real task formation and execution are owner-controlled |
 | [kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) / [Wiki](https://github.com/Rejean-McCormick/kOA-Wormhole/wiki) | Where should the next person land, and can they return to an authorized context without losing local work? | Availability, route binding, rights and mutations require owner-side resolution |
+| [OrKestra](../2-Technical-Reference/40-integration/orkestra/README.md) | How can versioned role/environment recipes and capability references form a scoped candidate assembly? | Owner runtime, permission, native handoff and release remain separate |
 | [Koali Spaces](https://github.com/Rejean-McCormick/Koali-Spaces) | How can admitted product surfaces be composed in an optional host? | Products retain their UI/business state and operation authority |
 | [Kor](https://github.com/Rejean-McCormick/Kor) | How does a person handle authorized World-based work, attention and capture on a phone? | Civic and operational state remains Konnaxion/Orgo-owned |
 | [Koali Scenario Mosaic](https://github.com/Rejean-McCormick/Koali-Scenario-Mosaic) | What recognizable sociotechnical situations illustrate possible shared responses? | Editorial scenario and candidate World definitions are not active deployments |
@@ -40,3 +41,7 @@ For real work, Konnaxion and Orgo continue to own decisions and effects; a desti
 - [FC-24 operations and recovery](../target/functional-chains/chains/FC-24-operations-and-recovery.md) — return is distinct from durable business reconciliation.
 
 These are reading cross-references, not additions to the formal 24-chain/55-role register or accepted integrations. See [governed work](work-and-governance.md) and [experience and platform](experience-and-platform.md).
+
+## Design-time assembly before an owner handoff (2026-12-25)
+
+OrKestra composes independent fictional contexts with pinned recipe and binding references before owner authorization. It must not replace Workflow Codex or Kontexte frames, Wormhole, Koali host, Orgo execution, Konductor missions or Kristal authority. Its local v0.3 campaign and staged v0.4 successor review are not adopted native operations. [Composition boundary](../2-Technical-Reference/40-integration/orkestra/README.md).

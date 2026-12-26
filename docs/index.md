@@ -8,6 +8,8 @@ The central documentation is organized around the **intended final system**, not
 - [Repository navigator](guide/portfolio.md) — derived from the existing C0 inventory, including additional projects, companions and local-only identities.
 - [21 December documentary landscape](guide/current-landscape.md) — dated source reconciliation, current evidence and gaps.
 
+- [Kosmark — Universe and World catalogue workspace](2-Technical-Reference/40-integration/kosmark/README.md) — local catalogue, pack review, comparisons and explicit native DEV loading.
+
 ## Final-system entry point
 
 - **[Cumulative functional architecture (24 chains)](target/functional-chains/README.md)** — complete destination model, dependencies, 55-repository coverage and acceptance scenarios

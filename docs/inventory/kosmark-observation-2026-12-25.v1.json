@@ -1,0 +1,270 @@
+{
+  "format": "koa.kosmark-source-observation.v1",
+  "as_of": "2026-12-25",
+  "classification": "OBSERVED_SNAPSHOT",
+  "scope": "Offline owner snapshot and C0 identity/path reconciliation only. Not Git, runtime, publication or independent qualification evidence.",
+  "identity": "LocalSnapshot/Kosmark",
+  "historical_identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+  "declared_source_root": "C:\\mycode\\Konnaxion\\Kosmark",
+  "historical_local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+  "observed_version": "5.0.0",
+  "version_source": "kosmark.py",
+  "owner_guide": "README_KOSMARK_V5.md",
+  "launcher": "Kosmark.pyw",
+  "historical_compatibility_launcher": "Konnaxion_Universe_Worlds_Manager.pyw",
+  "github_repo": null,
+  "github_url": null,
+  "git_origin": "UNKNOWN",
+  "git_head": "UNKNOWN",
+  "exact_revision_verified": false,
+  "archive": {
+    "filename": "znapshot_Kosmark_12251621.zip",
+    "bytes": 98626,
+    "sha256": "fe3adb820dab911fd4ee0af6abdc54a1c026526b27deff2ed4d3748d74c0f8b6",
+    "project_file_count": 41,
+    "zip_member_count": 42,
+    "snapshot_index_sha256": "e9cd4cb6ea500576207804b838ecc8e86e74b5aa07134e5a26efd7d2eb6b4a4b"
+  },
+  "source_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2123,
+      "sha256": "4923758d844e2b509bbecdc8d1a98b45963c36cfa349cdb9a3c39066988ad893"
+    },
+    {
+      "path": "GitSink.bat",
+      "bytes": 2823,
+      "sha256": "39808aa8e657ef581c52b45559ba6b9f739ab881a9794bbc0ded644009c15356"
+    },
+    {
+      "path": "Konnaxion_Universe_Worlds_Manager.pyw",
+      "bytes": 64,
+      "sha256": "75ecfa2060ce1634909436c2ef3eff53284fd88ac62758fdf19a5aa534ffcb22"
+    },
+    {
+      "path": "Kosmark.pyw",
+      "bytes": 64,
+      "sha256": "75ecfa2060ce1634909436c2ef3eff53284fd88ac62758fdf19a5aa534ffcb22"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1432,
+      "sha256": "83d26424c918aca098bcc67fcb8e8fe930f12314fb20d6f6a99ab0c00e0beff2"
+    },
+    {
+      "path": "README_KOSMARK_V4.md",
+      "bytes": 4993,
+      "sha256": "46ae69c9cbc7ea9d7cc424dccca9be496e83893b0804cb39a4663a7e9157d800"
+    },
+    {
+      "path": "README_KOSMARK_V5.md",
+      "bytes": 5840,
+      "sha256": "f5eff00efcca77b035cc49c046588a7386b5e7bb53e305ee2647fc308631a984"
+    },
+    {
+      "path": "README_NESTED_MANAGER_V3.md",
+      "bytes": 2185,
+      "sha256": "caff4e05dfa67b0d242c6fb535d4f8f15743e2a97a97bb3699534dee9056909a"
+    },
+    {
+      "path": "README_PUBLIC_V3_3.md",
+      "bytes": 1954,
+      "sha256": "af3e8a88be226e4ed38a3778080a97995d7463dc009a727e2070acc3cbb12ca9"
+    },
+    {
+      "path": "README_PUBLIC_V3_4.md",
+      "bytes": 1299,
+      "sha256": "a59ee68308a176c3cc22bb2769f84e6df587d423dd443239b8943b32ea3dec20"
+    },
+    {
+      "path": "TEST_KOSMARK.cmd",
+      "bytes": 378,
+      "sha256": "26e933b030b6b7a502ca37176ca55bdd60d14132f7602a8225d119b045761d0a"
+    },
+    {
+      "path": "TEST_MANAGER_V3.cmd",
+      "bytes": 189,
+      "sha256": "3a6512f1bb0d2e14354396f1311d940b46790b350c1de95afdf9d740713873f6"
+    },
+    {
+      "path": "ZmartZnap.pyw",
+      "bytes": 22929,
+      "sha256": "7f2066f7e46bb87a886936a405ca2ce48de266e7178b9e40f33ad7d8755cc9a9"
+    },
+    {
+      "path": "design/appearance.json",
+      "bytes": 4500,
+      "sha256": "93a6df50b4abd0e55f27b2a5d1fc53716ca799110d3beef3b60b6c038c3c3f6d"
+    },
+    {
+      "path": "docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md",
+      "bytes": 2742,
+      "sha256": "0f8472c2a8047d9ac90bcec1bb368f2b7edfd21d6f02794bc0c0359938d6dc3a"
+    },
+    {
+      "path": "docs/KX_UNIVERSE_PACK_V1.md",
+      "bytes": 1809,
+      "sha256": "76f0c2d8475cbb390d8ece3ff8f999b7438e654d39e7d1adbaa963c0d55a2474"
+    },
+    {
+      "path": "docs/MULTILINGUE_ARCHITECTURE.md",
+      "bytes": 4567,
+      "sha256": "b7355fd20c70514ac8455b1d99b7598d838c4a6b95d0b1f87e2bd2abd80030c3"
+    },
+    {
+      "path": "docs/STANDARD_OVERVIEW.md",
+      "bytes": 2770,
+      "sha256": "7f7eaa2f4fe62750c928ce0244678bd16760c459d34520374ac78e19e885f454"
+    },
+    {
+      "path": "docs/ai/AI_CONTEXT.md",
+      "bytes": 4196,
+      "sha256": "f4197da73eec4915ef5c38c658562ed0c26612cc40e97da623a886b730d85380"
+    },
+    {
+      "path": "docs/ai/INDEX.md",
+      "bytes": 3698,
+      "sha256": "70cc2fc3030bac5866a609258ac84a01658e1cc71874527deef4b4443e971eb2"
+    },
+    {
+      "path": "kosmark.py",
+      "bytes": 34163,
+      "sha256": "428368242d8a072db5a12e90f10f6b1e699e18887ceba114c99162583af2bee3"
+    },
+    {
+      "path": "tools/doctor.py",
+      "bytes": 2317,
+      "sha256": "6c4b97e8b549d4d3e2fc74143fa1bae97979cc8d1905e7b3e53934ca431bd718"
+    },
+    {
+      "path": "tools/kx_universe_loader.py",
+      "bytes": 19419,
+      "sha256": "8e7c2e8fd089ea56c84991f3a720f442a48198a7731033e78e816cb5a87fd538"
+    },
+    {
+      "path": "tools/public_inventory.py",
+      "bytes": 8652,
+      "sha256": "79a6d91a8d211a84f0ad20a3878dc2a15be0a476f770b5e5af1f6f46144779ee"
+    },
+    {
+      "path": "tools/runtime_inventory_view.py",
+      "bytes": 848,
+      "sha256": "adff958d9f9f5bb276ddda21106b3fe6f288ae25ba7f3dc19f2fe6f6ef73c312"
+    },
+    {
+      "path": "tools/studio_catalog.py",
+      "bytes": 5691,
+      "sha256": "26fb499313c0d41624f2ffc65146ddf58ff0c98e92b11ac703c4bee5b21397a4"
+    },
+    {
+      "path": "tools/studio_queries.py",
+      "bytes": 4017,
+      "sha256": "7bedb3b547036c3c9a36afb3c3cf40eaa329f89dbf07d9372c628ed3cf92c56d"
+    },
+    {
+      "path": "tools/studio_runtime.py",
+      "bytes": 11916,
+      "sha256": "fdaefa283a9e54787c490f305649e3943d079958fed3d5b0bdd8d35994cc1436"
+    },
+    {
+      "path": "tools/studio_ui.py",
+      "bytes": 20792,
+      "sha256": "b3c1b1df75a46a94ddbbc5f21e5daf9258bc29e5437e59d1979d971944a37047"
+    },
+    {
+      "path": "tools/studio_workspace.py",
+      "bytes": 16393,
+      "sha256": "59e98b33ab830fd592d3d96a851404108687c09d540f4ab7492d2024a3fd6633"
+    },
+    {
+      "path": "tools/test_fixtures/fakeplant.yaml",
+      "bytes": 3017,
+      "sha256": "84f904f7644207626a5d75e3316cf233e59d6c0dad854bee3bd85752036e9e3d"
+    },
+    {
+      "path": "tools/test_fixtures/konvergence-koali.yaml",
+      "bytes": 11322,
+      "sha256": "12e293bdb1b07ecb0d6a971a2fa8b8b1c7b664d03a6c8b87c9022771e1726316"
+    },
+    {
+      "path": "tools/test_kosmark.py",
+      "bytes": 8517,
+      "sha256": "b00591c6527567b7dc9acb9e156715e7b206e816778eb7b8fc362eb0b63c05d9"
+    },
+    {
+      "path": "tools/test_kx_universe_loader.py",
+      "bytes": 6161,
+      "sha256": "478101a793db4795701845ee34727af82028f1a9593194bd87ef7f49b3413e9a"
+    },
+    {
+      "path": "tools/test_public_inventory.py",
+      "bytes": 2803,
+      "sha256": "dfb61479c7950be1d642df9f66b96fd2741c1589c04f7da03567e93a01cf09e7"
+    },
+    {
+      "path": "tools/test_runtime_inventory_view.py",
+      "bytes": 1548,
+      "sha256": "573be9122244fe870b1b1a8c5e5db9b58251d4d7ef7b048961fc823f3df70f3f"
+    },
+    {
+      "path": "tools/test_studio_workspace.py",
+      "bytes": 8650,
+      "sha256": "17485dd1f7c54793582ad7a75d4e47142611219262b663352083530b0c8958b0"
+    },
+    {
+      "path": "tools/test_universe_visibility.py",
+      "bytes": 3044,
+      "sha256": "5ef082fb569d27d220c8c06e6ae67422cf027ca8f4930ded33cab57acfde7a22"
+    },
+    {
+      "path": "tools/test_visibility_inventory.py",
+      "bytes": 1886,
+      "sha256": "c73874b08da0165d654f42ce7adf3b272e05bf3b3af758fd413dbf316fa4ae00"
+    },
+    {
+      "path": "tools/universe_visibility.py",
+      "bytes": 5779,
+      "sha256": "1f8f755bc737978813da9acc0e5fb82e492b88b42280be8804d33484978dc9da"
+    },
+    {
+      "path": "tools/visibility_inventory.py",
+      "bytes": 1757,
+      "sha256": "25829aabe14c475288ab51250ed70c4c24784d4fd7be4aca08970a42c1b3fc18"
+    }
+  ],
+  "identity_reconciliation": {
+    "classification": "USER_DECIDED",
+    "previous_capture_reference": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+    "old_identity_retired_from_active_selection": true,
+    "same_project_no_additional_code_root": true,
+    "based_on": [
+      "AGENTS.md",
+      "README.md",
+      "README_KOSMARK_V5.md",
+      "SNAPSHOT_INDEX.txt"
+    ],
+    "installed_path_independently_verified": false,
+    "historical_ledger_unchanged": true
+  },
+  "documented_native_boundary": {
+    "classification": "DOCUMENTED",
+    "world_engine_pin_as_documented": {
+      "version": "0.3.7",
+      "sha256": "dbce6b9325f55cdec9f1f8dd4dadfd272e89b7fb1dd47fed4af37caa658dc746",
+      "verified_against_installed_world_engine": false
+    },
+    "composition_contract": "kx-universe-pack/v1",
+    "world_binding_contract": "kx-world-pack/v1",
+    "scenario_contract": "ethikos-demo-scenario/v3",
+    "persona_projection_contract": "kx-world-personas/v1",
+    "contract_adoption_verified": false
+  },
+  "code_capture_authority": true,
+  "code_capture_scope": "Existing read-only local selection follows the renamed project at its owner-declared active path; exact local availability must be checked by Doc Server. No capture was run.",
+  "git_operation_authority": false,
+  "publication_authority": false,
+  "qualification_authority": false,
+  "native_effect": false,
+  "qualification": "NOT_EVALUATED",
+  "owner_tests_executed": "NOT_RUN"
+}

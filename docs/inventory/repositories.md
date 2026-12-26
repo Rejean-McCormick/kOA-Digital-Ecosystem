@@ -113,7 +113,7 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 |---|---|---|---|---|
 | editorial-figure-engine | `LocalSnapshot/editorial-figure-engine` | `C:\mycode\Editorial-figure-engine\editorial-figure-engine` | `Unknown` · — | Authorized · local only |
 | EncyK-Publication-Orchestrator | `LocalSnapshot/EncyK-Publication-Orchestrator` | `C:\mycode\EncyKlopedia\EncyK-Publication-Orchestrator` | `Unknown` · — | Authorized · local only |
-| Konnaxion-Universe-Worlds-Manager | `LocalSnapshot/Konnaxion-Universe-Worlds-Manager` | `C:\mycode\Konnaxion\Konnaxion-Universe-Worlds-Manager` | `Unknown` · — | Authorized · local only |
+| Kosmark | `LocalSnapshot/Kosmark` | `C:\mycode\Konnaxion\Kosmark` | `5.0.0` · 2026-12-25 · [offline record](kosmark-observation-2026-12-25.v1.json) | Authorized · local only |
 | Kristal-GitHub-Bootstrap | `LocalSnapshot/Kristal-GitHub-Bootstrap` | `C:\mycode\Kristal\Kristal-GitHub-Bootstrap` | `Unknown` · — | Authorized · local only |
 | LevelUpDiag-Kristal-Navigation | `LocalSnapshot/LevelUpDiag-Kristal-Navigation` | `C:\mycode\Kristal\LevelUpDiag-Kristal-Navigation` | `Unknown` · — | Authorized · local only |
 | LevelUpDiag_EncyK | `LocalSnapshot/LevelUpDiag_EncyK` | `C:\mycode\EncyKlopedia\LevelUpDiag-EncyK` | `Unknown` · — | Authorized · local only |
@@ -122,6 +122,14 @@ Local-only IDs are not GitHub identities, GitSink entries or canonical roles. On
 | SemantiK_Phrase_Ops_Console | `LocalSnapshot/SemantiK_Phrase_Ops_Console` | `C:\mycode\Konstellation\SemantiK_Phrase_Ops_Console` | `Unknown` · — | Authorized · local only |
 | UCKK_Publisher | `LocalSnapshot/UCKK_Publisher` | `C:\mycode\UCKK\UCKK_Publisher` | `Unknown` · — | Authorized · local only |
 | UCKK_SecurityDiag | `LocalSnapshot/UCKK_SecurityDiag` | `C:\mycode\UCKK\UCKK_SecurityDiag` | `Unknown` · — | Authorized · local only |
+
+### Unselected local snapshot observations
+
+Offline source observations only; not enrolled code roots or canonical roles. No automatic capture, Git operation, publication or qualification authority.
+
+| Product | Local snapshot ID | Reported source root | Version / evidence |
+|---|---|---|---|
+| OrKestra | `LocalSnapshot/OrKestra` | `C:\mycode\kOA_Digital_Ecosystem\OrKestra` | `0.3.0 draft; I003 v0.3 installed; v0.4 candidate prepared` · 2026-12-25 · [offline record](orkestra-observation-2026-12-25.v1.json) |
 
 ## Additional GitHub identity observations (not selected checkouts)
 

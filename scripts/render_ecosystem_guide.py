@@ -18,6 +18,38 @@ def cell(value: str) -> str:
     return value.replace("|", r"\|").replace("\n", " ")
 
 
+def render_local_capture(rows: list[dict]) -> list[str]:
+    """Project selected local identities and their optional declared role without paths."""
+    lines = ["", "## Local-only code capture identities", "",
+             "These are disclosed identifiers from the existing C0 registry, not new GitHub URLs, public product releases or canonical roles. "
+             "Exact local paths and capture status remain in the [declared inventory](../inventory/repositories.md).", "",
+             "| Local snapshot identity | Scope |",
+             "|---|---|"]
+    for r in sorted(rows, key=lambda x: x["id"].casefold()):
+        scope = "Explicit read-only local code capture; no GitHub identity"
+        if r.get("role"):
+            scope += ". " + cell(r["role"])
+        lines.append(f"| `{cell(r['id'])}` | {scope} |")
+    return lines
+
+
+def render_unselected_local(rows: list[dict]) -> list[str]:
+    """Describe supplied local snapshots without adding to selected-code counts."""
+    if not rows:
+        return []
+    lines = ["", "## Unselected local snapshot observations", "",
+             "Observed offline source only; no new code-capture root, GitHub identity or admission.", "",
+             "| Local snapshot identity | Declared role |", "|---|---|"]
+    seen = set()
+    for r in sorted(rows, key=lambda x: x["id"].casefold()):
+        ident = r["id"].casefold()
+        if ident in seen or r.get("github_repo") is not None or r.get("github_url") is not None or any(r.get(k) is not False for k in ("code_capture_authority", "git_operation_authority", "publication_authority", "qualification_authority")):
+            raise ValueError("Invalid unselected local snapshot observation")
+        seen.add(ident)
+        lines.append(f"| {chr(96)}{cell(r['id'])}{chr(96)} | {cell(r['role'])} |")
+    return lines
+
+
 def render(root: Path = ROOT) -> str:
     canonical = load(root, "docs/inventory/repositories.json")
     target = load(root, "docs/target/portfolio.v1.json")["repositories"]
@@ -32,6 +64,8 @@ def render(root: Path = ROOT) -> str:
     remote_only = extra.get("remote_identity_observations", [])
     all_ids += [r["github_repo"].casefold() for r in remote_only]
     all_ids += [r["id"].casefold() for r in local]
+    unselected = extra.get("unselected_local_snapshot_observations", [])
+    all_ids += [r["id"].casefold() for r in unselected]
     if len(all_ids) != len(set(all_ids)):
         raise ValueError("Duplicate discovery identity")
     for r in local:
@@ -86,13 +120,8 @@ def render(root: Path = ROOT) -> str:
                   "|---|---|"])
     for r in sorted(companions, key=lambda x: x["github_repo"].casefold()):
         lines.append(f"| {label(r)} | {cell(r['role'])} |")
-    lines.extend(["", "## Local-only code capture identities", "",
-                  "These are disclosed identifiers from the existing C0 registry, not new GitHub URLs, public product releases or canonical roles. "
-                  "Exact local paths and capture status remain in the [declared inventory](../inventory/repositories.md).", "",
-                  "| Local snapshot identity | Scope |",
-                  "|---|---|"])
-    for r in sorted(local, key=lambda x: x["id"].casefold()):
-        lines.append(f"| `{cell(r['id'])}` | Explicit read-only local code capture; no GitHub identity |")
+    lines.extend(render_local_capture(local))
+    lines.extend(render_unselected_local(unselected))
     if remote_only:
         evidence = load(root, "docs/inventory/github-owner-reconciliation-2026-12-21.v1.json")
         counts = evidence["counts"]

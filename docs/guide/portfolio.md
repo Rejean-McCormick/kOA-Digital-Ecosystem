@@ -124,7 +124,7 @@ These are disclosed identifiers from the existing C0 registry, not new GitHub UR
 |---|---|
 | `LocalSnapshot/editorial-figure-engine` | Explicit read-only local code capture; no GitHub identity |
 | `LocalSnapshot/EncyK-Publication-Orchestrator` | Explicit read-only local code capture; no GitHub identity |
-| `LocalSnapshot/Konnaxion-Universe-Worlds-Manager` | Explicit read-only local code capture; no GitHub identity |
+| `LocalSnapshot/Kosmark` | Explicit read-only local code capture; no GitHub identity. Local Konnaxion Universe/World catalogue workspace: inspect YAML packs, compose and revise manifests, reconcile local/configured-DB/public HTTPS inventories, and explicitly load into local DEV through the native Worlds engine; no publication or qualification authority. |
 | `LocalSnapshot/Kristal-GitHub-Bootstrap` | Explicit read-only local code capture; no GitHub identity |
 | `LocalSnapshot/LevelUpDiag-Kristal-Navigation` | Explicit read-only local code capture; no GitHub identity |
 | `LocalSnapshot/LevelUpDiag_EncyK` | Explicit read-only local code capture; no GitHub identity |
@@ -133,6 +133,14 @@ These are disclosed identifiers from the existing C0 registry, not new GitHub UR
 | `LocalSnapshot/SemantiK_Phrase_Ops_Console` | Explicit read-only local code capture; no GitHub identity |
 | `LocalSnapshot/UCKK_Publisher` | Explicit read-only local code capture; no GitHub identity |
 | `LocalSnapshot/UCKK_SecurityDiag` | Explicit read-only local code capture; no GitHub identity |
+
+## Unselected local snapshot observations
+
+Observed offline source only; no new code-capture root, GitHub identity or admission.
+
+| Local snapshot identity | Declared role |
+|---|---|
+| `LocalSnapshot/OrKestra` | Design-time recipe, scoped composition and proposed owner-capability binding plans; no app runtime or authority transfer. |
 
 ## GitHub identity reconciliation — outside the selected code scope
 

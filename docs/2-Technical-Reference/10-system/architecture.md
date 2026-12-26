@@ -84,3 +84,7 @@ Kristal-Kollection → legacy mapping only
 ```
 
 **Navigation ownership:** Konstellation is the user-facing explorer **across** Kristals and **within** a selected Kristal; Manager maintains local instance inventory; Arketype catalogs structural types. The planned fleet aggregator is not yet implemented/qualified. Hosting topology is not generic semantic concept decoding. C0 tracks these contracts only; see [v10 alignment](../40-integration/kristal-v10-alignment/README.md).
+
+## Design-time composition candidate — OrKestra (2026-12-25)
+
+OrKestra provides a versioned recipe and capability-binding plane above independent owner systems. It produces scoped design plans, not native runtimes or grants. Keep C0 portfolio, owner states, owner release/admission, identity/policy, and optional host/navigation separate. See [local composition and handoff gates](../40-integration/orkestra/README.md). The existing target and runtime architecture is not replaced by this supplementary observation.

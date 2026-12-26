@@ -137,3 +137,7 @@ Live owner adoption and independent qualification remain pending.
 ### KorDiag diagnostic artifact candidates
 
 The diagnostic report/summary schemas and local SHA-256 seal are observed, not an adopted cross-owner release contract. Verification is scoped to the exact subject and reports; KorDiag is not an owner release gate or a signed attestation authority. [Source reconciliation](kor-khorus-inkuisite/README.md).
+
+## OrKestra local draft contracts (2026-12-25)
+
+The [composition supplement](orkestra/README.md) and [dated source ledger](../../inventory/orkestra-observation-2026-12-25.v1.json) pin exact OrKestra local library-pack, capability-binding, assembly and workstream envelope schemas and implementation candidates in their owner repository. They describe design artifacts and simulation-only ports, not adopted cross-owner APIs, IK profiles or qualified effects. No historical contract or owner registry entry is promoted.

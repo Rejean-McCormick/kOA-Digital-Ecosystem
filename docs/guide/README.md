@@ -10,6 +10,8 @@ The [final-system specification](../target/README.md) defines the intended syste
 |---|---|---|
 | Find, preserve, interpret and share knowledge | [Knowledge and language](knowledge-and-language.md) | Source custody, semantic identity, lexical realization, authorization and read views are separate |
 | Discuss a public problem, decide and carry out work | [Governance and governed work](work-and-governance.md) | Konnaxion owns civic decisions; Orgo owns execution |
+| Inspect or prepare Konnaxion Universe and World packs | [Kosmark](../2-Technical-Reference/40-integration/kosmark/README.md) | Catalogue YAML and explicit native DEV load; qualification and publication separate |
+| Compose role/environment recipes into scoped design plans | [OrKestra](../2-Technical-Reference/40-integration/orkestra/README.md) | Local design evidence; separate owner adoption and permission before native handoff |
 | Design a way of working or navigate between applications | [Workflow and contextual navigation](workflow-and-navigation.md) | Simulators/designs, route hints and presentation never grant operational authority |
 | Teach, learn, assess or explore a specialized domain | [Learning, creativity and domain applications](learning-and-domains.md) | Learning state, source results, content packs, assets and domain records have distinct owners |
 | Connect, host or present products | [Experience, identity and platform](experience-and-platform.md) | Product permissions and state survive presentation composition |

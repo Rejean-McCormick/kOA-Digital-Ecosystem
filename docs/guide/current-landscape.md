@@ -52,3 +52,11 @@ Owner README version labels above are **documentary**; version-specific native c
 - Preserve prior ledger identities and immutable pins; document new observations beside them. Re-render the Wiki from C0 sources; keep dated and manual historical pages accessible. C0 documentation is not owner release authorization.
 
 Related records: [KU9](../status/2026-12-11-knowledge-update-ku9.md), [Katalyse candidate closure](../integration/EKOH_KATALYSE_CLOTURE_2026-12-15.md), [private hosting coordination](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.md), [Klinik transition](../inventory/KLINIK_TRANSITION.md), [Workflow/Wormhole observations](../inventory/workflow-wormhole-repository-observations-2026-12-21.v1.json), [current C0 maturity](../status/current.md).
+
+## Additional 25 December 2026 observation — OrKestra
+
+OrKestra was absent from the prior C0 inventory. The [new offline evidence ledger](../inventory/orkestra-observation-2026-12-25.v1.json) records the supplied Windows v0.3 snapshot and prepared v0.4 candidate, with native gates still blocked. This is an unselected local source observation, not an expansion of the dated documentary export, code-capture scope or formal target architecture.
+
+## Additional 25 December 2026 observation — Kosmark
+
+[Kosmark 5.0.0](../2-Technical-Reference/40-integration/kosmark/README.md) is the active name of the previously selected Konnaxion-Universe-Worlds-Manager. The [source observation](../inventory/kosmark-observation-2026-12-25.v1.json) reconciles the declared root and role without changing the dated 21 December export or adding a selected code root. Current 25 December scope remains 100 declared historical/current roots, 98 selectable and 55 canonical roles; installed discovery and native qualification remain unverified.

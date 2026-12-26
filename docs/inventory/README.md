@@ -280,3 +280,11 @@ published, qualified or activated.
 ## Legacy medical retirement — 2026-12-23
 
 Operator decision: both MediKristal and MediKristal-LevelUpDiag- are obsolete. The documentary lifecycle policy excludes both from active catalogue and code capture; recorded Git identities and historical snapshot evidence are retained. The 100 declared historical/current roots now yield 98 selectable roots (54 canonical, 29 additional Git identities, 4 companions and 11 local-only roots), subject to local availability. See [Klinik transition](KLINIK_TRANSITION.md). No GitHub archive or deletion is performed.
+
+## OrKestra — local snapshot observation (2026-12-25)
+
+The existing [additional register](additional-repositories.v1.json) now includes LocalSnapshot/OrKestra as an **unselected** source observation under unselected_local_snapshot_observations. No GitHub identity, exact commit, code-capture enrolment, Git operation, publication or owner qualification is inferred. The 55 canonical roles, 100 historical/current code roots and 98 selectable roots from the preceding retirement reconciliation are unchanged. [Source evidence](orkestra-observation-2026-12-25.v1.json) and [composition scope](../2-Technical-Reference/40-integration/orkestra/README.md).
+
+## Kosmark — 25 December 2026 active identity and source root
+
+[Kosmark 5.0.0](../2-Technical-Reference/40-integration/kosmark/README.md) replaces the earlier local-only `LocalSnapshot/Konnaxion-Universe-Worlds-Manager` selection with `LocalSnapshot/Kosmark` at `C:\mycode\Konnaxion\Kosmark`. The prior root remains historical; the documentary policy resolves it to the single current entry. The supplied archive and owner README establish the declared path and version, not live filesystem or Git verification. Existing read-only local capture selection is retained for this same project; no new GitHub or Wiki identity, GitSink permission, owner contract adoption, qualification or publication follows. The [source ledger](kosmark-observation-2026-12-25.v1.json) is separate from prior scans and frozen OrKestra evidence. The 55-role baseline and 100 historical/current roots (98 selectable) remain unchanged.

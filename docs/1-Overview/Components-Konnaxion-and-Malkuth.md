@@ -10,6 +10,10 @@ Konnaxion owns civic/public state, deliberation, consultations, readings, Decisi
 - It does not automatically own Runtime Pack verification or active Runtime Pack state.
 - It does not acquire Orgo workflow state or Kristal epistemic authority through integration.
 
+## Kosmark — local Universe/World workspace
+
+[Kosmark 5.0.0](../2-Technical-Reference/40-integration/kosmark/README.md) is the former Konnaxion-Universe-Worlds-Manager, now the local workspace for the catalogue, pack composition/revision, three-source reconciliation and explicit native DEV loading. Konnaxion Worlds owns catalogue YAML and the native engine; Konnaxion owns operational state. Capsule Manager owns publication/deployment coordination and KonnaxionDiag owns independent qualification. No implicit activation or owner-authority transfer.
+
 ## kOA-Linux Runtime Pack state
 
 In the current kOA-Linux contracts:

@@ -8,6 +8,8 @@ This page is an ecosystem-level ownership map. Owner repositories remain authori
 ## Konnaxion
 Owns civic/public state and finalized DecisionRecords.
 
+**[Kosmark](../40-integration/kosmark/README.md)** is the supplementary local catalogue and pack workspace. It does not take over Konnaxion operational state, native Worlds validation/lifecycle, Capsule Manager publication or KonnaxionDiag qualification.
+
 ## Orgo
 Owns workflow/operational work and durable IntegrationOperations.
 

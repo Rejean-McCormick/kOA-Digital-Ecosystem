@@ -1,0 +1,65 @@
+{
+  "I001_follow_up": {
+    "additional_manual_correlations_checked": 15,
+    "archive_only_assets": 69,
+    "behaviorally_unrerun_previously_correlated_supplementary": 26,
+    "evidence": {
+      "path": "workstreams/integration/role-admission/local-supplementary-review-2026-12-25/evidence.json",
+      "repo": "OrKestra",
+      "sha256": "56638b400a5d41872c50eb85ac1421cd59d360df3043f610f9a2b3dac14ef023"
+    },
+    "new_independent_tests_passed": 9,
+    "other_contributor_suites_not_rerun": 99,
+    "remaining_manual_correlation_gaps": 0,
+    "reviewed_pack_binding_pairs": 100,
+    "roles_pending_domain_rights_and_admission_review": 100,
+    "scope": "Independent JSON-only correlation and boundary checks; no execution of unreviewed contributor programs.",
+    "status": "candidate_admission_blocked"
+  },
+  "I002": {
+    "native_blocked_contexts": 81
+  },
+  "I004": "BLOCKED_NATIVE_QUALIFICATION",
+  "I005": "BLOCKED_OWNER_ACCESS_AND_HOST_QUALIFICATION",
+  "I006": "BLOCKED_RELEASE_ADMISSION",
+  "authority": "coordination_only_non_normative",
+  "classification": "OBSERVED_SNAPSHOT",
+  "code_capture_authority": false,
+  "date": "2026-12-25",
+  "format": "koa.c0-orkestra-installation-observation/1.0",
+  "git_operation_authority": false,
+  "local_revalidation": {
+    "log_sha256": "15cf9328c4af319e89be08642869cd8e55efbdc370f1f9c1c8a673387d020fa7",
+    "new_real_pairs": 0,
+    "node_tests_passed": 5,
+    "original_directed_pairs": 65,
+    "original_successful_pairs": 62,
+    "platform_modules": 24,
+    "proposed_graph_pairs": 62,
+    "python_tests_passed": 981,
+    "successors_admitted": false,
+    "total_tests_passed": 986,
+    "v0_4": "installed_snapshot_verified",
+    "windows_execution_transcript": "not supplied"
+  },
+  "native_effect": false,
+  "previous_observation": "docs/inventory/orkestra-observation-2026-12-25.v1.json",
+  "publication_authority": false,
+  "qualification_authority": false,
+  "release_admission": "BLOCKED",
+  "remaining_c0_gap": "docs/target/ absent; do not reconstruct or re-pin historical corpus.",
+  "scope": "Snapshot bytes establish installed file content. Linux revalidation, not a Windows test transcript.",
+  "source_snapshots": {
+    "c0": {
+      "matched_previous_patch_and_baseline_byte_pins": 421,
+      "name": "znapshot_kOA_Digital_Ecosystem_12251244.zip",
+      "sha256": "86c3680e4fead4e1f584a6becd87f0c58b2d993dfbfd00561a122c7c09d519c4",
+      "target_corpus_present": false
+    },
+    "orkestra": {
+      "matched_previous_staged_installation_byte_pins": 3534,
+      "name": "znapshot_OrKestra_12251244.zip",
+      "sha256": "67e6a57f6be76f862fb5e784d2f214db0dca8bbd47688eac0ce75a815bbc3dd1"
+    }
+  }
+}

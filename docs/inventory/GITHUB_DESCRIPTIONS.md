@@ -45,3 +45,11 @@ These are documentation proposals, not GitHub metadata updates.
 | Khorus | Independent local-first vocal studio with singing practice, pitch and rhythm analysis, solfege, repertoire, voice-range exploration and private local profiles. |
 
 Documentation only; no GitHub metadata write.
+
+## Kosmark — suggested description (2026-12-25)
+
+| Product | Proposed description | Characters |
+|---|---|---:|
+| Kosmark | Local desktop workspace for Konnaxion Universes and Worlds. Inspect YAML packs, compose and revise manifests, preview/import archives, reconcile local, database and public inventories, and load explicitly into local DEV through the native Worlds engine. Publication and qualification remain with their owners. | 309 |
+
+Local identity `LocalSnapshot/Kosmark`; GitHub identity and Wiki unverified. This description is a proposal, not a GitHub settings update. See [product boundary](../2-Technical-Reference/40-integration/kosmark/README.md).

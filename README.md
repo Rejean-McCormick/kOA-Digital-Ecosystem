@@ -27,6 +27,10 @@ This repository documents **the intended final kOA system-of-systems architectur
 
 **Post-overlay verification (23 November, 14:48 snapshot):** [dated reconciliation](docs/audit/2026-11-23-post-overlay-validation.md) records 22/22 matched owner-documentation files and 10/10 matched C0 files. It documents remaining link and capture gaps without closing historical findings or qualifying runtime interoperability. The Kristal Manager README follow-up is prepared separately and requires a subsequent local snapshot for confirmation.
 
+**OrKestra — 25 December 2026:** [Design-time composition and scoped integration evidence](docs/2-Technical-Reference/40-integration/orkestra/README.md). Unselected local-only snapshot outside the canonical 55-role target; I003 v0.3 is Windows-confirmed locally, v0.4 is a Linux-tested unadmitted candidate. No native qualification, capture enrolment or deployment.
+
+**Kosmark — 25 December 2026:** [Local Universe/World catalogue workspace](docs/2-Technical-Reference/40-integration/kosmark/README.md), version 5.0.0; the existing local-only manager identity and source root are reconciled to Kosmark, without adding a target role or granting deployment/qualification authority.
+
 ## Control views
 
 Use these views together:
@@ -63,6 +67,7 @@ This repository answers four questions without becoming a competing product auth
 |---|---|
 | **Konnaxion** | civic/public domain state, deliberation, finalized `DecisionRecord`, civic/accountability state |
 | **Orgo** | Signal, Workflow, Case, Task, IntegrationOperation, outbox and operational reconciliation |
+| **OrKestra** (local design candidate) | Versioned role/environment recipes, scoped composition/binding plans and rehearsal evidence; no domain or runtime authority |
 | **Skope / integrated EncyK** | local research, source acquisition and noncanonical candidate/evidence intake |
 | **Médiathèque** | durable source, snapshot and representation custody, with independent instance data |
 | **EncyKlopedia** | read-only multilingual encyclopedia and public knowledge presentation |

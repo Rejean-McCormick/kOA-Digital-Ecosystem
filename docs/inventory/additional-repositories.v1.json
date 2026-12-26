@@ -1,7 +1,7 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-21",
-  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred. The remote_identity_observations section registers GitHub identities not otherwise declared in the existing Git inventory. It is remote metadata only, including historical and unclassified identities; reported local paths are hints, not selected checkout roots. It must not be consumed as a Doc Server code-capture list or GitSink enrollment.",
+  "as_of": "2026-12-25",
+  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred. The remote_identity_observations section registers GitHub identities not otherwise declared in the existing Git inventory. It is remote metadata only, including historical and unclassified identities; reported local paths are hints, not selected checkout roots. It must not be consumed as a Doc Server code-capture list or GitSink enrollment. Unselected local snapshot observations identify supplied offline source without granting automated code capture, Git operations, architectural admission or publication.",
   "repositories": [
     {
       "github_repo": "Rejean-McCormick/Kin-City",
@@ -779,16 +779,38 @@
       "qualification_authority": false
     },
     {
-      "id": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
-      "name": "Konnaxion-Universe-Worlds-Manager",
+      "id": "LocalSnapshot/Kosmark",
+      "name": "Kosmark",
       "github_repo": null,
       "github_url": null,
-      "local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "local_root": "C:\\mycode\\Konnaxion\\Kosmark",
       "scope": "UNKNOWN",
-      "status": "local_code_operator_observed",
-      "observed_version": "Unknown",
+      "status": "local_code_owner_snapshot_observed",
+      "observed_version": "5.0.0",
       "code_capture_authority": true,
       "source_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-25",
+        "ledger": "docs/inventory/kosmark-observation-2026-12-25.v1.json",
+        "local_git_marker": null,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "kosmark.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false,
+      "role": "Local Konnaxion Universe/World catalogue workspace: inspect YAML packs, compose and revise manifests, reconcile local/configured-DB/public HTTPS inventories, and explicitly load into local DEV through the native Worlds engine; no publication or qualification authority.",
+      "description": "Local desktop workspace for Konnaxion Universes and Worlds. Inspect YAML packs, compose and revise manifests, preview/import archives, reconcile local, database and public inventories, and load explicitly into local DEV through the native Worlds engine. Publication and qualification remain with their owners.",
+      "launcher": "Kosmark.pyw",
+      "historical_identity": "LocalSnapshot/Konnaxion-Universe-Worlds-Manager",
+      "historical_local_root": "C:\\mycode\\Konnaxion\\Konnaxion-Universe-Worlds-Manager",
+      "git_operation_authority": false,
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-25",
+        "ledger": "docs/inventory/kosmark-observation-2026-12-25.v1.json"
+      },
+      "historical_source_observation": {
         "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
         "date": "2026-12-17",
         "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
@@ -796,9 +818,7 @@
         "git_top_level": null,
         "exact_revision_verified": false,
         "source_example": "tools/kx_universe_loader.py"
-      },
-      "publication_authority": false,
-      "qualification_authority": false
+      }
     },
     {
       "id": "LocalSnapshot/Kristal-GitHub-Bootstrap",
@@ -818,6 +838,28 @@
         "git_top_level": null,
         "exact_revision_verified": false,
         "source_example": "kristal_github_bootstrap/core.py"
+      },
+      "publication_authority": false,
+      "qualification_authority": false
+    },
+    {
+      "id": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
+      "name": "LevelUpDiag-Kristal-Navigation",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
+      "scope": "UNKNOWN",
+      "status": "local_code_operator_observed",
+      "observed_version": "Unknown",
+      "code_capture_authority": true,
+      "source_observation": {
+        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
+        "date": "2026-12-17",
+        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
+        "local_git_marker": false,
+        "git_top_level": null,
+        "exact_revision_verified": false,
+        "source_example": "levelupdiag.py"
       },
       "publication_authority": false,
       "qualification_authority": false
@@ -850,28 +892,6 @@
       "github_repo": null,
       "github_url": null,
       "local_root": "C:\\mycode\\Skope\\LevelUpDiag_Skope",
-      "scope": "UNKNOWN",
-      "status": "local_code_operator_observed",
-      "observed_version": "Unknown",
-      "code_capture_authority": true,
-      "source_observation": {
-        "status": "USER_REPORTED_LOCAL_SOURCE_SCAN",
-        "date": "2026-12-17",
-        "ledger": "docs/inventory/docserver-local-scope-reconciliation-2026-12-17.v1.json",
-        "local_git_marker": false,
-        "git_top_level": null,
-        "exact_revision_verified": false,
-        "source_example": "levelupdiag.py"
-      },
-      "publication_authority": false,
-      "qualification_authority": false
-    },
-    {
-      "id": "LocalSnapshot/LevelUpDiag-Kristal-Navigation",
-      "name": "LevelUpDiag-Kristal-Navigation",
-      "github_repo": null,
-      "github_url": null,
-      "local_root": "C:\\mycode\\Kristal\\LevelUpDiag-Kristal-Navigation",
       "scope": "UNKNOWN",
       "status": "local_code_operator_observed",
       "observed_version": "Unknown",
@@ -2144,6 +2164,28 @@
         "kind": "README_UNAVAILABLE",
         "status": "NOT_FOUND_OR_INACCESSIBLE"
       }
+    }
+  ],
+  "unselected_local_snapshot_observations": [
+    {
+      "id": "LocalSnapshot/OrKestra",
+      "name": "OrKestra",
+      "github_repo": null,
+      "github_url": null,
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\OrKestra",
+      "scope": "UNKNOWN",
+      "status": "local_snapshot_observed_capture_not_authorized",
+      "observed_version": "0.3.0 draft; I003 v0.3 installed; v0.4 candidate prepared",
+      "role": "Design-time recipe, scoped composition and proposed owner-capability binding plans; no app runtime or authority transfer.",
+      "latest_snapshot_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-25",
+        "ledger": "docs/inventory/orkestra-observation-2026-12-25.v1.json"
+      },
+      "code_capture_authority": false,
+      "git_operation_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
     }
   ]
 }

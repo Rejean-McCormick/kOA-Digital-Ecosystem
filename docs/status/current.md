@@ -163,3 +163,23 @@ The canonical display names are **Daat** and **Daat_Diag**. Local checkout paths
 ## Kor identity and KorDiag — 2026-12-16
 
 Kor public GitHub identity is now verified; local Git origin and HEAD remain unverified. KorDiag 1.3.0 is a separate diagnostic repository snapshot with public GitHub identity verified and 21 local unit tests passed; no actual target campaign or release qualification was executed. [Source observations and gates](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).
+
+## OrKestra — 25 December 2026
+
+| Scope | Evidence status | Remaining gate |
+|---|---|---|
+| I003 v0.3 | Operator-reported Windows local installation; 24 modules, 62/65 directed pairs, 861 tests | Three incompatible interfaces in immutable originals |
+| I003 v0.4 | Prepared 0.2.0 successors for P007/P011/P018, 986 Linux tests on exact snapshot, 729 additional traced calls | Windows snapshot installation now confirmed below; admission unconfirmed; proposed 62-pair graph, no new real pairs |
+| I001/I002 | Candidate admission pending; 81 scoped contexts replayed with native handoff blocked | Review/admission |
+| I004/I005/I006 | Local readiness/projection review; native qualification, owner UI/access and release admission blocked | Exact adopted owner contracts, permission and independent qualification receipts; separate release decision |
+
+143 packs and binding overlays, 170 assignment review artifacts, 55 design-reference owner groups and 401 historical upstream references are not production evidence. [Source pins](../inventory/orkestra-observation-2026-12-25.v1.json) and [composition boundary](../2-Technical-Reference/40-integration/orkestra/README.md).
+
+
+### Installed-snapshot follow-up — 25 December 2026
+
+The later Windows snapshot confirms all 3,534 OrKestra files and all 421 C0 files against the previous staged byte pins (excluding snapshot export indexes). Revalidation under Linux passed 986 existing tests. I001 independently correlated the remaining 15 supplementary JSON fixtures (9 additional tests); this is not role admission or full behavioral replay. All native gates remain blocked, and the omitted C0 target corpus is still unavailable. [Installation observation](../inventory/orkestra-installation-observation-2026-12-25.v1.json).
+
+## Kosmark — 25 December 2026
+
+**OBSERVED_SNAPSHOT:** supplied Kosmark 5.0.0 contains the local catalogue/workshop, runtime and public inventory readers, and explicit native DEV loader. [Coordination note](../2-Technical-Reference/40-integration/kosmark/README.md) · [source ledger](../inventory/kosmark-observation-2026-12-25.v1.json). Former manager identity reconciled to the active local root; exact Git revision, installed Windows/DB/TLS behavior, multilingual qualification and owner release admission remain unverified. No new integration qualification, Git operation, deployment or native effect.

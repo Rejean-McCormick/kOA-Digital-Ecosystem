@@ -62,3 +62,7 @@ The historic candidate remains unchanged. The unapproved review list in `referen
 Run `python -B scripts/reconcile_contracts.py C:\mycode` against the actual portfolio. It checks all 103 reference occurrences, including copies and owner candidates. It returns 0 for exact agreement, 2 for the listed differences alone, and 1 for missing or newly changed files. The optional `--json` prints per-file details. This is supplementary to both native registry commands. The historical `--additional-only` check cannot validate the original catalogue. No candidate is promoted.
 
 Run `python -B scripts/validate_reprise_scope.py <extracted-manifest>` to verify the canonical inventory against actual code archives. Data-only inventory entries do not supply code coverage. Unselected identities never become successful by matching an aggregate count.
+
+## OrKestra dated local-schema observations (2026-12-25)
+
+[Source ledger](orkestra-observation-2026-12-25.v1.json) indexes exact draft schema and contract file digests from the owner snapshot and prepared successor ZIP. This is separate from the historical A11 candidate catalogue of native-owner references; no owner schema is copied or promoted to a bilateral adopted contract.

@@ -91,6 +91,18 @@ def render(root: Path = ROOT) -> str:
                 authorization = 'Authorized · local only' if row.get('code_capture_authority') is True else 'Not authorized'
                 lines.append(f'| {row["name"]} | `{row["id"]}` | `{row["local_root"]}` | `{version}` · {_offline_observation(row)} | {authorization} |')
         document = json.loads(additional_path.read_text(encoding='utf-8'))
+        observed_local = document.get('unselected_local_snapshot_observations', [])
+        if observed_local:
+            lines += ['', '### Unselected local snapshot observations', '',
+                      'Offline source observations only; not enrolled code roots or canonical roles. No automatic capture, Git operation, publication or qualification authority.', '',
+                      '| Product | Local snapshot ID | Reported source root | Version / evidence |',
+                      '|---|---|---|---|']
+            for row in sorted(observed_local, key=lambda x: x['id'].casefold()):
+                key = row['id'].casefold()
+                if key in seen or row.get('github_repo') is not None or row.get('github_url') is not None or any(row.get(k) is not False for k in ('code_capture_authority','git_operation_authority','publication_authority','qualification_authority')):
+                    raise ValueError('Invalid unselected local observation: '+row['id'])
+                seen.add(key)
+                lines.append(f'| {row["name"]} | {chr(96)}{row["id"]}{chr(96)} | {chr(96)}{row["local_root"]}{chr(96)} | {chr(96)}{row["observed_version"]}{chr(96)} · {_offline_observation(row)} |')
         anchor = PureWindowsPath(r'C:\mycode\01-Text_Based_Git')
         def text_root(row):
             try:

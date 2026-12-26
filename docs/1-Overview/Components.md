@@ -101,3 +101,11 @@ See the [dated supplement](../2-Technical-Reference/40-integration/kor-khorus-in
 ### KorDiag — independent diagnostic tool
 
 KorDiag observes Kor service, native Android, adaptive surfaces, offline/capture behavior, security and integration/release evidence. It owns its diagnostic campaigns and integrity-linked reports; it cannot confer release/admission authority. See [Kor and KorDiag](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md).
+
+## OrKestra — supplementary composition project (2026-12-25)
+
+Versioned environment/role recipes, capability references, deterministic scoped assembly and review evidence. It reuses owner role/mission frames and native interfaces where expressly adopted; it does not own operational workflow, canon, identity, authorization, navigation or release. [Composition boundary](../2-Technical-Reference/40-integration/orkestra/README.md).
+
+## Kosmark — supplementary local workspace (2026-12-25)
+
+[Kosmark](../2-Technical-Reference/40-integration/kosmark/README.md) reviews and composes Konnaxion Universe/World packs, compares observed catalogues, and delegates explicitly confirmed local DEV loading to the native Worlds engine. It is not a separate authority for operational World state, Kristal truth, publication or qualification.

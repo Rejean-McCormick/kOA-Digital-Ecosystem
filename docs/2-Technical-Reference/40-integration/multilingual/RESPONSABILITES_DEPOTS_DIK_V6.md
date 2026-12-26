@@ -21,7 +21,7 @@ La matrice est une spécification de frontières, non une liste de connexions d�
 | KeyFlow(formulaires) | Formulaires | diK, Spek (exports éditoriaux), IK selon contrat |
 | KinCityV36 | Univers et scènes | diK (notions référencées), Konstellation (vues autorisées) |
 | kOADiag | Diagnostic et preuves | ensemble C0 et liaisons inter-dépôts |
-| Konnaxion-Universe-Worlds-Manager | Gestion de catalogue | Konnaxion Worlds, Konnaxion, diK si références |
+| Kosmark | Gestion de catalogue | Konnaxion Worlds, Konnaxion, diK si références |
 | kor | Client de capture | IK, Orgo, diK, Kristals |
 | KorDiag | Diagnostic et preuves | Kor, capture et contrats kor.surface |
 | Kristal-GitHub-Bootstrap | Initialisation de dépôts | Kristal Framework, Kit, Manager |
