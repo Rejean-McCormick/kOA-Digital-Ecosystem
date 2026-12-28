@@ -1,0 +1,25 @@
+{
+  "authority_basis": "Direct operator declaration of authority for this party; not a verified identity, signature, independent attestation or runtime grant.",
+  "contract_sha256": "f967e875e660a83d5bc21ac1d0699b8b2e96f1f9d2b13d5e49f65fd5cf2d7723",
+  "decision": "acknowledge_coordination_boundary_only",
+  "expires_at_utc": "2027-03-28T02:29:31.160986+00:00",
+  "format": "orkestra.i004-p006-owner-maintainer-declaration/0.1",
+  "independent_qualification_receipt": null,
+  "local_maintainer_decision_sha256": "72eca3969dd98eb42a2d453bc36485310dad7f4b5ad8f9a0106f0bfcfbe38605",
+  "native_effect": false,
+  "native_handoff": "blocked",
+  "operator_statement": "COORDINATE_P006_C0_DOCUMENTARY_ONLY",
+  "party": "C0",
+  "party_label": "kOA-Digital-Ecosystem (C0)",
+  "profile_proposal_sha256": "90b2920715d8376a4a596eb78e8a8f6c66303b7bf6b9830078bc892fbf65a2c6",
+  "recorded_at_utc": "2026-12-28T02:29:31.160986+00:00",
+  "release_admission": "blocked",
+  "reviewed_source_sha256": {
+    "AGENTS.md": "fc1f2b263d6ed83e7bae27f6fc58d6499d332c4a15846468a0bd24f215f8b5e2",
+    "docs/2-Technical-Reference/40-integration/orkestra/README.md": "4ba32197c080b854a14d2cff26d558f6095b6e3d9a82fb4d432a338eba523653",
+    "docs/inventory/orkestra-c0-reconciliation-2026-12-26.v1.json": "1b5c397d443b8661a8194de7733142d96931a5e303f8538d775159e35b519d6e"
+  },
+  "role": "coordination",
+  "scope": "C0 documentary coordination only, no domain or runtime grant",
+  "separate_effect_authorization_required": true
+}
