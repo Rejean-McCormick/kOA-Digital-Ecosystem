@@ -60,3 +60,11 @@ OrKestra was absent from the prior C0 inventory. The [new offline evidence ledge
 ## Additional 25 December 2026 observation — Kosmark
 
 [Kosmark 5.0.0](../2-Technical-Reference/40-integration/kosmark/README.md) is the active name of the previously selected Konnaxion-Universe-Worlds-Manager. The [source observation](../inventory/kosmark-observation-2026-12-25.v1.json) reconciles the declared root and role without changing the dated 21 December export or adding a selected code root. Current 25 December scope remains 100 declared historical/current roots, 98 selectable and 55 canonical roles; installed discovery and native qualification remain unverified.
+
+## 28 December 2026 — OrKestra practical library and documentation
+
+The [current OrKestra guide](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) distinguishes the usable 143-pack / 309-model local design library from native admission. A repaired P006 capsule laboratory observation was installed according to the Windows operator; its backend dependency lock replay and lab signature passed, while independent qualification, owner release signature, native handoff and release admission remain unresolved or blocked. The source publication report and separate owner Wiki checkout are documentary observations; neither changes the canonical 55 roles or selectable code roots. Source and Wiki publication are separate.
+
+## 29 December 2026 — OrKestra and Workflow Studio documentary follow-up
+
+The operator reports the earlier C0 delta installed (169 tests) and ten OrKestra Wiki files matched. The [new cross-reference observation](../inventory/orkestra-workflow-navigation-observation-2026-12-29.v1.json) confirms all 303 pinned Workflow references in the reviewed sources; the optional launcher v3 provides local reference navigation into existing Studio decisions. The two owner Wikis and C0 describe the same route without transferring state, permission or release authority. Windows use of the new bridge and remote publication remain unverified. No canonical role or selected capture root is added.

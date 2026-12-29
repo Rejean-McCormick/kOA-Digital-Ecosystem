@@ -1,0 +1,147 @@
+{
+  "format": "koa.c0.orkestra-use-and-wiki-observation.v1",
+  "date": "2026-12-28",
+  "purpose": "Practical design-time use, documentation discovery and scoped evidence; not an admission decision.",
+  "source_snapshot": {
+    "filename": "znapshot_kOA_Digital_Ecosystem_12281904.zip",
+    "sha256": "995ff6812ae62108c9d3e06187b5554eb5516507c130615f787eacac462c9a75",
+    "target_corpus_present": false,
+    "orkestra_current_checkout_present": false,
+    "wiki_current_checkout_present": false
+  },
+  "prior_c0_records": {
+    "AGENTS.md": "fc1f2b263d6ed83e7bae27f6fc58d6499d332c4a15846468a0bd24f215f8b5e2",
+    "docs/2-Technical-Reference/40-integration/orkestra/README.md": "4ba32197c080b854a14d2cff26d558f6095b6e3d9a82fb4d432a338eba523653",
+    "docs/2-Technical-Reference/40-integration/orkestra/p006-coordination-v0.1/contract.json": "f967e875e660a83d5bc21ac1d0699b8b2e96f1f9d2b13d5e49f65fd5cf2d7723",
+    "docs/2-Technical-Reference/40-integration/orkestra/p006-coordination-v0.1/owner-decision.json": "da196d117c48ac3f26b8878908261f07cac59d05e1a265c604d826bbf853d8e3",
+    "docs/inventory/repositories.json": "eb579c461f5acc4e0f341ce5a397d7c6e89e5048dcb8dcd784df8ece97502876",
+    "docs/inventory/documentary-sources.v1.json": "947fcad259a55a6efd257533fd38dbd80dcd8ebc280c0ece1ce1dc849f27ec12",
+    "docs/inventory/orkestra-observation-2026-12-25.v1.json": "7a488dd7b56c131cebb49be6d68b4f6151f541339cd7b1e10e94e88c56e41f96",
+    "docs/inventory/orkestra-installation-observation-2026-12-25.v1.json": "346f01b381a801967e07dd812c6bd4cfb856131b450392aa27720593b8bad826",
+    "docs/inventory/orkestra-c0-target-validation-2026-12-25.v1.json": "3e0f8c06a6edf827af9a79a1c4ed9267083d2f7ecbacb0afe8c839afdfb6a00b",
+    "docs/inventory/orkestra-c0-reconciliation-2026-12-26.v1.json": "1b5c397d443b8661a8194de7733142d96931a5e303f8538d775159e35b519d6e"
+  },
+  "inventory": {
+    "classification": "LOCAL_DESIGN_CANDIDATES_REVIEWED_SOURCE",
+    "source_basis": "previous reviewed OrKestra source and CLI index, not a new current source snapshot",
+    "role_labs": 100,
+    "environment_packs": 40,
+    "starter_packs": 3,
+    "total_packs": 143,
+    "bindings": 143,
+    "models": 309,
+    "role_models": 141,
+    "environment_models": 164,
+    "starter_models": 4,
+    "platform_candidates": 24,
+    "assignment_artifacts": 170,
+    "upstream_references": 401,
+    "catalogue_owner_groups": 55,
+    "canonical_c0_roles": 55,
+    "catalogue_groups_are_canonical_roles": false,
+    "native_workflow_count": null,
+    "roles_admitted": 0
+  },
+  "source_repository": {
+    "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\OrKestra",
+    "github_repo": "Rejean-McCormick/OrKestra",
+    "github_url": "https://github.com/Rejean-McCormick/OrKestra",
+    "status": "OPERATOR_REPORTED_PUBLICATION_2026_12_26",
+    "reported_commit": "dd78aec67b25e059bc1d36e379d74de3ae427af7",
+    "reported_git_tree_files": 3539,
+    "current_head_verified": false,
+    "current_remote_verified": false,
+    "historical_record": "docs/inventory/orkestra-c0-reconciliation-2026-12-26.v1.json"
+  },
+  "wiki": {
+    "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\OrKestra.wiki",
+    "github_url": "https://github.com/Rejean-McCormick/OrKestra/wiki",
+    "clone_url": "https://github.com/Rejean-McCormick/OrKestra.wiki.git",
+    "status": "USER_REPORTED_PATH_REMOTE_UNVERIFIED",
+    "separate_documentary_checkout": true,
+    "checkout_inspected": false,
+    "remote_publication_verified": false,
+    "prepared_english_archive": {
+      "filename": "OrKestra_GitHub_Wiki_EN.zip",
+      "sha256": "cfe5e0cae03e4ee4601fc1805c282a9ae3882ce86761f9fb61e30d850b355183",
+      "pages": {
+        "Compose-a-Workspace.md": "0d1444ec534615f964397a25388afdf0561cdfe654f63b2bffba01aad7e86fbd",
+        "Contributing.md": "b7a47dbe576389cd6c1f2051aaeedd93154aef737b95dba118f64add285bfe01",
+        "Ecosystem-Architecture.md": "e56bbdf6b5c059cea4281671cf395adc7d70f3d55100f0a4c799ba5a02906201",
+        "Getting-Started.md": "55cd36da8fc163974fe945246719aafeeca91073362ef4efcde7f2286bc154fa",
+        "Home.md": "89c27205ebdb25f37696d8f9a737cb39ca1b6f607876a5e1decd4a063056a969",
+        "Recipe-Library.md": "7b336c68b6215970ecab3b31064163f286056eac77fcac8af1af2c3c666f9a52",
+        "Security-and-Authority.md": "e328b74a6ecbafdb29c938b4e7d1a529e0639431dac7df51eb56610487bcfaa7",
+        "Validation-and-Status.md": "55489e821c48e9a869d0d144fc0f4aed3777b5ea7ed7dd9744dc293f9724cf97",
+        "_Footer.md": "1f33e94599862a359fcac41b629bb3eab762ba31f5384dc58a59f1576b4a1f63",
+        "_Sidebar.md": "f07797ead07e815932c5f34d61e1d226090d63ae393a6b064ae11641eacbf5a2"
+      }
+    },
+    "canonical_c0_target_mirror": false
+  },
+  "launcher": {
+    "filename": "OrKestra_Launcher_v2.pyw",
+    "sha256": "5b8a5b451329f5ee5c55b60d4a739f8099f52672c2b169c41e794ae1ce07a629",
+    "status": "PREPARED_NOT_CONFIRMED_INSTALLED",
+    "uses": "existing local OrKestra CLI; no service required",
+    "windows_gui_execution_verified": false
+  },
+  "local_qualification": {
+    "I001": {
+      "pending_role_admissions": 100,
+      "manual_correlation_gaps": 0,
+      "status": "BLOCKED"
+    },
+    "I002": {
+      "scoped_contexts": 81,
+      "native_blocked_contexts": 81
+    },
+    "I003": {
+      "v0_3_modules": 24,
+      "original_directed_pairs_exercised": 62,
+      "original_directed_pairs_declared": 65,
+      "v0_4_successors_admitted": false
+    },
+    "I004_P006": {
+      "source": "operator supplied Windows console installation observation on 2026-12-28",
+      "evidence_path": "workstreams/integration/native-qualification/p006-native-capsule-lab-review-2026-12-28/installation-observation.json",
+      "format": "orkestra.i004-p006-template-repair-installation/0.1",
+      "backend_dependency_lock_replay_verified": true,
+      "capsule_sha256": "bad7fa1b94b06c85a7e545c357fa2bf269d9118e65d400dc49f7c406b7680795",
+      "effect_authorization_receipt": null,
+      "independent_qualification_receipt": null,
+      "lab_signature_verified": true,
+      "local_log_sha256": "893efaa49a9b0239cd7cfaef1765a178e261c84380835837b5420aa139d67179",
+      "logs_copied": false,
+      "native_effect": false,
+      "native_handoff": "blocked",
+      "operator_report_sha256": "77a723cdb5c0ebdac3141075badd27e71f5243c42f0c595e71a2b7ed807667b7",
+      "owner_release_signature": false,
+      "release_admission": "blocked",
+      "status": "OPERATOR_REPORTED_ISOLATED_LAB_EVIDENCE_INSTALLED",
+      "full_reproducible_build_independently_verified": false
+    },
+    "P006_documentary_declarations": {
+      "contract_sha256": "f967e875e660a83d5bc21ac1d0699b8b2e96f1f9d2b13d5e49f65fd5cf2d7723",
+      "owner_declarations_reported": 4,
+      "c0_coordination_declaration_present_in_snapshot": true,
+      "authority_verification": "unverified_operator_declarations",
+      "effect_authorization_receipt": null,
+      "owner_release_signature": false,
+      "scope": "conditional documentary alignment only"
+    },
+    "I005": "NATIVE_NAVIGATION_NOT_QUALIFIED",
+    "I006": "BLOCKED"
+  },
+  "scope_decision": {
+    "daily_work": "Use existing library and reference previews; stop adding qualification work unless a concrete owner-native use case requires it.",
+    "future_native_work": "Select exact owner boundary and mode, confirm current source/version/policy, obtain required authorizations and independent qualification, then request owner admission; no bulk promotion.",
+    "code_capture_authority": false,
+    "git_operation_authority": false,
+    "publication_authority": false,
+    "qualification_authority": false,
+    "native_effect": false,
+    "native_handoff": "blocked",
+    "release_admission": "blocked"
+  }
+}

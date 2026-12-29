@@ -195,3 +195,17 @@ The operator supplied a clean C0 Git archive (archive comment: `9c00cb1b30018b2a
 ## Kosmark — 25 December 2026
 
 **OBSERVED_SNAPSHOT:** supplied Kosmark 5.0.0 contains the local catalogue/workshop, runtime and public inventory readers, and explicit native DEV loader. [Coordination note](../2-Technical-Reference/40-integration/kosmark/README.md) · [source ledger](../inventory/kosmark-observation-2026-12-25.v1.json). Former manager identity reconciled to the active local root; exact Git revision, installed Windows/DB/TLS behavior, multilingual qualification and owner release admission remain unverified. No new integration qualification, Git operation, deployment or native effect.
+
+## OrKestra — practical-use follow-up, 28 December 2026
+
+The local composition objective is available for design and rehearsal: 100 role laboratories, 40 environment packs, three starters, 143 bindings and 309 indexed model records in the reviewed source. These are candidate models, not deployed workflows. The operator reported P006 repaired capsule-lab evidence installed, including backend dependency lock replay and a lab signature. The exact operator observation, evidence hashes and scope are in the [new ledger](../inventory/orkestra-use-and-wiki-observation-2026-12-28.v1.json). This is not an independently verified release or an operational authorization. I001 role admission, native I004/I005 handoff and I006 release admission remain blocked.
+
+The four P006 owner declarations and C0 coordination declaration are conditional documentary declarations with unverified operator authority; the original C0 decision and its pinned source files are preserved. The project can be used for local recipe discovery, preview and composition without further speculative native qualification. Qualify only a specific owner-native boundary when a concrete use case requires it.
+
+[Practical use and documentation](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) includes the separate English owner Wiki and optional desktop launcher. Their installed state and current remote publication are not independently verified.
+
+## OrKestra ↔ kOA-Workflow — local reference navigation, 29 December 2026
+
+The supplied Windows console confirms that the earlier C0 documentary delta was installed with 169 tests and validation of 61 deterministic C0 Wiki pages. It reports the v2 launcher, P006 laboratory evidence and all ten prepared OrKestra Wiki files matched. This is operator evidence, not current remote publication or an independent native qualification.
+
+The later cross-reference audit matched all 303 references to the supplied Workflow 1.2.1 source bytes; 100 W roles, 595 baseline D decisions and 60 M patterns remain with kOA-Workflow. OrKestra's 309 models reference these designs. The prepared local navigation bridge adds an ID-only link from the launcher to the existing offline Studio (29 Workflow tests, five navigation tests, deterministic rebuild). The bridge's Windows installation and GUI use have not yet been observed. The original P019 module, native authority, release gates and canonical target remain unchanged. [Observation and scope](../inventory/orkestra-workflow-navigation-observation-2026-12-29.v1.json) · [User route](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md).

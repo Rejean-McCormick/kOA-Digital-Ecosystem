@@ -136,11 +136,12 @@ These are disclosed identifiers from the existing C0 registry, not new GitHub UR
 
 ## Unselected local snapshot observations
 
-Observed offline source only; no new code-capture root, GitHub identity or admission.
+Historical offline observations and dated documentary follow-ups; no new code-capture root, independently verified GitHub identity or admission.
 
 | Local snapshot identity | Declared role |
 |---|---|
 | `LocalSnapshot/OrKestra` | Design-time recipe, scoped composition and proposed owner-capability binding plans; no app runtime or authority transfer. |
+| ↳ Same identity, documentary follow-up | [Owner source](https://github.com/Rejean-McCormick/OrKestra) (historical operator report) · [Owner Wiki](https://github.com/Rejean-McCormick/OrKestra/wiki) (reported; current remote unverified); no additional code root |
 
 ## GitHub identity reconciliation — outside the selected code scope
 

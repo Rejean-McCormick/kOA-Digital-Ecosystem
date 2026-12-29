@@ -47,3 +47,7 @@ The Katalyse 0.3.0 documentation describes eight specialized Studios and a recur
 4. Orgo returns terminal work evidence through the agreed boundary; Konnaxion derives its accountability view. If a proposal is reopened, the owner of each record makes the corresponding transition. No UI or assistant infers that a receipt equals a completed effect.
 
 See [FC-07](../target/functional-chains/chains/FC-07-civic-deliberation.md), [FC-08](../target/functional-chains/chains/FC-08-governed-execution.md), [FC-09](../target/functional-chains/chains/FC-09-world-contexts.md), [FC-15](../target/functional-chains/chains/FC-15-agentic-workflows.md), and the [Konnaxion/Orgo integration reference](../2-Technical-Reference/40-integration/orgo-konnaxion/index.md).
+
+## Design before execution
+
+Use [OrKestra](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) to prepare and rehearse a fictional role or organizational environment, not to finalize civic decisions or execute tasks. The resulting candidate composition can guide human review of an exact owner-native interface. No new IK profile, access grant or execution authority follows from the design.

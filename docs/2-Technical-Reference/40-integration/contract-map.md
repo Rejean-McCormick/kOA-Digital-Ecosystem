@@ -141,3 +141,7 @@ The diagnostic report/summary schemas and local SHA-256 seal are observed, not a
 ## OrKestra local draft contracts (2026-12-25)
 
 The [composition supplement](orkestra/README.md) and [dated source ledger](../../inventory/orkestra-observation-2026-12-25.v1.json) pin exact OrKestra local library-pack, capability-binding, assembly and workstream envelope schemas and implementation candidates in their owner repository. They describe design artifacts and simulation-only ports, not adopted cross-owner APIs, IK profiles or qualified effects. No historical contract or owner registry entry is promoted.
+
+### 28 December 2026 — P006 and practical use
+
+See [practical scope and current evidence](orkestra/USE-AND-DOCUMENTATION.md). The exact P006 documentary contract and C0 conditional coordination declaration are preserved under [p006-coordination-v0.1](orkestra/p006-coordination-v0.1/contract.json). Operator-reported repaired capsule-lab evidence is narrower than an independent qualification receipt, owner release signature or effect authorization. No native adapter, registry entry or contract adoption is added by this documentary follow-up.

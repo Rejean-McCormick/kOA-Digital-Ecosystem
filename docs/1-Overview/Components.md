@@ -109,3 +109,7 @@ Versioned environment/role recipes, capability references, deterministic scoped 
 ## Kosmark — supplementary local workspace (2026-12-25)
 
 [Kosmark](../2-Technical-Reference/40-integration/kosmark/README.md) reviews and composes Konnaxion Universe/World packs, compares observed catalogues, and delegates explicitly confirmed local DEV loading to the native Worlds engine. It is not a separate authority for operational World state, Kristal truth, publication or qualification.
+
+## OrKestra — practical-library follow-up (2026-12-28)
+
+[OrKestra design-time composition and owner Wiki](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) let users find, combine and rehearse reusable role and environment recipes. Its reviewed library has 143 packs and 309 indexed models, with exact owner boundaries. Local P006 laboratory progress does not grant native effect or release admission. OrKestra is not another domain runtime, workflow engine or navigation shell.

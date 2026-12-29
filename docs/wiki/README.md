@@ -51,3 +51,7 @@ The `--write` mode updates the generated target, guide, inventory and status mir
 - Skope/EncyK acquisition, Médiathèque custody and EncyKlopedia read-consumption are not conflated.
 - Every target chain retains `TARGET_DESIGN` scope; snapshots alone are not represented as deployments.
 - All central C0/target tests and mirror checks pass.
+
+## OrKestra owner Wiki (2026-12-28)
+
+[OrKestra product documentation](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) has its own associated Wiki checkout and prepared English pages. It is separate from this C0 target Wiki. Do not run the C0 renderer against that owner checkout. The reported local path, current revision and remote publication are distinct; see the inventory and follow-up ledger. The update of C0 documentation does not modify the OrKestra Wiki or publish either Wiki.

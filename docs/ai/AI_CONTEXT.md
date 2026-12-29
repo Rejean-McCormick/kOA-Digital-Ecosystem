@@ -86,3 +86,7 @@ Use the [dated observation](../integration/KRISTAL_GITHUB_FEDERATION_2026-12-18.
 ## Kosmark — 25 December 2026
 
 For the Konnaxion Universe/World catalogue, use the [current identity and owner-boundary note](../2-Technical-Reference/40-integration/kosmark/README.md) and [source provenance](../inventory/kosmark-observation-2026-12-25.v1.json). Kosmark 5.0 replaces the former local manager discovery entry. Use its owner V5 README and native engine boundaries; read-only observation is neither DEV load, qualification nor publication.
+
+## OrKestra — routing for design-time composition (2026-12-28)
+
+For reusable role workflows, environments, candidate World composition or fictional rehearsal, start with [OrKestra practical use and owner Wiki](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md). Reuse existing recipes; inspect exact source pins and owner contracts. Do not create a second workflow engine or expand native qualification without a concrete requirement. Local previews and P006 lab evidence are not owner permission or admission. The separate owner Wiki is a user guide; C0 remains the coordination authority.

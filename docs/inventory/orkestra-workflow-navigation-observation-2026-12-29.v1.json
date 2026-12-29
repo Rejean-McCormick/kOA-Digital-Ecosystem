@@ -1,0 +1,88 @@
+{
+  "format": "koa.c0.orkestra-workflow-navigation-observation.v1",
+  "date": "2026-12-29",
+  "scope": "Documentary coordination for local reference navigation; not an owner contract, native handoff or release.",
+  "sources": {
+    "workflow_snapshot": {
+      "name": "znapshot_kOA-Workflow_12281905.zip",
+      "sha256": "baa80a312a9b2580dd08cfa7686818119c2094a66f96ae73f9a046115b1261e7",
+      "package_version": "1.2.1"
+    },
+    "orkestra_snapshot": {
+      "name": "znapshot_OrKestra_12252136.zip",
+      "sha256": "ef8469b38dbd833832fcc02eb2e504c64bcef1be44fd0ccb1d6316832c1c1898",
+      "basis": "reviewed source checkpoint and previously operator-confirmed local Git HEAD"
+    },
+    "frozen_upstream_sha256": "b5185c6e79050a05210c9f7508c788d7708b186d7a8decb2b765a561a3228a8f",
+    "frozen_ecosystem_sha256": "e26a3388ac1531936b3dcac4f99a3f95f057613c8c54118ba5f920cfc8615783"
+  },
+  "cross_reference_review": {
+    "role_ids_matched": 100,
+    "principles": 40,
+    "operations": 80,
+    "patterns": 60,
+    "cases": 13,
+    "examples": 5,
+    "recipes": 5,
+    "workflow_source_refs_raw_matched": 303,
+    "distinct_member_files_matched": 110,
+    "ecosystem_roles_doc_raw_matched": true,
+    "baseline_decisions": 595,
+    "optional_interruptions": 100,
+    "orkestra_models_with_workflow_refs": 309,
+    "orkestra_library_packs": 143,
+    "pack_overlays_with_workflow_reference_binding": 142,
+    "workstream": "P019",
+    "p019_source_role_pins_matched": 100,
+    "p019_review_tests_passed": 33,
+    "scope": "file bytes, stable IDs, local fixtures; no semantic authority or native acceptance"
+  },
+  "prior_windows_operator_observation": {
+    "transcript_filename": "Texte collé(20261229-013539).txt",
+    "transcript_sha256": "21c4294892f3ef894f5c3943c4f15fb8226f4c30e1ebff588b1b294397c5caf8",
+    "source": "user supplied installation console; not independent current remote verification",
+    "c0_previous_delta_installed": true,
+    "c0_tests_passed": 169,
+    "c0_wiki_pages_validated": 61,
+    "orkestra_local_head": "dd78aec67b25e059bc1d36e379d74de3ae427af7",
+    "orkestra_origin_matches_expected_reported": true,
+    "prior_launcher_v2_matches_prepared_reported": true,
+    "p006_installed_evidence_reported_matching": true,
+    "orkestra_wiki_local_head": "5d05ac4e14db0845232e8854ef0307f3157dcda1",
+    "orkestra_wiki_origin_matches_expected_reported": true,
+    "prior_wiki_files_matched": 10,
+    "remote_publication_verified": false
+  },
+  "navigation_pack": {
+    "filename": "OrKestra_Workflow_Studio_Bridge_v1.zip",
+    "sha256": "8ea324be8e928824b186e880914677e61127dff2b989affe7a7ac50baba16105",
+    "status": "PREPARED_LOCAL_TESTED_WINDOWS_INSTALLATION_NOT_YET_OBSERVED",
+    "launcher_sha256": "8033102834132941665d201611a1f63101c12c5b3f3224b02a28e63bab92f11d",
+    "studio_sha256": "10a73a10af7c4bdbba4060cc4f6a37f9ca4dc001e30039f3e508998f96f3719d",
+    "workflow_tests_passed": 29,
+    "navigation_tests_passed": 5,
+    "model_links_checked": 309,
+    "role_links_checked": 100,
+    "decision_links_checked": 595,
+    "deterministic_html_rebuild_verified_in_supplied_snapshot": true,
+    "install_replay_zero_changes_in_scratch": true,
+    "native_windows_gui_and_browser_launch_verified": false,
+    "link_contract": "local file fragment #W071/D03/orkestra; no role, package, session or identity transfer",
+    "return_behavior": "assisted application switch; no browser execution of native launcher or programmatic desktop focus",
+    "uses_existing_owner_engine": true,
+    "new_native_contract": false
+  },
+  "documentation": {
+    "c0_current_target_corpus_modified": false,
+    "orkestra_wiki_current_checkout_independently_verified": false,
+    "workflow_wiki_current_checkout_independently_verified": false,
+    "wiki_remote_publication_verified": false,
+    "historical_source_pins_preserved": true
+  },
+  "native_effect": false,
+  "native_handoff": "blocked",
+  "release_admission": "blocked",
+  "owner_adoption": null,
+  "git_operation_authority": false,
+  "publication_authority": false
+}

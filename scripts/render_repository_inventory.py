@@ -103,6 +103,14 @@ def render(root: Path = ROOT) -> str:
                     raise ValueError('Invalid unselected local observation: '+row['id'])
                 seen.add(key)
                 lines.append(f'| {row["name"]} | {chr(96)}{row["id"]}{chr(96)} | {chr(96)}{row["local_root"]}{chr(96)} | {chr(96)}{row["observed_version"]}{chr(96)} · {_offline_observation(row)} |')
+                follow = row.get('documentary_checkout_follow_up')
+                if follow:
+                    if any(follow.get(k) is not False for k in ('code_capture_authority', 'git_operation_authority', 'publication_authority', 'qualification_authority')):
+                        raise ValueError('Unsafe documentary follow-up: ' + row['id'])
+                    wiki = follow['wiki']
+                    if wiki.get('status') != 'USER_REPORTED_PATH_REMOTE_UNVERIFIED':
+                        raise ValueError('Unexpected wiki observation status')
+                    lines.append(f'| {row["name"]} — documentary follow-up | Same unselected identity | `{wiki["local_root"]}` (Wiki only, reported) | [Source]({follow["github_url"]}) (historical operator report) · [Owner Wiki]({wiki["github_url"]}) (remote unverified) · [28 December record]({Path(follow["ledger"]).name}) |')
         anchor = PureWindowsPath(r'C:\mycode\01-Text_Based_Git')
         def text_root(row):
             try:

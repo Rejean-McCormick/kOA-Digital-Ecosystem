@@ -145,3 +145,7 @@ KorDiag owns its run evidence and integrity-linked local verdicts about Kor, not
 ## OrKestra coordination supplement (2026-12-25)
 
 [Composition authority and readiness](../40-integration/orkestra/README.md). C0 remains the architecture/portfolio authority; each owner controls native records and effects. The original authority-map bytes captured on 23 December remain historical OrKestra source evidence, not a live pin to this revised file. Neither that capture nor this supplement admits a canonical target role or replaces an owner contract.
+
+### OrKestra follow-up (2026-12-28)
+
+[Practical design-time use](../40-integration/orkestra/USE-AND-DOCUMENTATION.md): role and environment recipe discovery, candidate composition and local rehearsal are available without a native execution gate. Owner-native qualification is specific to the chosen boundary; no authority, permission or operational state is transferred. The frozen historical authority-map capture in OrKestra remains unchanged.

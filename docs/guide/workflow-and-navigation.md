@@ -45,3 +45,11 @@ These are reading cross-references, not additions to the formal 24-chain/55-role
 ## Design-time assembly before an owner handoff (2026-12-25)
 
 OrKestra composes independent fictional contexts with pinned recipe and binding references before owner authorization. It must not replace Workflow Codex or Kontexte frames, Wormhole, Koali host, Orgo execution, Konductor missions or Kristal authority. Its local v0.3 campaign and staged v0.4 successor review are not adopted native operations. [Composition boundary](../2-Technical-Reference/40-integration/orkestra/README.md).
+
+## Start with a reusable OrKestra blueprint
+
+[OrKestra](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) provides a versioned library of fictional role and environment recipes. Search by role or context, inspect exact owner references and preview or compare a scoped composition before using native tools. OrKestra plans are not Workflow Codex decisions, Orgo tasks, Konductor missions or admitted Wormhole routes. Keep actual execution, identity and navigation with their owners.
+
+## Open the original role decision from OrKestra
+
+[OrKestra and Workflow Studio](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md) share the W role design references. With the optional tested launcher v3 installed, select a model, choose **Related workflows**, inspect the source M pattern and D decision, then **Open in Workflow Studio**. Studio retains its existing graph and local rehearsal. **Return to OrKestra** explains application switching. Only W/D identifiers cross in the local fragment; no plan, private state, grant or native workflow is transferred. This is not a Wormhole route adoption or a production connection.

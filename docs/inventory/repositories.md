@@ -130,6 +130,7 @@ Offline source observations only; not enrolled code roots or canonical roles. No
 | Product | Local snapshot ID | Reported source root | Version / evidence |
 |---|---|---|---|
 | OrKestra | `LocalSnapshot/OrKestra` | `C:\mycode\kOA_Digital_Ecosystem\OrKestra` | `0.3.0 draft; I003 v0.3 installed; v0.4 candidate prepared` · 2026-12-25 · [offline record](orkestra-observation-2026-12-25.v1.json) |
+| OrKestra — documentary follow-up | Same unselected identity | `C:\mycode\kOA_Digital_Ecosystem\OrKestra.wiki` (Wiki only, reported) | [Source](https://github.com/Rejean-McCormick/OrKestra) (historical operator report) · [Owner Wiki](https://github.com/Rejean-McCormick/OrKestra/wiki) (remote unverified) · [28 December record](orkestra-use-and-wiki-observation-2026-12-28.v1.json) |
 
 ## Additional GitHub identity observations (not selected checkouts)
 

@@ -2185,7 +2185,24 @@
       "code_capture_authority": false,
       "git_operation_authority": false,
       "publication_authority": false,
-      "qualification_authority": false
+      "qualification_authority": false,
+      "documentary_checkout_follow_up": {
+        "date": "2026-12-28",
+        "ledger": "docs/inventory/orkestra-use-and-wiki-observation-2026-12-28.v1.json",
+        "github_repo": "Rejean-McCormick/OrKestra",
+        "github_url": "https://github.com/Rejean-McCormick/OrKestra",
+        "source_status": "operator_reported_publication_2026_12_26_current_remote_unverified",
+        "wiki": {
+          "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\OrKestra.wiki",
+          "github_url": "https://github.com/Rejean-McCormick/OrKestra/wiki",
+          "clone_url": "https://github.com/Rejean-McCormick/OrKestra.wiki.git",
+          "status": "USER_REPORTED_PATH_REMOTE_UNVERIFIED"
+        },
+        "code_capture_authority": false,
+        "git_operation_authority": false,
+        "publication_authority": false,
+        "qualification_authority": false
+      }
     }
   ]
 }

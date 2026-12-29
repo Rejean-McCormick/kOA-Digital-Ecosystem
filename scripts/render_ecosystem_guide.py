@@ -38,7 +38,7 @@ def render_unselected_local(rows: list[dict]) -> list[str]:
     if not rows:
         return []
     lines = ["", "## Unselected local snapshot observations", "",
-             "Observed offline source only; no new code-capture root, GitHub identity or admission.", "",
+             "Historical offline observations and dated documentary follow-ups; no new code-capture root, independently verified GitHub identity or admission.", "",
              "| Local snapshot identity | Declared role |", "|---|---|"]
     seen = set()
     for r in sorted(rows, key=lambda x: x["id"].casefold()):
@@ -47,6 +47,14 @@ def render_unselected_local(rows: list[dict]) -> list[str]:
             raise ValueError("Invalid unselected local snapshot observation")
         seen.add(ident)
         lines.append(f"| {chr(96)}{cell(r['id'])}{chr(96)} | {cell(r['role'])} |")
+        follow = r.get('documentary_checkout_follow_up')
+        if follow:
+            if any(follow.get(k) is not False for k in ('code_capture_authority', 'git_operation_authority', 'publication_authority', 'qualification_authority')):
+                raise ValueError('Unsafe documentary follow-up')
+            wiki = follow['wiki']
+            if wiki.get('status') != 'USER_REPORTED_PATH_REMOTE_UNVERIFIED':
+                raise ValueError('Unexpected wiki observation status')
+            lines.append(f"| ↳ Same identity, documentary follow-up | [Owner source]({follow['github_url']}) (historical operator report) · [Owner Wiki]({wiki['github_url']}) (reported; current remote unverified); no additional code root |")
     return lines
 
 

@@ -52,3 +52,8 @@ The current knowledge boundary freezes Kristal Standard `6.0.0`, Referent Regist
 - `40-integration/kristal-v6/index.md`
 - `40-integration/koali-spaces/index.md`
 - `40-integration/orgo-konnaxion/index.md`
+
+## OrKestra composition coordination
+
+- [Practical library, owner boundaries, launcher and Wiki](40-integration/orkestra/USE-AND-DOCUMENTATION.md) — current documentary scope and isolated P006 laboratory evidence; not native release admission.
+- [Historical design-time contract record](40-integration/orkestra/README.md) — original reviewed sources and coordination evidence.
