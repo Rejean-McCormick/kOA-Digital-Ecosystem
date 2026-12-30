@@ -3,6 +3,7 @@ import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("render_target_wiki", ROOT / "scripts/render_target_wiki.py")
@@ -22,7 +23,10 @@ class WikiMirrorTests(unittest.TestCase):
         guide = list((ROOT / "docs/guide").rglob("*.md"))
         for f in guide:
             self.assertIn(f.resolve(), self.mapping)
-        self.assertEqual(len(self.pages), len(expected) + len(guide) + 2)
+        manual = ROOT / "docs/ai/OPERATIONS.md"
+        self.assertEqual(self.mapping[manual.resolve()], "AI-Operations-Manual")
+        self.assertIn("[kOA AI operations manual](AI-Operations-Manual)", self.pages["Ecosystem-Guide.md"])
+        self.assertEqual(len(self.pages), len(expected) + len(guide) + 3)
 
     def test_all_24_functional_chains_are_mirrored(self):
         self.assertEqual(len(list((ROOT / "docs/target/functional-chains/chains").glob("FC-*.md"))), 24)
@@ -52,6 +56,21 @@ class WikiMirrorTests(unittest.TestCase):
         self.assertIn("blob/integration-branch/", changed["Final-System.md"])
         self.assertNotEqual(changed["Final-System.md"], self.pages["Final-System.md"])
         self.assertEqual(changed["FC-01-research-and-acquisition.md"].count("SHA-256:"), 1)
+
+    def test_write_stops_before_overwriting_a_manual_page(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp)
+            manual = output / "Final-System.md"
+            original = "# Manually maintained page\n"
+            manual.write_text(original, encoding="utf-8")
+            args = ["render_target_wiki.py", "--write", "--output-dir", temp]
+
+            with patch("sys.argv", args), patch("builtins.print") as report:
+                self.assertEqual(MODULE.main(), 1)
+
+            report.assert_called_once_with("FAIL: Refusing to overwrite manually maintained wiki page: Final-System.md")
+            self.assertEqual(manual.read_text(encoding="utf-8"), original)
+            self.assertEqual(list(output.iterdir()), [manual])
 
 
 if __name__ == "__main__":

@@ -35,6 +35,7 @@ def page_name(relative: Path) -> str:
         "docs/status/current.md": "Implementation-Status",
         "docs/inventory/README.md": "Repository-Inventory",
         "docs/guide/README.md": "Ecosystem-Guide",
+        "docs/ai/OPERATIONS.md": "AI-Operations-Manual",
     }
     if s in explicit:
         return explicit[s]
@@ -55,7 +56,7 @@ def page_name(relative: Path) -> str:
 
 def build_map(root: Path = ROOT) -> dict[Path, str]:
     files = sorted((root / "docs/target").rglob("*.md")) + sorted((root / "docs/guide").rglob("*.md")) + [
-        root / "docs/status/current.md", root / "docs/inventory/README.md"
+        root / "docs/status/current.md", root / "docs/inventory/README.md", root / "docs/ai/OPERATIONS.md"
     ]
     mapping = {f.resolve(): page_name(f.relative_to(root)) for f in files}
     names = list(mapping.values())
@@ -151,6 +152,11 @@ def main() -> int:
             for f in args.output_dir.glob("*.md"):
                 if f.name not in pages and f.read_text(encoding="utf-8").startswith(GENERATED_MARKER):
                     errors.append(f"Unreferenced generated wiki page: {f.name}")
+        if args.output_dir and args.write:
+            for name in pages:
+                output = args.output_dir / name
+                if output.exists() and not output.read_text(encoding="utf-8").startswith(GENERATED_MARKER):
+                    errors.append(f"Refusing to overwrite manually maintained wiki page: {name}")
         if errors:
             print("\n".join("FAIL: " + e for e in errors))
             return 1

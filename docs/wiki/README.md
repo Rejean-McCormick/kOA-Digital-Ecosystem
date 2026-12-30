@@ -20,6 +20,7 @@
 - `docs/target/functional-chains/chains/FC-*.md` (24 pages) → `FC-*.md`.
 - `docs/target/daat/**/*.md` → `Daat-*` (relative path components joined with hyphens; duplicate slugs are rejected).
 - `docs/guide/README.md` → `Ecosystem-Guide.md`; other guide files → `Guide-*` pages. `portfolio.md` is generated from the existing registers by `scripts/render_ecosystem_guide.py`.
+- [AI operations manual](../ai/OPERATIONS.md) → `AI-Operations-Manual.md`.
 - `docs/status/current.md` → `Implementation-Status.md`.
 - `docs/inventory/README.md` → `Repository-Inventory.md`.
 
@@ -27,17 +28,25 @@ The export retains the Markdown content, rewrites local links to wiki page slugs
 
 ## Repeatable offline update
 
-From the root of this repository, with a separately extracted **wiki checkout** at `../kOA-Digital-Ecosystem.wiki`:
+Run the following PowerShell commands from the C0 repository root. The separate My Code checkout uses underscores in its directory name. If your clone is elsewhere, set `$C0Wiki` to that C0 Wiki checkout.
 
-```bash
-python scripts/render_ecosystem_guide.py --check
-python scripts/render_target_wiki.py --validate
-python scripts/render_target_wiki.py --write --output-dir ../kOA-Digital-Ecosystem.wiki --source-ref main
-python scripts/render_target_wiki.py --check --output-dir ../kOA-Digital-Ecosystem.wiki --source-ref main
-python scripts/validate_c0_coordination.py
-python scripts/validate_target_architecture.py
-python -m unittest discover -s tests -v
+```powershell
+$C0Wiki = '../kOA_Digital_Ecosystem.wiki'
+if (-not (Test-Path -LiteralPath (Join-Path $C0Wiki '.git')) -or
+    -not (Test-Path -LiteralPath (Join-Path $C0Wiki 'Home.md'))) {
+    throw "C0 Wiki checkout not found at $C0Wiki"
+}
+
+python -X utf8 -B scripts/render_ecosystem_guide.py --check
+python -X utf8 -B scripts/render_target_wiki.py --validate
+python -X utf8 -B scripts/render_target_wiki.py --write --output-dir $C0Wiki --source-ref main
+python -X utf8 -B scripts/render_target_wiki.py --check --output-dir $C0Wiki --source-ref main
+python -X utf8 -B scripts/validate_c0_coordination.py
+python -X utf8 -B scripts/validate_target_architecture.py
+python -X utf8 -B -m unittest discover -s tests -v
 ```
+
+Use `--check` without `--write` for a read-only comparison with the existing checkout. The C0 CI check `--validate` validates canonical sources and generated links. Wiki synchronization requires the separate `--check` against the checkout.
 
 **Before publishing**, replace `main` with the verified default/source branch when different; the supplied ZIP archive does not establish the current remote branch. Review the generated diffs, exact contract ownership, security/privacy implications and release policy. Only commit/push the central repository and the wiki after that review. **Never run the exporter against a product owner's repository.**
 

@@ -13,13 +13,13 @@ All target TCP listener addresses use `127.0.0.1`, and the proposed registry poo
 | Block | Target owner | Proposed endpoint(s) |
 | --- | --- | --- |
 | 21100–21109 | Local edge (optional) | Local reverse proxy in a later decision; not deployed |
-| 21110–21119 | Orgo | Frontend `21110`, API `21111` |
+| 21110–21119 | Orgo | Frontend `21110`, API `21111`, isolated Fakeplant test API `21117` |
 | 21120–21129 | initkoa / HomePage | Site `21120`; audit **consumes** this port |
 | 21130–21139 | Konnaxion | Frontend `21130` |
 | 21140–21149 | Skope | Explorer `21140` |
 | 21150–21159 | Ékole | Québec learner `21150`; teacher `21151`; OpsConsole `21152`; Pastorale learner `21153`, teacher `21154` |
 | 21160–21169 | Integrations | Unallocated pending owner agreement |
-| 21170–21179 | Koali | Unallocated pending owner agreement |
+| 21170–21179 | Koali | Koali Spaces web `21170` |
 | 21180–21189 | Shared tools | Unallocated pending owner agreement |
 | 21190–21199 | Spare | Unallocated |
 
@@ -69,3 +69,7 @@ The proposed values must be reviewed against actual IANA entries and machine-loc
 ## Observed additional applications — 2026-12-16
 
 Kor CLI 8080 and Koali service 8305, Khorus 4173, and Inkui 8871 are added as unresolved observations, not assigned from the proposed 21100–21199 pool. Kor Koali configuration targets the already proposed Orgo API 21115; Khorus 4173 may conflict with the legacy Koali Spaces default. No fallback, allocation, runtime change or availability check is implied. See [source and owner gates](../40-integration/kor-khorus-inkuisite/README.md).
+
+## Local profile observation — 2026-12-30
+
+The Windows audit observed Koali Spaces on `21170`, Kor's owner probe on `8305` with Orgo on `21115`, and the Wormhole launcher on `47653`. The isolated FakePlant test used Orgo `21117` while the primary Orgo API continued on `21111`. See the [dated local evidence](../../status/current.md#local-ecosystem-evidence--30-december-2026) for the scope.

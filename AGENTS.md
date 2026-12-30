@@ -66,3 +66,11 @@ Read [the C0 composition record](docs/2-Technical-Reference/40-integration/orkes
 ## Kosmark catalogue workspace supplement (2026-12-25)
 
 Use the [C0 catalogue coordination note](docs/2-Technical-Reference/40-integration/kosmark/README.md) and [dated owner snapshot observation](docs/inventory/kosmark-observation-2026-12-25.v1.json). The old local manager identity resolves to Kosmark; use the existing inventory and documentary policy, not a parallel catalogue. Do not conflate preview, explicit native local DEV load, World promotion, publication and Kristal Runtime Pack activation. No automatic runtime, remote, Git or qualification action.
+
+<!-- koa-c0-navigation-20261230:begin -->
+## Local startup, evidence and AI navigation (2026-12-30)
+
+For cross-repository tasks, start with the [kOA AI operations manual](docs/ai/OPERATIONS.md). Use the [AI navigation index](docs/ai/INDEX.md) for specialist guidance and follow each owner’s `AGENTS.md` when working in its checkout. For local startup and verification, follow the [Koali owner entry points](docs/guide/evidence-and-operations.md#start-and-check-the-local-ecosystem) and the [current maturity record](docs/status/current.md).
+
+Run the [separate local Wiki check](docs/wiki/README.md#repeatable-offline-update) when a mirrored source changes. The Windows commands in that guide use UTF-8 mode.
+<!-- koa-c0-navigation-20261230:end -->

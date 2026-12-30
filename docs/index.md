@@ -4,6 +4,8 @@ The central documentation is organized around the **intended final system**, not
 
 ## Find your way through the ecosystem
 
+- [kOA AI operations manual](ai/OPERATIONS.md) — find the responsible owner, choose a verification and report the result.
+- [Local startup and diagnostics](guide/evidence-and-operations.md#start-and-check-the-local-ecosystem) — Koali startup, product readiness and owner checks.
 - [Task-oriented ecosystem guide](guide/README.md) — knowledge, language, governed work, Workflow/Wormhole navigation, learning, experience and engineering evidence.
 - [Repository navigator](guide/portfolio.md) — derived from the existing C0 inventory, including additional projects, companions and local-only identities.
 - [21 December documentary landscape](guide/current-landscape.md) — dated source reconciliation, current evidence and gaps.

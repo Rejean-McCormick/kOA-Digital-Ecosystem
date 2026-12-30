@@ -88,6 +88,7 @@ class DaatWikiTests(unittest.TestCase):
         self.put('docs/target/daat/nested/guide.md', '[Authority](../authority-and-handoffs.md)')
         self.put('docs/status/current.md', '# Status')
         self.put('docs/inventory/README.md', '# Inventory')
+        self.put('docs/ai/OPERATIONS.md', '# AI operations manual')
 
     def put(self, rel, content):
         p = self.root / rel
@@ -97,7 +98,7 @@ class DaatWikiTests(unittest.TestCase):
     def test_actual_failing_path_and_nested_daat_are_mirrored(self):
         pages = wiki.render(self.root)
         self.assertEqual(wiki.validate_pages(pages), [])
-        self.assertEqual(len(pages), 5)
+        self.assertEqual(len(pages), 6)
         self.assertIn('[Authority](Daat-authority-and-handoffs#handoffs)', pages['Final-System.md'])
         self.assertIn('[Home](Final-System)', pages['Daat-authority-and-handoffs.md'])
         self.assertIn('[Authority](Daat-authority-and-handoffs)', pages['Daat-nested-guide.md'])

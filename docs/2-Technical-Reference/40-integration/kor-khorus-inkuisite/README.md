@@ -21,6 +21,8 @@ The 0.7.0 snapshot contains a Python 3.14-targeted service and native Android so
 
 The concrete `deployments/orgo/` adapter and checksum lock pin the supplied IK 1.1 material and Orgo-owned `orgo.work.status.submit/1.1.0`; only this scoped profile is admitted by that binding. The supplied material is a consumer-side pinned copy, not proof of newer authoritative Orgo/IK releases. Configuration pins the destination and requires the authenticated Kor subject to match authority context, and validates the returned receipt. Other owner publishers and deployment binding choices require independent evidence. A Koali headless integration descriptor exists; activation is not inferred.
 
+The local Koali descriptor includes an authenticated, read-only check of the configured loopback Orgo session and organization. kOADiag and LevelUpDiag-Koali can check that connection independently of Kor's process health. Device push and an accepted work-status interaction each require their own evidence.
+
 The owner validation record reports 48 targeted service tests and 22 schema checks, predating the Python 3.14 migration. Android compile/lint, target Python full suite, real device, Play/privacy/security and bilateral current owner conformance are not established by that record. Validate `tests/test_orgo_binding.py` against exact current pins, with unauthorized scope, stale surfaces, rejected actions, divergent replay and terminal receipt handling covered.
 
 ## KorDiag — independent diagnostic companion

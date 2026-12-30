@@ -265,6 +265,14 @@
       ]
     },
     {
+      "id": "orgo-ik-fakeplant-api",
+      "owner": "orgo",
+      "purpose": "Dedicated Fakeplant Interaction Kernel test API on loopback",
+      "port": 21117,
+      "adoption": "proposed",
+      "legacy_observed": []
+    },
+    {
       "id": "koali-spaces-web",
       "owner": "koali",
       "purpose": "Koali Spaces shell frontend",

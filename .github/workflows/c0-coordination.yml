@@ -17,6 +17,8 @@ on:
       - 'scripts/validate_contract_registry.py'
       - 'tests/test_additional_applications_20261216.py'
       - 'docs/status/current.md'
+      - 'docs/guide/**'
+      - 'docs/ai/**'
       - 'docs/target/**'
       - 'docs/wiki/**'
       - 'docs/evidence/**'
@@ -50,12 +52,14 @@ on:
       - 'scripts/validate_c0_coordination.py'
       - 'scripts/validate_target_architecture.py'
       - 'scripts/render_target_wiki.py'
+      - 'scripts/render_ecosystem_guide.py'
       - 'scripts/export_public_architecture.py'
       - 'scripts/render_target_portfolio.py'
       - 'scripts/render_target_boundaries.py'
       - 'scripts/render_repository_inventory.py'
       - 'tests/test_target_architecture.py'
       - 'tests/test_wiki_mirror.py'
+      - 'tests/test_medical_retirement_20261223.py'
       - 'tests/test_public_architecture.py'
       - 'tests/test_functional_chains.py'
       - 'scripts/validate_tandem_vps_profile.py'
@@ -79,6 +83,7 @@ jobs:
       - run: python scripts/validate_documentation_audit.py
       - run: python scripts/validate_tandem_vps_profile.py
       - run: python scripts/validate_target_architecture.py
+      - run: python scripts/render_ecosystem_guide.py --check
       - run: python scripts/render_target_wiki.py --validate
       - run: python scripts/export_public_architecture.py --check
       - run: python scripts/render_target_portfolio.py --check

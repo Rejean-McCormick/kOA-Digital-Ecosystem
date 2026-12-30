@@ -1,5 +1,9 @@
 # Knowledge, semantic identity, language and editorial work
 
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Référence transversale des responsabilités et parcours; registre C0 des dépôts, pas propriétaire d’un moteur linguistique. Voir [SenTient et ressources linguistiques](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki/SenTient-et-ressources-linguistiques) pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 **Scope:** reader guide to FC-01–06, FC-12–13, FC-19 and FC-23. This is an explanation of owner boundaries and routes through the existing architecture, not an activated pipeline.
 
 ## From source to a usable reference

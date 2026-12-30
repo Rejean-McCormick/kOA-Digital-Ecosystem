@@ -2,12 +2,14 @@
 
 **Reader edition: 21 December 2026.** kOA is a federated family of tools for knowledge, civic collaboration, governed work, education, multilingual communication and context-aware access. C0 explains how those tools fit together; it does not own their data, rights, contracts or deployment.
 
-The [final-system specification](../target/README.md) defines the intended system. This guide is a complementary, task-oriented reading layer. The [current evidence view](current-landscape.md) tells you which claims are dated, local, proposed or qualified for a named scope. The [repository navigator](portfolio.md) is derived from the existing inventory, not another authority registry.
+The [final-system specification](../target/README.md) defines the intended system. This guide is a task-oriented reading layer. The [maturity map](../status/current.md) records observed operation and qualification by profile. The [repository navigator](portfolio.md) is derived from the C0 inventory.
 
 ## Choose what you want to accomplish
 
 | I want to… | Start here | Owner boundary that matters |
 |---|---|---|
+| Start Koali and verify the linked profile | [Local startup and diagnostics](evidence-and-operations.md#start-and-check-the-local-ecosystem) | Koali assembles the profile and each product owns its readiness probes |
+| Work across repositories with an AI agent | [kOA AI operations manual](../ai/OPERATIONS.md) | Find the owners, choose a scoped check and record what was verified |
 | Find, preserve, interpret and share knowledge | [Knowledge and language](knowledge-and-language.md) | Source custody, semantic identity, lexical realization, authorization and read views are separate |
 | Discuss a public problem, decide and carry out work | [Governance and governed work](work-and-governance.md) | Konnaxion owns civic decisions; Orgo owns execution |
 | Inspect or prepare Konnaxion Universe and World packs | [Kosmark](../2-Technical-Reference/40-integration/kosmark/README.md) | Catalogue YAML and explicit native DEV load; qualification and publication separate |
@@ -40,8 +42,8 @@ Arrows express *possible owner-governed flows*, not active connectors, deploymen
 ## Distinct inventory and evidence perimeters
 
 - **Target architecture:** 55 repository roles, 24 functional chains and 26 target interfaces. The [formal portfolio](../target/PORTFOLIO.md) and [chain coverage](../target/functional-chains/05-repository-coverage.md) retain this normative *design* scope.
-- **Declared discovery inventory:** on 21 December, 55 canonical + 30 additional Git identities + 3 companions + 11 local-only code roots = 99 roots. Additional registration includes selected external reference projects; it does not add architecture roles. Wiki clones are associated documentary sources.
-- **GitHub identity observation:** 115 public repositories observed in the owner namespace (112 not archived, 3 archived). Existing registers cover them all; 11 additional remote-only observations and supplemental documentary identities do not increase the 99 declared code roots. [Dated reconciliation](../inventory/github-owner-reconciliation-2026-12-21.v1.json).
+- **Declared discovery inventory:** see the [generated repository navigator](portfolio.md) for the current declared and selectable counts. Wiki clones are associated documentary sources. The [21 December reconciliation](current-landscape.md) preserves that day's 99-root scope.
+- **GitHub identity observation:** the 21 December reconciliation covered 115 public repositories in the owner namespace, including three archived and 11 additional remote-only identities. [Dated reconciliation](../inventory/github-owner-reconciliation-2026-12-21.v1.json).
 - **Observed documentary export:** 98 selected catalogue projects, 39 wikis and 7,657 manifest-listed files, not all code checkouts. The export is PARTIAL; its exact coverage and limits are in the [dated evidence view](current-landscape.md).
 
 ## Three rules for humans and AI assistants

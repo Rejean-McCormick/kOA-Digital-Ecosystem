@@ -714,7 +714,7 @@
       "github_default_branch": "main",
       "remote_lookup_status": "VERIFIED_PUBLIC",
       "observed_version": "v2",
-      "role": "Bilingual offline navigation prototype: searches candidate destinations, previews worlds and courses, rehearses role visibility and returns to a prior context; embeds a pinned Workflow Studio 1.1.0 demo. Product-owned route resolution and authorization remain mandatory.",
+      "role": "Bilingual offline navigation prototype that searches candidate destinations, previews worlds and courses, rehearses role visibility and returns to a prior context. Its embedded Workflow Studio artifact is verified separately for each profile. Product owners resolve and authorize real routes.",
       "latest_snapshot_observation": {
         "status": "OBSERVED_SNAPSHOT",
         "date": "2026-12-21",

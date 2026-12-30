@@ -16,7 +16,7 @@
 
 ## A19.2 stabilization and AI pilot policy
 
-Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. The operator explicitly deferred the two old Daat flows in kOADiag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current scope and kOADiag runbook. No automatic qualification, publication or Git operations.
+Apply [the C0 repository policy](../../AGENTS.md). The [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) records the scope and dated kOADiag decisions.
 
 > **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](../2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
@@ -36,10 +36,7 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 
 ## Méthode de travail IA
 
-1. Identifier le produit propriétaire et le contrat adopté avant tout changement de carte C0.
-2. Séparer architecture cible, observation locale, test qualifié, intégration et exploitation.
-3. Conserver le statut `OBSERVED_SNAPSHOT`, `DOCUMENTED`, `USER_DECIDED`, `PROPOSED`, `BLOCKED` ou `UNKNOWN` selon la preuve réelle.
-4. Générer les vues documentaires par les scripts du dépôt, sans les considérer comme sources normatives distinctes.
+Use the [kOA AI operations manual](OPERATIONS.md) to work across repositories and verify results. C0 uses `OBSERVED_SNAPSHOT`, `DOCUMENTED`, `USER_DECIDED`, `PROPOSED`, `BLOCKED` and `UNKNOWN` to record claims supported by different kinds of evidence.
 
 ## Entrées et validations attestées par les sources
 
@@ -57,7 +54,7 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 
 ## Incertitudes et limites explicites
 
-- Le snapshot examiné fait référence à `docs/target/` mais n’en contient pas les pages. Vérifier leur existence sur le disque avant toute régénération.
+- Le snapshot du 20 novembre était incomplet. Le checkout C0 de décembre contient le [corpus cible](../target/README.md). Lors d’un audit d’archive, vérifier le contenu de l’archive avant toute régénération.
 - Les 55 rôles C0 sont un périmètre de coordination; des projets complémentaires peuvent vivre hors de cet inventaire.
 
 ## Sources à relire
@@ -77,7 +74,7 @@ Start with [C0 multilingual coordination](../../docs/2-Technical-Reference/40-in
 
 ## kOADiag current companion context
 
-For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.
+For diagnostic and alignment work use the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). The manual explains [how to select scoped checks and record their effects](OPERATIONS.md#match-the-check-to-its-effects).
 
 
 ## Kristal hosting coordination — 2026-12-18

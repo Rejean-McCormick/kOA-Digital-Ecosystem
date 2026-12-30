@@ -1,38 +1,47 @@
-<!-- kOA Doc Server · Docs IA · lot 04 · proposition non certifiante -->
-# Procédure IA — kOA_Digital_Ecosystem
+# kOA AI operations manual
 
-## A19.2 stabilization and AI pilot policy
+Use this manual to find the owner, source and verification for work across kOA. [C0 repository instructions](../../AGENTS.md) govern coordination. Each owner repository governs its contracts, data, native tests and permissions. The [AI index](INDEX.md) links to specialized instructions and dated coordination records.
 
-Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. The operator explicitly deferred the two old Daat flows in kOADiag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current scope and kOADiag runbook. No automatic qualification, publication or Git operations.
+## Start a task
 
-**Objet :** C0 : coordination, non vérité de domaine.
+1. Identify the requested outcome and the affected repository, product or exchange. Use the [repository navigator](../guide/portfolio.md) to identify it and the [declared inventory](../inventory/README.md) to locate its checkout. Check the actual root, revision and pending changes before editing. A local snapshot can supply evidence about its own files. Record the limits of what can be verified about the checkout.
+2. Read the owner’s `AGENTS.md` and its README or task guide, then inspect the implementation, contract and nearest test. If the owner has no agent file, start with the owner README and native sources. Preserve unrelated changes already in the worktree.
+3. For an exchange, identify the producer, consumer, exact contract revision, profile and expected evidence. Use the [authority map](../2-Technical-Reference/10-system/authority-map.md) and [contract map](../2-Technical-Reference/40-integration/contract-map.md) for ownership. Interaction Kernel governs adopted internal exchanges. Daat handles external integrations under its owner contracts. C0 coordinates changes to the shared maps and portfolio.
+4. Use the smallest owner-native check that covers the requested result. Inspect the command’s inputs and prerequisites in the active checkout. For documentation, verify destinations and generated views. For behavior, record the exact command, environment and outcome.
 
-**Source de rédaction :** `kOA_Digital_Ecosystem_Code_snapshot.zip` (capture datée). Ce document ne déclare pas que les commandes ont été exécutées sur le poste local.
+## Choose a route
 
-## Parcours recommandé
+| Task | Where to start | What to verify |
+| --- | --- | --- |
+| Find a product, interpret an owner boundary or change an interface | [Navigator](../guide/portfolio.md), [target interfaces](../target/BOUNDARIES.md), then the owner contract and consumer tests | The exact owner and adopted contract. Check the [status ledger](../status/current.md) before describing current operation. |
+| Start the integrated Windows workspace | [Koali startup and LevelUpDiag-Koali](../guide/evidence-and-operations.md#start-and-check-the-local-ecosystem) | Required probes, bootstrap receipt and the `koali-final` profile. Read the current run summary for coverage. |
+| Check Kor ↔ Orgo or Akor ↔ Orgo Worlds ↔ Orgo | [Kor coordination](../2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md), [education boundaries](../guide/learning-and-domains.md) and the owners’ guides | Kor’s authenticated `/health/orgo` is read-only. Akor’s `python -X utf8 -B run_akor.py --verify-tandem` is a synthetic offline review. Real comments, device push and classroom actions have their own owner checks. |
+| Test a navigation or design rehearsal | [Wormhole, Workflow and OrKestra](../guide/workflow-and-navigation.md#verify-the-local-navigation-routes) | The selected decision, return context, mode and artifact. Autonomous HTML, installed HTTP and the complete Koali route provide different coverage. |
+| Run targeted checks or an isolated Konnaxion ↔ Orgo scenario | [kOADiag operations](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery](../inventory/CONTRACT_DISCOVERY_A12.md) | Review the native plan and prerequisites. For the isolated transaction, confirm the test World, data targets and routes before following the owner kit. |
+| Work on languages, knowledge or publication | [Linguistic agent routes](SENTIENT_LINGUISTIC_NAVIGATION.md) and [knowledge and language guide](../guide/knowledge-and-language.md) | The adopted owner profile, source and scope. Keep linguistic review, publication and activation tied to their own decisions. |
+| Prepare deployment or update the wiki | [Linux tandem acceptance gates](../2-Technical-Reference/40-integration/tandem-vps-capsule-agent/acceptance.md) or [C0 wiki maintenance](../wiki/README.md#repeatable-offline-update) | The selected artifact, profile and acceptance evidence. For wiki changes, compare the generated pages against the actual local wiki checkout. |
 
-1. Lire `AGENTS.md`, `docs/2-Technical-Reference/10-system/authority-map.md` et les inventaires avant de qualifier une frontière.
-2. Pour une interface, identifier propriétaire, producteur, consommateur, profil, version épinglée et reçu attendu; distinguer « cible » et « vérifié ».
-3. Confronter `docs/status/current.md` aux campagnes exactes; ne pas attribuer un PASS à tous les 55 rôles à partir d’un seul verdict de campagne.
-4. Pour le wiki C0, n’utiliser `scripts/render_target_wiki.py` que si les sources `docs/target/` sont présentes; préparer une vue hors de la source et ne pas publier automatiquement.
-5. Le catalogue Doc Server est une projection de sélection; il ne devient pas autorité de publication ni de preuve.
+## Match the check to its effects
 
-## Documents propriétaires à consulter
+- Ordinary source inspection, local validators and tests confined to fixtures can be part of authorized work. Follow the owner’s prerequisites and check that the command stays within the requested scope. For a requested startup, use the owner launcher and its documented profile.
+- Confirm authority and targets before actions that write shared data, migrate a database, transfer a private report, publish or activate a release. Check who owns the action, which data is affected and which approvals the owner requires. Use isolated synthetic data for transaction tests.
+- For the Kor comment and receipt E2E, read Orgo’s `validation/kor-orgo-konvergence/README.md` and pass `-OrgoUrl` explicitly for the disposable owner instance. The runner can write a comment and a receipt even when `-SkipSeed` is set. Independently verify that the URL resolves to the intended test service before execution.
+- For Konnaxion ↔ Orgo Fakeplant, select the actual isolated profile in kOADiag and follow its preflight and attestation. The [dated local evidence](../status/current.md#local-ecosystem-evidence--30-december-2026) can guide reproduction. A new run needs its own receipt.
+- Review what will be shared. Keep private content, credentials, raw owner evidence and backup data within their permitted scope. Preserve the distinction between a local edit, a generated mirror, a published revision and a release admission.
 
-`AGENTS.md`, `docs/2-Technical-Reference/40-integration/contract-map.md`, `scripts/render_target_wiki.py`.
+## Record results for the next person or agent
 
-## Vérifications avant effet
+Record the requested outcome, affected owners, checked-out revisions or snapshot identifiers, and changed files. For each check, include the relevant contract or artifact, the profile, the command and the observed result or report. Call out steps that could not run and any remaining owner decision. Use the [status ledger](../status/current.md) when updating a C0 maturity claim. Its target, local, qualified and production evidence have distinct scopes.
 
-- Confirmer la racine, la révision et les versions du dépôt réellement installé.
-- Ne pas substituer la présente fiche aux `AGENTS.md`, contrats, ADR et validations propriétaires.
-- Ne pas copier de secrets, données privées, rapports de maturité ou sauvegardes dans un ZIP public.
-- Exécuter tout diagnostic, synchronisation ou publication **seulement après décision explicite**; préserver les rapports existants.
-- Le Framework v11 demeure **facultatif et non bloquant** pour Doc Server.
+## Verify changes in C0
 
-## kOADiag current companion context
+Read the [repository verification rules](../../AGENTS.md) and use the existing CI commands for the relevant scope. From the C0 checkout, the following checks cover coordination, the generated repository navigator, the canonical wiki inputs and the local tests.
 
-For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.
+```powershell
+python -X utf8 -B scripts/validate_c0_coordination.py
+python -X utf8 -B scripts/render_ecosystem_guide.py --check
+python -X utf8 -B scripts/render_target_wiki.py --validate
+python -X utf8 -B -m unittest discover -s tests -q
+```
 
-## Konstallation XKore — 29 December 2026
-
-Use the [XKore C0 coordination note](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) and [operator-declared checkout evidence](../inventory/konstallation-xkore-observation-2026-12-29.v1.json). Resolve the application and Wiki through the C0 registry. In the actual owner checkout read `AGENTS.md`, `README.md` and `docs/ai/xkore/README.md` (architecture, operations, change management, privacy and release). Preserve the single-Kristal ReaderPolicy, evidence identity and original Konstellation authorities. Verify local Git origin/HEAD before any authorized Git action; existence, capture enrollment, port allocation and qualification are separate. No automatic Git or runtime action.
+When a mirrored page changes, follow the [wiki maintenance guide](../wiki/README.md#repeatable-offline-update) to write and check the generated pages in the independent wiki checkout. For specialist authoring, see the [AI navigation index](INDEX.md).

@@ -30,7 +30,7 @@ class EcosystemGuideTests(unittest.TestCase):
             self.assertEqual(visible, name not in retired, name)
         self.assertEqual(len(rows), len(set(s.casefold() for s in rows)))
         self.assertNotRegex(guide, r"[A-Za-z]:\\\\")
-        self.assertIn("not another", (ROOT / "docs/guide/README.md").read_text(encoding="utf-8"))
+        self.assertIn("[repository navigator](portfolio.md)", (ROOT / "docs/guide/README.md").read_text(encoding="utf-8"))
 
     def test_dated_export_is_partial_and_not_qualification(self):
         ledger = json.loads((ROOT / "docs/inventory/documentary-landscape-observation-2026-12-21.v1.json").read_text(encoding="utf-8"))

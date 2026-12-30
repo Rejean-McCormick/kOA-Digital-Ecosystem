@@ -15,9 +15,16 @@
 
 The Workflow Codex and offline Studio are design/training tools. The supplied README reports 100 roles in ten sectors, with 595 base decisions and 100 optional interruption checkpoints; its 14 guided workshops contain 170 decisions and 448 condition combinations. These are scenarios and simulations, not 100 configured operational workflows or 448 live executions.
 
-Wormhole v2 is a bilingual offline navigation prototype. The README documents a catalogue, destination/role-masking pilots, search, a local return mechanism, and an embedded standalone Workflow Studio **1.1.0** artifact. Candidate task/work-area mappings are suggestions requiring product-owned binding. The separately supplied Workflow code archive reports **1.2.1**; on 21 December the observed GitHub main package reported **1.1.0**. Do not silently replace the pinned Studio artifact or infer equivalent runtime compatibility.
+Wormhole v2 is a bilingual offline navigation prototype. It provides a catalogue, destination search, role-masking pilots and a local return mechanism. Candidate task and work-area mappings require product-owned binding. The 21 December observation recorded the embedded **1.1.0** Studio artifact. The separate Workflow archive reported **1.2.1**, and Workflow GitHub main reported **1.1.0** on that date. The [30 December local profile](../status/current.md#local-ecosystem-evidence--30-december-2026) delivered the corrected **Studio 500 R2** in Wormhole. Keep the embedded and standalone owner artifacts attached to their tested versions.
 
 [Dated repository and snapshot observation](../inventory/workflow-wormhole-repository-observations-2026-12-21.v1.json) contains the independently checked GitHub URLs, observed versions and digest comparisons, with local Git origins and whole-repository equivalence still unknown.
+
+## Verify the local navigation routes
+
+1. **Koali → Wormhole → embedded Studio.** Use the [Koali owner launcher](evidence-and-operations.md#start-and-check-the-local-ecosystem) and the existing Wormhole Windows pack. From the pack, `./Install.ps1 -Mode Start` starts its local HTTP service with PowerShell 7.2+. Open Wormhole from `/ecosystem` and select `W031/D06`. Confirm D06 and its prerequisite approval. The kOADiag intermediate and deep plans can compare the installed HTML fingerprint with the Wormhole checkout. Opening `kOA-Wormhole-v2.html` directly covers the standalone artifact path.
+2. **OrKestra → standalone Workflow Studio.** Use the [OrKestra owner launcher](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md). From **Related workflows**, open `W071/D03` and confirm D03 in `kOA-Workflow-Studio.html#W071/D03/orkestra` and the **Return to OrKestra** instructions. The owner Chromium smoke test covers this route and return prompt.
+
+Follow the active owner README for test commands and dependencies. Record the exact artifact, mode and observed decision. An autonomous browser run, the installed HTTP fingerprint and the complete route from Koali provide different evidence. [kOADiag companion guide](../inventory/KOADIAG_OPERATIONS.md)
 
 ## Reference scenario: an interrupted municipal workflow
 

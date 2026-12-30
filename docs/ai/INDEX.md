@@ -9,6 +9,8 @@
 <!-- kOA Doc Server · Docs IA · lot 01 · source datée, non-certifiante -->
 # Documentation IA — kOA Digital Ecosystem (coordination C0)
 
+Start with the [kOA AI operations manual](OPERATIONS.md) for any task spanning repositories. Use this index to find the specialist source, [AGENTS.md](../../AGENTS.md) for C0 rules, and [AI_CONTEXT.md](AI_CONTEXT.md) for evidence categories and source provenance.
+
 <!-- koa-knowledge-update-ku9-20261211:begin -->
 > **KU9 private qualification — 2026-12-11:** Owner-supplied KU1–KU9 private qualification evidence; no global contract adoption or public-release authorization. [Read the dated qualification record](../status/2026-12-11-knowledge-update-ku9.md). Reuse qualified generations; do not rebuild or publish automatically. Owner contracts and existing normative instructions retain precedence.
 <!-- koa-knowledge-update-ku9-20261211:end -->
@@ -16,7 +18,7 @@
 
 ## A19.2 stabilization and AI pilot policy
 
-Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. The operator explicitly deferred the two old Daat flows in kOADiag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current scope and kOADiag runbook. No automatic qualification, publication or Git operations.
+Follow [the C0 policy](../../AGENTS.md) and use the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current kOADiag scope and the dated A19.2 decisions.
 
 > **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](../2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
@@ -30,7 +32,7 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 
 **Périmètre :** Registre de coordination C0 : architecture cible, autorités, contrats, portefeuille, interfaces et état des preuves.
 
-**Origine :** snapshot local documenté (20 novembre 2026, ou archive complémentaire). Les chemins et versions actifs sont à vérifier sur le poste avant toute modification.
+**Origine :** aide de navigation issue du snapshot du 20 novembre 2026, actualisée avec les sources C0. Pour une action, vérifier le dépôt propriétaire, la version et le profil actifs sur le poste.
 
 **Autorité :** Les contrats et données d’un produit restent chez leur propriétaire. C0 maintient la coordination, pas les vérités sémantiques, décisions métier, publications ni qualifications finales.
 
@@ -45,6 +47,10 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 7. [`scripts/render_target_wiki.py`](../../scripts/render_target_wiki.py) — Projection wiki C0 si sources présentes.
 8. [`scripts/validate_c0_coordination.py`](../../scripts/validate_c0_coordination.py) — Validateur C0.
 
+## Parcours locaux à reprendre
+
+The manual’s [task routes](OPERATIONS.md#choose-a-route) cover Koali startup, owner checks, simulations, isolated E2E, documentation and release preparation.
+
 ## Documents produits par cet overlay
 
 - [`AI_CONTEXT.md`](AI_CONTEXT.md) — limites, parcours et points de contrôle.
@@ -57,10 +63,6 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 - Ne pas remplacer contrats, ADR, README ou preuves propriétaires par cette aide de navigation.
 - Nouveau Framework v11 : lire le profil effectivement adopté; ne jamais imposer une migration par défaut.
 
-## Procédure opérationnelle proposée (lot 04)
-
-- [`OPERATIONS.md`](OPERATIONS.md) — parcours concret et points de contrôle à vérifier avant tout effet.
-
 ## Multilingual work context (2026-11-26)
 
 - [C0 multilingual coordination](../../docs/2-Technical-Reference/40-integration/multilingual/README.md) — dated owner reconciliation, language scope matrix and open gates.
@@ -71,7 +73,7 @@ Read the [dated production resume guide](../2-Technical-Reference/40-integration
 
 ## kOADiag current companion context
 
-For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.
+For diagnostics and owner alignment, see the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). Use the manual’s [verification and authority guidance](OPERATIONS.md#match-the-check-to-its-effects) to choose and report the check.
 
 ## Additional application coordination (2026-12-08)
 

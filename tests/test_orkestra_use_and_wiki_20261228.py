@@ -86,8 +86,11 @@ class OrKestraUseWiki(unittest.TestCase):
         # Git autocrlf may change checkout line endings; the canonical LF bytes
         # and the original recorded pins remain unchanged.
         for name, digest in self.record['prior_c0_records'].items():
-            raw = (ROOT / name).read_bytes()
-            self.assertEqual(hashlib.sha256(raw.replace(b'\r\n',b'\n')).hexdigest(), digest, name)
+            raw = (ROOT / name).read_bytes().replace(b'\r\n', b'\n')
+            if name == 'AGENTS.md':
+                # The 30 December supplement starts after the original pinned file.
+                raw = raw.partition(b'\n<!-- koa-c0-navigation-20261230:begin -->\n')[0]
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), digest, name)
         d = json.loads((DOC/'p006-coordination-v0.1/owner-decision.json').read_text(encoding='utf-8'))
         self.assertEqual(d['contract_sha256'], self.record['local_qualification']['P006_documentary_declarations']['contract_sha256'])
         self.assertEqual(d['native_handoff'],'blocked')

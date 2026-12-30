@@ -1,6 +1,6 @@
 # OrKestra — practical use and documentation (29 December 2026)
 
-[Historical composition boundary and evidence](README.md) · [Current evidence ledger](../../../inventory/orkestra-use-and-wiki-observation-2026-12-28.v1.json) · [Owner source](https://github.com/Rejean-McCormick/OrKestra) · [Owner Wiki](https://github.com/Rejean-McCormick/OrKestra/wiki)
+[Historical composition boundary and evidence](README.md) · [28 December evidence ledger](../../../inventory/orkestra-use-and-wiki-observation-2026-12-28.v1.json) · [30 December local results](../../../status/current.md#local-ecosystem-evidence--30-december-2026) · [Owner source](https://github.com/Rejean-McCormick/OrKestra) · [Owner Wiki](https://github.com/Rejean-McCormick/OrKestra/wiki)
 
 ## What OrKestra brings to the ecosystem
 
@@ -28,7 +28,7 @@ The 309 records comprise 141 role models, 164 environment models and four starte
 
 For example, a fictional municipal team can combine resident services, public works and mobility recipes to review responsibilities, candidate Worlds and work handoff references without writing a real civic decision or assigning a real task. Konnaxion, Worlds, Orgo and the relevant role/frame owners still control those objects.
 
-The optional desktop launcher wraps the existing local CLI for recipe search, preview, assembly and evidence review. The later Windows operator transcript reports the earlier launcher v2 and all ten prepared OrKestra Wiki files matched. Launcher v3 adds the local reference navigation described below; its actual Windows installation and GUI behavior have not yet been reported. Neither version is a hosted integration UI.
+The optional desktop launcher wraps the existing local CLI for recipe search, preview, assembly and evidence review. An earlier Windows operator transcript recorded launcher v2 and a match for all ten prepared OrKestra Wiki files. Launcher v3 adds the local reference navigation described below. On 30 December the v3 window was open on the Windows workstation, and the Tk route check generated the W071/D03 link.
 
 ## Composition versus ownership
 
@@ -59,7 +59,7 @@ With the optional local bridge installed:
 
 A role reference may be an analogy, not the primary role. The launcher verifies the source version, frozen reference index and selected role/pattern files; substantive drift prevents that link. It sends no model, scope, identity, authorization, source dossier or session data. Workflow Studio neither executes the OrKestra composition nor adopts it. This is local navigation, not an admitted Wormhole route or new IK interface, and not a substitute for P019 review.
 
-The bridge pack passed 29 Workflow tests and five navigation tests (100 source workflows, 595 exact decision links, 309 models). Its offline Studio rebuild was byte-identical in scratch; repeat installation made zero changes. The earlier P019 test suite passed 33 tests. No actual Windows graphical launch, browser focus behavior, bridge installation or owner release admission has been verified. [Dated cross-reference and navigation observation](../../../inventory/orkestra-workflow-navigation-observation-2026-12-29.v1.json).
+The 29 December bridge pack passed 29 Workflow tests and five navigation tests (100 source workflows, 595 exact decision links, 309 models). Its offline Studio rebuild was byte-identical in scratch and repeat installation made zero changes. The earlier P019 test suite passed 33 tests. On 30 December, Chromium loaded the standalone Studio decision W071/D03 from the generated link and displayed its return instructions. The audit checked the instructions in the browser. Desktop focus switching, clean installation on another workstation and owner release admission remain unverified. [29 December source audit](../../../inventory/orkestra-workflow-navigation-observation-2026-12-29.v1.json).
 
 ## Readiness: enough to design today
 

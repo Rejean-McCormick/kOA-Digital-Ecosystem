@@ -16,6 +16,8 @@
 
 The two Ekole content packs are not interchangeable. Source-pack presence, a generated plan and an offline activity do not prove publication, enrolment or Moodle writes. Each learning result must identify the instrument, attempt, scope, version and owner-specific acceptance evidence.
 
+The local Akor command `python -X utf8 -B run_akor.py --verify-tandem` checks the synthetic handoff against the Orgo Worlds and Orgo owner checkouts. Koali displays this result as an optional offline source. `PASS_REVIEW_ONLY` covers the review and the planned tasks. Classroom identity, teacher authorization, WorldRelease and task creation remain separate owner gates.
+
 For example, an educator selects an authorized knowledge reference and an approved course pack, designs a lesson, previews it locally and optionally designs an assessment. Only the admitted delivery owner materializes it in a learning environment. Assessment source results are authored by the examination system; institutional acceptance and certification are separate operations. See [FC-10](../target/functional-chains/chains/FC-10-education-design.md), [FC-11](../target/functional-chains/chains/FC-11-learning-delivery.md), and [Kamel/Inkuisite coordination](../2-Technical-Reference/40-integration/kamel-inkuisite/README.md).
 
 ## Creative and presentation assets

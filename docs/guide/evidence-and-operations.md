@@ -2,6 +2,14 @@
 
 **Scope:** FC-18 and FC-24. The ecosystem uses owner-native diagnostics and explicit, independently scoped evidence. C0's role is coordination and safe discovery, not a new examiner or Git publisher.
 
+## Start and check the local ecosystem
+
+1. On the Windows My Code workstation, find the [Koali Spaces owner repository](https://github.com/Rejean-McCormick/Koali-Spaces) through the [inventory](../inventory/repositories.md). From the Koali Spaces checkout, run `.\START_KOALI.cmd` in PowerShell for the linked local profile. Follow the owner README for prerequisites and database preparation. If Konvergence is unprepared, use the owner's preparation guide for the intended profile before retrying.
+2. Open [Koali Spaces → Ecosystem](http://127.0.0.1:21170/ecosystem). Check the required product rows and open their probes if a row is degraded. Kor shows its Orgo session check separately from device push. Akor appears under offline sources as an optional review. Follow Wormhole from Koali to enter its embedded Workflow Studio. OrKestra opens the standalone Studio through [its owner launcher](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md).
+3. From the [LevelUpDiag-Koali](https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux) checkout, run `python -X utf8 -B levelupdiag.py run koali-final` after startup. Read the run summary for readiness, source checks and the bootstrap receipt. Use [kOADiag's manual plans](../inventory/KOADIAG_OPERATIONS.md) for targeted cross-repository checks, and record the selected profile and receipt.
+
+Use the [30 December run results](../status/current.md#local-ecosystem-evidence--30-december-2026) as a reference for the local profile. The [Linux VPS acceptance gates](../2-Technical-Reference/40-integration/tandem-vps-capsule-agent/acceptance.md) apply when qualifying the first target deployment.
+
 ## Three different questions
 
 | Tool | Question | What it does not do |
