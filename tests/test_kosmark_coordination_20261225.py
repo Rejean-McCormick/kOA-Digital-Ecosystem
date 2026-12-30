@@ -29,10 +29,15 @@ class KosmarkCoordination(unittest.TestCase):
         canonical=load('repositories.json')
         companions=load('companion-tools.v1.json')['repositories']
         rows=canonical+self.extra['repositories']+companions+self.local
-        self.assertEqual((len(canonical),len(self.local),len(rows)),(55,11,100))
-        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),100)
+        self.assertEqual((len(canonical),len(self.local),len(rows)),(55,11,101))
+        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),101)
         archived={k for k,v in self.rules.items() if v['status']=='archived'}
-        self.assertEqual(sum((r.get('github_repo') or r.get('id')) not in archived for r in rows),98)
+        # C0 still selects 98 roots: two previously retired roots and the new
+        # operator-declared, non-enrolled XKore candidate are not selectable.
+        self.assertEqual(sum((r.get('github_repo') or r.get('id')) not in archived
+                             and r.get('selectable',True) is True for r in rows),98)
+        self.assertEqual([r['github_repo'] for r in rows if r.get('selectable') is False],
+                         ['Rejean-McCormick/Konstallation-XKore'])
         self.assertEqual(sum(r.get('id')==NEW for r in rows),1)
         self.assertFalse(any(r.get('id')==OLD or r['local_root']==OLD_ROOT for r in rows))
         self.assertEqual(self.row['local_root'],NEW_ROOT)

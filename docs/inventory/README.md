@@ -292,3 +292,7 @@ The existing [additional register](additional-repositories.v1.json) now includes
 ## OrKestra — source and owner Wiki follow-up (2026-12-28)
 
 The existing unselected LocalSnapshot/OrKestra row now records the historically operator-reported source publication and the user-reported separate OrKestra Wiki checkout. See the [generated repository inventory](repositories.md) for the two checkout roots and [dated observation](orkestra-use-and-wiki-observation-2026-12-28.v1.json) for evidence. The historical null GitHub fields describe the original snapshot only; the follow-up is not enrollment, a verified current Git origin or publication authority. The Wiki is associated documentation, not another owner or selected code root. No canonical role, selected capture root, GitSink rule or target file changes.
+
+## Konstallation XKore — 29 December 2026
+
+The existing additional-repositories register now records the separate XKore application and associated Wiki checkout declared by the operator. [Dated declaration and source observations](konstallation-xkore-observation-2026-12-29.v1.json) · [Owner boundaries and paths](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md). This is not a canonical role, GitHub verification, selectable code-capture enrollment or publication/qualification authorization. Existing Konstellation identities remain intact.

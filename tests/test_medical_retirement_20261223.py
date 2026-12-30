@@ -20,5 +20,6 @@ class MedicalRetirement(unittest.TestCase):
         rows=canonical+additional['repositories']
         self.assertEqual({r['github_repo'] for r in rows if r.get('lifecycle')=='retired'},RETIRED)
         self.assertEqual(sum(by.get(r['github_repo'],{}).get('status')!='archived' for r in canonical),54)
-        self.assertEqual(sum(by.get(r['github_repo'],{}).get('status')!='archived' for r in additional['repositories']),29)
+        self.assertEqual(sum(by.get(r['github_repo'],{}).get('status')!='archived' for r in additional['repositories']),30)
+        self.assertEqual(sum(by.get(r['github_repo'],{}).get('status')!='archived' and r.get('selectable') is not False for r in additional['repositories']),29)
         self.assertEqual(render(INV.parents[1]),(INV/'repositories.md').read_text())

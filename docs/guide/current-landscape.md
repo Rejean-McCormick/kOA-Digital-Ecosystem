@@ -68,3 +68,7 @@ The [current OrKestra guide](../2-Technical-Reference/40-integration/orkestra/US
 ## 29 December 2026 — OrKestra and Workflow Studio documentary follow-up
 
 The operator reports the earlier C0 delta installed (169 tests) and ten OrKestra Wiki files matched. The [new cross-reference observation](../inventory/orkestra-workflow-navigation-observation-2026-12-29.v1.json) confirms all 303 pinned Workflow references in the reviewed sources; the optional launcher v3 provides local reference navigation into existing Studio decisions. The two owner Wikis and C0 describe the same route without transferring state, permission or release authority. Windows use of the new bridge and remote publication remain unverified. No canonical role or selected capture root is added.
+
+## Additional 29 December 2026 observation — Konstallation XKore
+
+The operator declared a separate XKore application checkout and Wiki and reports that the source repository exists on GitHub. The [dated observation](../inventory/konstallation-xkore-observation-2026-12-29.v1.json) and [coordination note](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) record prepared source 0.2.1-alpha.1, not current installed or remote bytes. The additional inventory gains one non-enrolled candidate identity; the dated 21 December observations and 55-role baseline remain unchanged.

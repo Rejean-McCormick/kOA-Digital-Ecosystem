@@ -240,3 +240,7 @@ The medical-domain workspace now declares three distinct source repositories: [K
 <!-- koa-public-audit-links:begin -->
 **Public audit / Audit public** — [Validations / Validation dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) · [Dernier audit / Latest audit](https://rejean-mccormick.github.io/kOA-Graph/audits/latest/)
 <!-- koa-public-audit-links:end -->
+
+## Konstallation XKore — additional reader (2026-12-29)
+
+Konstallation XKore is a separate local polycentric reader derived from Konstellation Full, covering one to four cores in an authorized Kristal graph. The operator reports a GitHub repository and has declared separate application and Wiki checkout roots. See the [current C0 coordination note](docs/2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md), [inventory](docs/inventory/repositories.md) and [dated source/path observation](docs/inventory/konstallation-xkore-observation-2026-12-29.v1.json). The remote, HEAD, visibility and owner runtime are not independently verified. The 55-role target and original reader authorities remain unchanged.

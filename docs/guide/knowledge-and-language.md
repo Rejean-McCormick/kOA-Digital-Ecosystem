@@ -54,3 +54,7 @@ The [multilingual resume record](../2-Technical-Reference/40-integration/multili
 A researcher finds a possible concept, preserves the source representation, requests a lexical/mapping review, checks the selected native Kristal profile, builds locally, and opens an authorized reader. If the reader lacks access or the source identity is unresolved, return to the relevant owner and preserve the unresolved evidence. If an article is requested, use Spek's assigned editorial recipe and the admitted language runtime; inspect the draft and its provenance before any publication decision.
 
 See [the functional chain catalogue](../target/functional-chains/README.md), [target journeys](../target/journeys.md), [LattiK coordination](../2-Technical-Reference/40-integration/lattik/README.md), and [current documentary evidence](current-landscape.md).
+
+## Additional read surface — Konstallation XKore (29 December 2026)
+
+[XKore](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) is an independent polycentric reader for one authorized Kristal graph, with stable core slots, exact membership counts and paged evidence. It is additional to the existing reader and publisher owners, not a new admission into the target chain. It does not infer semantic links or change canon, rights or Manager selection.

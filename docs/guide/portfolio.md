@@ -4,7 +4,7 @@
 
 This is a reader-oriented projection of the existing inventory and target portfolio. It does not create a new register, admit a project to the architecture, certify a Git identity or authorize a Git operation. Local filesystem paths, raw snapshots, restricted host routing, credentials and deployment claims are intentionally omitted.
 
-**55 canonical target roles · 30 additional Git identities · 4 engineering companions · 11 explicit local-only code roots = 100 declared historical/current roots; 98 selectable roots.**
+**55 canonical target roles · 31 additional Git identities · 4 engineering companions · 11 explicit local-only code roots = 101 declared historical/current roots; 98 selectable roots.**
 
 Use the [guide](README.md) for task-based routes, [canonical portfolio](../target/PORTFOLIO.md) for formal role coverage, [inventory](../inventory/README.md) for declared paths/status, and [evidence](current-landscape.md) for dated observations.
 
@@ -95,6 +95,7 @@ These rows are outside the 55-role architecture baseline. An external namespace 
 | [Rejean-McCormick/kOA-UI_Design-Definition](https://github.com/Rejean-McCormick/kOA-UI_Design-Definition) | Framework-independent UI design definition, centralized appearance and technology registries, and integration guidance for kOA interfaces |
 | [Rejean-McCormick/kOA-Workflow](https://github.com/Rejean-McCormick/kOA-Workflow) | Design and training tool: Workflow Codex and offline Workflow Studio simulate handoffs, dependencies, evidence and interruption recovery across roles and applications. Not a runtime workflow authority. |
 | [Rejean-McCormick/kOA-Wormhole](https://github.com/Rejean-McCormick/kOA-Wormhole) | Bilingual offline navigation prototype: searches candidate destinations, previews worlds and courses, rehearses role visibility and returns to a prior context; embeds a pinned Workflow Studio 1.1.0 demo. Product-owned route resolution and authorization remain mandatory. |
+| `Rejean-McCormick/Konstallation-XKore` (declared; remote unverified) | Independent local-first polycentric Kristal reader derived from Konstellation Full; one to four policy-scoped graph cores, direct-neighbor comparison and evidence inspection. Not enrolled for code capture. |
 | [Rejean-McCormick/Kor](https://github.com/Rejean-McCormick/Kor) | Personal mobile projection of authorized Konnaxion and Orgo Worlds and surfaces; offline UX, attention, capture and human interaction delivery |
 | [Rejean-McCormick/KorDiag](https://github.com/Rejean-McCormick/KorDiag) | Standalone external-target diagnostic and evidence-integrity tool for Kor; no product or release authority |
 | [Rejean-McCormick/LattiK](https://github.com/Rejean-McCormick/LattiK) | Recursive crystalline knowledge navigation and strategic acquisition maps (proposed) |

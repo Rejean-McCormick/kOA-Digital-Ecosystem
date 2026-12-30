@@ -1,6 +1,8 @@
 # Konstellation — versioned integration
 
-**Current offline observation (2026-11-27):** [Konstellation 1.0.0-rc.2 and Koreograph](koreograph-2026-11-27.md). The integration record below is retained as the historical 0.4 contract view; it is not the current application version.
+**Separate application — 2026-12-29:** [Konstallation XKore](xkore-2026-12-29.md) is recorded as a distinct local-first, policy-scoped polycentric reader (one to four cores), derived from Konstellation Full. Its application and Wiki roots are operator-confirmed, GitHub existence is user-reported, and exact remote/HEAD and runtime qualification remain unverified. It does not replace Konstellation or change the versioned integration and authority boundaries below.
+
+**Earlier offline observation (2026-11-27):** [Konstellation 1.0.0-rc.2 and Koreograph](koreograph-2026-11-27.md). The integration record below is retained as the historical 0.4 contract view; it is not the current application version.
 
 Konstellation v0.4 is documented as a **reading and exploration application** in this contract view. Kristal retains authority over knowledge, provenance and epistemic metadata. SemantiK Architect (SA) fulfills an explicit communication request; the runtime orchestrator controls qualification and runtime activation. This page describes the recorded integration candidate, not a guarantee that every listed product is currently installed or integrated.
 

@@ -53,3 +53,11 @@ Documentation only; no GitHub metadata write.
 | Kosmark | Local desktop workspace for Konnaxion Universes and Worlds. Inspect YAML packs, compose and revise manifests, preview/import archives, reconcile local, database and public inventories, and load explicitly into local DEV through the native Worlds engine. Publication and qualification remain with their owners. | 309 |
 
 Local identity `LocalSnapshot/Kosmark`; GitHub identity and Wiki unverified. This description is a proposal, not a GitHub settings update. See [product boundary](../2-Technical-Reference/40-integration/kosmark/README.md).
+
+## Konstallation XKore — prepared description (2026-12-29)
+
+| Product | Proposed description | Characters |
+|---|---|---:|
+| Konstallation XKore | Konstallation XKore is a local-first explorer for policy-scoped Kristal knowledge graphs. Navigate one to four cores, compare shared and exclusive neighbors, search multilingual catalogs, inspect documented relations and sources, and explore dense graphs with paginated projections. | 282 |
+
+The operator reports the repository exists on GitHub. The exact remote and whether this description is installed remain unverified. [Coordination note](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md).

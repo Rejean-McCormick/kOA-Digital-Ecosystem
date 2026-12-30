@@ -1,0 +1,43 @@
+{
+  "format": "koa.c0.konstallation-xkore-observation.v1",
+  "date": "2026-12-29",
+  "scope": "C0 documentary identity and path coordination only; no architecture admission, code capture or publication.",
+  "identity": {
+    "id": "konstallation-xkore",
+    "display_name": "Konstallation XKore",
+    "status": "USER_DECIDED",
+    "github_exists_reported": true,
+    "github_repository_candidate": "Rejean-McCormick/Konstallation-XKore",
+    "candidate_basis": "Inferred from owner namespace and checkout name; exact remote unverified.",
+    "github_identity_verified": false,
+    "github_visibility": null,
+    "local_head": null,
+    "remote_head": null,
+    "wiki_remote_verified": false,
+    "wiki_head": null
+  },
+  "operator_declared_local_roots": {
+    "status": "USER_DECIDED",
+    "application": "C:\\mycode\\Konstellation\\Konstallation-XKore",
+    "wiki": "C:\\mycode\\Konstellation\\Konstallation-XKore.wiki",
+    "filesystem_verified": false,
+    "git_origins_verified": false
+  },
+  "source_observations": {
+    "status": "OBSERVED_SNAPSHOT",
+    "version": "0.2.1-alpha.1",
+    "scope": "Previous prepared sources; installed and remote bytes unverified.",
+    "prepared_archive_sha256": {
+      "Konstallation-XKore_0.2.1-alpha.1.zip": "549f1ac2812d4c287269173b4343a37415bf26bce8f1d11a731cfc749550b835",
+      "Konstallation-XKore_GitHub_0.2.1-alpha.1.zip": "5ccee4710acc133ee2994e40a70989b37553b68596e9c9a6c161fb43f5aac1a7",
+      "Konstallation-XKore_Wiki_EN.zip": "96c227700353ede6dd96f55f9f6f356fbd73519c3feef2870229fed3fffa05c4"
+    },
+    "launch_entry": "Konstallation-XKore.cmd",
+    "ports": {"4331": "local application", "4332": "development API", "4333": "isolated browser tests"},
+    "port_status": "SOURCE_OBSERVED_NOT_ALLOCATED",
+    "validation": {"xkore_units_passed": 56, "selected_inherited_tests_passed": 18, "static_issues": 0, "integration_build_browser": "BLOCKED_MISSING_DEPENDENCIES", "owner_runtime": "NOT_VERIFIED"}
+  },
+  "authority": {"canonical_roles_changed": false, "selectable": false, "code_capture_authority": false, "git_operation_authority": false, "publication_authority": false, "qualification_authority": false, "canonical_data": "READ_ONLY_NO_SCOPE_EXPANSION"},
+  "next_gates": ["Verify declared directories, origins, HEAD and visibility on the owner workstation.", "Confirm Wiki remote separately.", "Decide capture enrollment and port allocation explicitly.", "Run owner-native tests with verified dependencies."],
+  "coordination_note": "docs/2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md"
+}

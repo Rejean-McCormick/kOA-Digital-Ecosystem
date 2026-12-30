@@ -92,3 +92,7 @@ For the Konnaxion Universe/World catalogue, use the [current identity and owner-
 ## OrKestra — routing for design-time composition (2026-12-28)
 
 For reusable role workflows, environments, candidate World composition or fictional rehearsal, start with [OrKestra practical use and owner Wiki](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md). Reuse existing recipes; inspect exact source pins and owner contracts. Do not create a second workflow engine or expand native qualification without a concrete requirement. Local previews and P006 lab evidence are not owner permission or admission. The separate owner Wiki is a user guide; C0 remains the coordination authority.
+
+## Konstallation XKore — 29 December 2026
+
+Use the [XKore C0 coordination note](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) and [operator-declared checkout evidence](../inventory/konstallation-xkore-observation-2026-12-29.v1.json). Resolve the application and Wiki through the C0 registry. In the actual owner checkout read `AGENTS.md`, `README.md` and `docs/ai/xkore/README.md` (architecture, operations, change management, privacy and release). Preserve the single-Kristal ReaderPolicy, evidence identity and original Konstellation authorities. Verify local Git origin/HEAD before any authorized Git action; existence, capture enrollment, port allocation and qualification are separate. No automatic Git or runtime action.

@@ -32,3 +32,7 @@ Keep the existing C0 catalogue and review authorities. Do not add a parallel reg
 ## kOADiag current companion context
 
 For diagnostic and alignment work use the [English companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). C0 reviews proposals; IK owns internal protocols, Daat external integration, domain owners own their contracts. No candidate or static checksum qualifies a product. Do not initiate native tests, transfers, Git or publication from documentation.
+
+## Konstallation XKore — 29 December 2026
+
+Use the [XKore C0 coordination note](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) and [operator-declared checkout evidence](../inventory/konstallation-xkore-observation-2026-12-29.v1.json). Resolve the application and Wiki through the C0 registry. In the actual owner checkout read `AGENTS.md`, `README.md` and `docs/ai/xkore/README.md` (architecture, operations, change management, privacy and release). Preserve the single-Kristal ReaderPolicy, evidence identity and original Konstellation authorities. Verify local Git origin/HEAD before any authorized Git action; existence, capture enrollment, port allocation and qualification are separate. No automatic Git or runtime action.

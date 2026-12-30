@@ -69,6 +69,8 @@ The GitHub Wiki is a secondary navigation surface. The [2026-10-27 wiki reconcil
 
 [Contract, versions and responsibilities](2-Technical-Reference/40-integration/konstellation/index.md).
 
+- [Konstallation XKore — separate additional reader](2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) — local application/Wiki paths, multicore reader boundaries and evidence limits.
+
 ## First-priority Konnaxion + Orgo deployment profile
 
 The selected **VPS Linux / Docker / Capsule Agent** profile is tracked in [Tandem VPS coordination](2-Technical-Reference/40-integration/tandem-vps-capsule-agent/README.md). This is a C0 decision record with G0–G8 admission gates, **not** proof of deployment or permission to activate.

@@ -48,9 +48,15 @@ class OwnerReconciliationTests(unittest.TestCase):
         unconfirmed = self.ledger['unconfirmed_declared_non_wiki']
         wikis = self.ledger['declared_wiki_checkouts_excluded']
         expected = set(identities) - {normalize(r['github_repo']) for r in obs}
-        # The 23 December local Konductor wiki declaration postdates this ledger.
+        # The 23 December Konductor wiki and 29 December XKore candidate
+        # postdate this ledger. The latter is not a verified GitHub observation.
         later_wiki = {'rejean-mccormick/konductor.wiki'}
-        self.assertEqual(expected, {normalize(r['github_repo']) for r in unconfirmed} | {normalize(r) for r in wikis} | {'rejean-mccormick/koa-graph'} | later_wiki)
+        later_candidate = {'rejean-mccormick/konstallation-xkore'}
+        self.assertEqual(expected, {normalize(r['github_repo']) for r in unconfirmed} | {normalize(r) for r in wikis} | {'rejean-mccormick/koa-graph'} | later_wiki | later_candidate)
+        candidate = next(r for r in self.sections['additional'] if r['github_repo'].casefold() in later_candidate)
+        self.assertEqual(candidate['github_identity_status'], 'INFERRED_CANDIDATE_UNVERIFIED')
+        self.assertFalse(candidate['selectable'])
+        self.assertFalse(candidate['github_identity_verified'])
         row = next(r for r in self.sections['supplemental_git_checkouts'] if r['github_repo'].casefold() in later_wiki)
         self.assertEqual(row['evidence_date'], '2026-12-23')
         self.assertEqual(row['status'], 'wiki_checkout_snapshot_observed_remote_unverified')
@@ -64,7 +70,7 @@ class OwnerReconciliationTests(unittest.TestCase):
         remote = self.sections['remote_identity_observations']
         self.assertEqual(len(remote), 11)
         self.assertEqual(sum(len(self.sections[k]) for k in ('canonical','additional','companion')) +
-                         len(self.additional['local_snapshot_repositories']), 100)
+                         len(self.additional['local_snapshot_repositories']), 101)
         by = {r['github_repo']: r for r in self.ledger['remote_observations']}
         for r in remote:
             matched = by[r['github_repo']]
@@ -94,7 +100,7 @@ class OwnerReconciliationTests(unittest.TestCase):
             if row['reported_local_root']:
                 self.assertIn(row['reported_local_root'],rendered)
                 self.assertNotIn(row['reported_local_root'],guide)
-        self.assertIn('100 declared historical/current roots; 98 selectable roots',guide)
+        self.assertIn('101 declared historical/current roots; 98 selectable roots',guide)
         self.assertIn('115 public owner repositories',guide)
         self.assertNotIn('C:\\mycode',guide)
 

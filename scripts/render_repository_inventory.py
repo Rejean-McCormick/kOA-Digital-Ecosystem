@@ -74,7 +74,17 @@ def render(root: Path = ROOT) -> str:
             if row.get('latest_snapshot_observation'):
                 status += f'; version `{row["observed_version"]}` · {_offline_observation(row)}'
             label = row["github_repo"].split("/")[-1]
-            link = f'[{label}]({row["github_url"]})' if row.get("github_url") else f'`{label}`'
+            if row.get('github_identity_status') == 'INFERRED_CANDIDATE_UNVERIFIED':
+                # Render a path declaration without turning the guessed remote into an actionable link.
+                link = f'`{row["github_repo"]}` (candidate; remote unverified)'
+                if wiki:
+                    wiki_cell = f'`{label}.wiki` (candidate remote) · `{wiki["local_root"]}`'
+                status += '; nonselectable; operator-reported local roots'
+                source = row.get('source_observation', {})
+                if source.get('status') == 'OBSERVED_SNAPSHOT':
+                    status += f'; prepared source `{row["observed_version"]}` · [dated record]({Path(source["ledger"]).name})'
+            else:
+                link = f'[{label}]({row["github_url"]})' if row.get("github_url") else f'`{label}`'
             lines.append(f'| {link} | `{row["local_root"]}` | {wiki_cell} | {status} |')
         local = json.loads(additional_path.read_text(encoding='utf-8')).get('local_snapshot_repositories', [])
         if local:
@@ -163,6 +173,7 @@ def render(root: Path = ROOT) -> str:
         '- `user_declared_identity_snapshot_observed`: owner-declared repository identity and supplied source snapshot; remote, HEAD and visibility not verified.',
         '- `github_verified_operator_reported_local_origin`: public repository verified separately; exact local origin reported by operator, not independently rechecked.',
         '- `github_and_local_remote_verified`: historical investigation label; re-verify before any Git operation.',
+        '- `operator_reported_paths_github_candidate_unverified`: operator-reported paths and GitHub existence; candidate identity only, no verified origin, revision or visibility, no selection/capture/Git authority.',
         '- `OBSERVED_SNAPSHOT` is **separate from** the declared verification status; it records only supplied offline ZIP evidence.',
         '- Only the canonical 55-role register defines C0 architectural scope; additional identities do not. Product implementations, contracts and releases belong to their owners.',
         '- No push, publication, privilege, runtime activation or public-content release follows from this inventory.', '',

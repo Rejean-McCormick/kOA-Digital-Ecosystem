@@ -337,6 +337,27 @@
       "port": 8871,
       "source": "docs/2-Technical-Reference/40-integration/kor-khorus-inkuisite/README.md",
       "status": "observed local workshop default; target TBD; NOT_ALLOCATED"
+    },
+    {
+      "system": "konstallation-xkore-app",
+      "port": 4331,
+      "source": "docs/2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md",
+      "status": "Owner-source local application and development frontend default; NOT_ALLOCATED; target owner adoption and host occupancy unverified",
+      "evidence": "OBSERVED_SNAPSHOT"
+    },
+    {
+      "system": "konstallation-xkore-dev-api",
+      "port": 4332,
+      "source": "docs/2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md",
+      "status": "Owner-source development API default; NOT_ALLOCATED; target owner adoption and host occupancy unverified",
+      "evidence": "OBSERVED_SNAPSHOT"
+    },
+    {
+      "system": "konstallation-xkore-e2e",
+      "port": 4333,
+      "source": "docs/2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md",
+      "status": "Owner-source isolated Playwright test port; NOT_ALLOCATED; target owner adoption and host occupancy unverified",
+      "evidence": "OBSERVED_SNAPSHOT"
     }
   ],
   "evidence": [

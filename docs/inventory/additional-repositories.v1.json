@@ -1,7 +1,7 @@
 {
   "format": "koa.additional-repository-inventory.v1",
-  "as_of": "2026-12-25",
-  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred. The remote_identity_observations section registers GitHub identities not otherwise declared in the existing Git inventory. It is remote metadata only, including historical and unclassified identities; reported local paths are hints, not selected checkout roots. It must not be consumed as a Doc Server code-capture list or GitSink enrollment. Unselected local snapshot observations identify supplied offline source without granting automated code capture, Git operations, architectural admission or publication.",
+  "as_of": "2026-12-29",
+  "relationship_to_c0_inventory": "Declared owner repository identities and associated documentation checkouts outside the current 55-role target baseline. Registration does not imply architectural admission, GitSink enrollment or runtime qualification. Includes explicitly selected locally observed Git checkouts for read-only local captures; an external namespace is not a kOA owner, and an origin alone does not prove remote accessibility. Explicit local-only code captures use local_snapshot_repositories with code_capture_authority=true; no GitHub identity or architectural admission is inferred. The remote_identity_observations section registers GitHub identities not otherwise declared in the existing Git inventory. It is remote metadata only, including historical and unclassified identities; reported local paths are hints, not selected checkout roots. It must not be consumed as a Doc Server code-capture list or GitSink enrollment. Unselected local snapshot observations identify supplied offline source without granting automated code capture, Git operations, architectural admission or publication. Explicitly nonselectable candidate identities record reported roots and inferred GitHub names without granting remote verification, code capture, GitSink enrollment, architectural admission or publication.",
   "repositories": [
     {
       "github_repo": "Rejean-McCormick/Kin-City",
@@ -731,6 +731,47 @@
         "wiki_web_page_observation": "VERIFIED_PUBLIC",
         "github_wiki_url_verified_on": "2026-12-21"
       }
+    },
+    {
+      "id": "konstallation-xkore",
+      "github_repo": "Rejean-McCormick/Konstallation-XKore",
+      "github_url": "https://github.com/Rejean-McCormick/Konstallation-XKore",
+      "github_identity_status": "INFERRED_CANDIDATE_UNVERIFIED",
+      "github_identity_evidence": "Operator reports GitHub repository exists; namespace and repository slug inferred from sibling Konstellation identities and reported checkout name. Exact remote and visibility require independent confirmation.",
+      "github_existence_operator_reported": true,
+      "github_identity_verified": false,
+      "local_root": "C:\\mycode\\Konstellation\\Konstallation-XKore",
+      "scope": "UNKNOWN",
+      "status": "operator_reported_paths_github_candidate_unverified",
+      "selectable": false,
+      "role": "Independent local-first polycentric Kristal reader derived from Konstellation Full; one to four policy-scoped graph cores, direct-neighbor comparison and evidence inspection.",
+      "observed_version": "0.2.1-alpha.1 (prepared source; current remote unverified)",
+      "source_observation": {
+        "status": "OBSERVED_SNAPSHOT",
+        "date": "2026-12-29",
+        "ledger": "docs/inventory/konstallation-xkore-observation-2026-12-29.v1.json"
+      },
+      "local_path_observation": {
+        "status": "USER_DECIDED",
+        "date": "2026-12-29",
+        "ledger": "docs/inventory/konstallation-xkore-observation-2026-12-29.v1.json",
+        "local_origin_verified": false,
+        "git_head": "UNKNOWN",
+        "exact_revision_verified": false
+      },
+      "wiki": {
+        "local_root": "C:\\mycode\\Konstellation\\Konstallation-XKore.wiki",
+        "github_url": "https://github.com/Rejean-McCormick/Konstallation-XKore/wiki",
+        "clone_url": "https://github.com/Rejean-McCormick/Konstallation-XKore.wiki.git",
+        "github_identity_status": "INFERRED_CANDIDATE_UNVERIFIED",
+        "status": "user_reported_path_remote_unverified",
+        "local_origin_verified": false,
+        "exact_revision_verified": false
+      },
+      "code_capture_authority": false,
+      "git_operation_authority": false,
+      "publication_authority": false,
+      "qualification_authority": false
     }
   ],
   "local_snapshot_repositories": [

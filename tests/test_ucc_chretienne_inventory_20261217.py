@@ -11,7 +11,10 @@ class UccInventoryReconciliation(unittest.TestCase):
         additional=load('additional-repositories.v1.json')
         git={r['github_repo']:r for r in additional['repositories']}
         local={r['id']:r for r in additional['local_snapshot_repositories']}
-        self.assertEqual((len(git),len(local)),(30,11))
+        # The 29 December XKore declaration is a later unselected identity; it
+        # does not alter the historical UCC declaration or its observed totals.
+        self.assertEqual((len(git),len(local)),(31,11))
+        self.assertIs(git['Rejean-McCormick/Konstallation-XKore']['selectable'],False)
         r=git['Rejean-McCormick/Univers-Cite-Chretienne']
         self.assertNotIn('LocalSnapshot/Univers-Cite-Chretienne',local)
         self.assertEqual(r['name'],'Univers-Cité Chrétienne')

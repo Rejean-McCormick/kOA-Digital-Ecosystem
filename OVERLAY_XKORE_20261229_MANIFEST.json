@@ -1,0 +1,182 @@
+{
+  "format": "koa-offline-overlay-manifest.v1",
+  "as_of": "2026-12-29",
+  "base_archive": "znapshot_kOA_Digital_Ecosystem_12291741.zip",
+  "base_archive_sha256": "f81a1c3e52f6b91b6763326d130a9264764a4200f9990dbbd792b8a084621a18",
+  "application_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA_Digital_Ecosystem",
+  "classification": "C0_DOCUMENTATION_AND_LOCAL_IDENTITY_UPDATE",
+  "delete_paths": [],
+  "canonical_roles": 55,
+  "declared_historical_current_roots": 101,
+  "selectable_roots": 98,
+  "files": [
+    {
+      "path": "README.md",
+      "operation": "replace",
+      "base_sha256": "eb4cd9ea2cd36928c8e7330b0f7e52d91f858200c46d775e3b1904e6fda3941c",
+      "updated_sha256": "d5995991eb24a07081487ca041afb44ad0e55034595068da329b82914f5c1878"
+    },
+    {
+      "path": "README_UPDATE_XKORE_20261229.md",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "ed338981836a4e89c6cfa210d57810ac050daa5b40c63e341a80454e8ee60419"
+    },
+    {
+      "path": "config/local-dev-ports.v1.json",
+      "operation": "replace",
+      "base_sha256": "8811ce3c1413ac766b5889c0c9c2bf0bc8a2373a9316baf9ecb1fcafb499a7c3",
+      "updated_sha256": "f9e699cea1dae3b52368a9bac6d9d8a9d2d6e7b66fd3e2a0aaefdcd76f3d234a"
+    },
+    {
+      "path": "docs/2-Technical-Reference/40-integration/konstellation/index.md",
+      "operation": "replace",
+      "base_sha256": "5fcbe98043dabb7329d25f6a79234aff56cf69d316f21223313c6eb3096d96a7",
+      "updated_sha256": "d7b93ed114965ed3203608a60d93b802efc16a3380814e5f7a92b2347d065858"
+    },
+    {
+      "path": "docs/2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "1b2ceb20b687f54f8870e8173f25e14d3b29d3e98ba40ce406ed2b899f3c2820"
+    },
+    {
+      "path": "docs/ai/AI_CONTEXT.md",
+      "operation": "replace",
+      "base_sha256": "ac529e5c9db233ca3f52a8d4c40727e56075e3a48355c17317b7adcc2fa17269",
+      "updated_sha256": "9b338a416971ffaac54febb387d4be4e57e78a997dbb89268d0c20c56a736156"
+    },
+    {
+      "path": "docs/ai/INDEX.md",
+      "operation": "replace",
+      "base_sha256": "435322a90187b3d84a31cfc681fd5d20d506c14a41e7ed2f52acd67adebb9f67",
+      "updated_sha256": "c7ab348895ee42eb5861b535a13c1e0ae02a295cfdf86b38ed7ff6dca7347ab4"
+    },
+    {
+      "path": "docs/ai/OPERATIONS.md",
+      "operation": "replace",
+      "base_sha256": "f3b44eb8810ad9244b18f5d9a4138eb770547bb0f154cd0a918c4624077fa9dd",
+      "updated_sha256": "72aa553930827806e254e035a6a57f0f8823c22a498d103845a120efb9855bbc"
+    },
+    {
+      "path": "docs/guide/README.md",
+      "operation": "replace",
+      "base_sha256": "0d68d38747a7488d1dfc1bafe4bc04632de8fcd42f1814e8de087c9889e33d52",
+      "updated_sha256": "6f5c211aba9cf31283cf70538c72607d59ea622690a32119bf667b15458d9f23"
+    },
+    {
+      "path": "docs/guide/current-landscape.md",
+      "operation": "replace",
+      "base_sha256": "8f4a8f26ff6c01cf2df8c22eb21c377f5dcdba92dc3c6b15c23241a6a92374bd",
+      "updated_sha256": "3245db472202efd73cfa18d9b9074cc7d434623098b3a0c42bbd3284d70082a5"
+    },
+    {
+      "path": "docs/guide/knowledge-and-language.md",
+      "operation": "replace",
+      "base_sha256": "7168e3f5527a410f4e98dca03827c9c5487c80847492e320787198e7fbd9b3b5",
+      "updated_sha256": "2f52830e74d755b7724350dc6144a419c0f9e2d669d72a474a2999c78f461508"
+    },
+    {
+      "path": "docs/guide/portfolio.md",
+      "operation": "replace",
+      "base_sha256": "57a8accd9c450e222cd1d5aac7654f5e1a7d69cb4fd160060605e493ff9dcdfa",
+      "updated_sha256": "f88bcb056d7343b510c59404f043deed962b7ed42adf35001fd622e6640de979"
+    },
+    {
+      "path": "docs/index.md",
+      "operation": "replace",
+      "base_sha256": "af7b8a42acfaa2550341ec7468f0edcab7687e7dd83681ed71af8797d81dd49e",
+      "updated_sha256": "6a5832a74e4466b202981139dae5d3feedadffc2f08802dff93900568860c2a7"
+    },
+    {
+      "path": "docs/inventory/GITHUB_DESCRIPTIONS.md",
+      "operation": "replace",
+      "base_sha256": "3122d447d52bead6a0b730f919a3b3456ab88d04db6510c4f4753ed2d1c6bf5f",
+      "updated_sha256": "a473a7f31864568a5d513f338505382bd7cf51ca79c6bb53c8bcded71564be6e"
+    },
+    {
+      "path": "docs/inventory/README.md",
+      "operation": "replace",
+      "base_sha256": "110997598c037c4866f51331910da59be566b3d30a28d9323799130294c6fc06",
+      "updated_sha256": "5f0f6724f41e899db1460f7686f641ec2187ff6661c0328697b57e5b074b53cc"
+    },
+    {
+      "path": "docs/inventory/additional-repositories.v1.json",
+      "operation": "replace",
+      "base_sha256": "75ac5bc11a43f9e067ebaf4daaf4a0f72e792a24b90aed592512847cea765ed5",
+      "updated_sha256": "bc3a7a2126f017e3f9fa69dc1e92ab38949b6be8a3e0538adea47b12732db2df"
+    },
+    {
+      "path": "docs/inventory/konstallation-xkore-observation-2026-12-29.v1.json",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "b84699f56158544dbb867aca6cbf02ad62ca82ebd1ca8c5f278bd8ec5d143d17"
+    },
+    {
+      "path": "docs/inventory/repositories.md",
+      "operation": "replace",
+      "base_sha256": "ffa09baf8fff01913b281c8a41dd8e7a9d09f415c1b65c2086106de0c42dc4c9",
+      "updated_sha256": "608a6788a539abf4a1842c65a23efeea58242f4f84674350951aec21dfd5ec2d"
+    },
+    {
+      "path": "scripts/render_ecosystem_guide.py",
+      "operation": "replace",
+      "base_sha256": "492572082a0658ed82e5a747ae8e798111f5387d34e9e10f4fa5792722bbad84",
+      "updated_sha256": "d1bb00f47ea81e77b05c6b5d1c644c0049fbabf6c67e0dd2416646b49f7deca3"
+    },
+    {
+      "path": "scripts/render_repository_inventory.py",
+      "operation": "replace",
+      "base_sha256": "180a339f562caa5eab38524a1d906ee10b5b868f23d62c7d2e4f2eb26f6721e1",
+      "updated_sha256": "4a443b77f6c1afba73e4c149232f0e3a4b230ea75085d269cfaf2206215521c8"
+    },
+    {
+      "path": "tests/test_docserver_audit_reconciliation_20261216.py",
+      "operation": "replace",
+      "base_sha256": "55c9bd4ca28040f2fe74b63285ac3631fc0bbdbe6cba976f8dd7219019d2d5f7",
+      "updated_sha256": "f681ef4f2fc57ed623e24c3c88b788e03f71a8a5b76420ae739a0bf3672297c7"
+    },
+    {
+      "path": "tests/test_git_root_reconciliation_20261218.py",
+      "operation": "replace",
+      "base_sha256": "9e57947b8d3937d46264a802dfca0849e8b6f3c604d4fcf8c77670b50c2a8246",
+      "updated_sha256": "2afe6e2f00a1002c5a38ab24f23c5293fd09365622bf31a9ac49a5e95fa2af37"
+    },
+    {
+      "path": "tests/test_github_owner_reconciliation_20261221.py",
+      "operation": "replace",
+      "base_sha256": "1ed7df74646c3c4ede8f055ed49872fad4dd207131c2ef156b37e59dc7949226",
+      "updated_sha256": "44126796d324c1fdc40b7f86552ec3ea5f14a74b1048f1a9fcc581dc255cf487"
+    },
+    {
+      "path": "tests/test_konstallation_xkore_inventory.py",
+      "operation": "add",
+      "base_sha256": null,
+      "updated_sha256": "f2eb6e53acf4fd70b91c5b8254d6dba7d19aa1babdb994dea9b8c55f97d03608"
+    },
+    {
+      "path": "tests/test_kosmark_coordination_20261225.py",
+      "operation": "replace",
+      "base_sha256": "91f0340e6c5606b43ede3b110d5b0b25397cc0a193cad388693e8685cb6328c8",
+      "updated_sha256": "6379c740b016b44222ea95e620a8c390d111665096047661d830be52546b5bb5"
+    },
+    {
+      "path": "tests/test_local_code_reconciliation_20261217.py",
+      "operation": "replace",
+      "base_sha256": "2f047421cef09105ce55fe2b8c537aa42412bec93d526b0f7b6327f89eafedc0",
+      "updated_sha256": "bbdaaede53c38f121ba4c6b7791899afdb03e0cea111e1c5743f9769adcccfdf"
+    },
+    {
+      "path": "tests/test_medical_retirement_20261223.py",
+      "operation": "replace",
+      "base_sha256": "5148b77d535180eb2e40f5678ba5c41f7db590c7db577bf37894411b150628de",
+      "updated_sha256": "17b77b459a82cc32019d34157a72877e51f059d8e0e88f709deac52d5aa04a14"
+    },
+    {
+      "path": "tests/test_ucc_chretienne_inventory_20261217.py",
+      "operation": "replace",
+      "base_sha256": "362b88b753aedb67c847b2b33f49da2f913feb3e5dbb01c70a85d99dfe6b31c8",
+      "updated_sha256": "9f87426c7ea153d1eda0ef7572413948c708d0f87ac372366893ece752ad7c45"
+    }
+  ]
+}

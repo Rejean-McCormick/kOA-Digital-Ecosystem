@@ -51,3 +51,7 @@ Arrows express *possible owner-governed flows*, not active connectors, deploymen
 3. When a route, contract, host, reference, or approval cannot be resolved, stop or use an authorized read-only/native path. Preserve the operator's work and the user's context; do not invent an effect, grant, deployment or qualification.
 
 For a comprehensive technical reading sequence use [the final-system specification](../target/README.md), [the 24 functional chains](../target/functional-chains/README.md), [the architecture and boundaries](../target/architecture.md) and [the current maturity map](../status/current.md). Older Wiki pages and frozen contracts remain useful when their dates and scopes are understood.
+
+## Latest additional reader — 29 December 2026
+
+[Konstallation XKore](../2-Technical-Reference/40-integration/konstellation/xkore-2026-12-29.md) is registered as a separate additional, non-enrolled reader. Its [dated observation](../inventory/konstallation-xkore-observation-2026-12-29.v1.json) records operator-declared application and Wiki roots, not verified remote identity or qualification. See the [current repository navigator](portfolio.md) for declared counts; the 21 December observations remain historical.

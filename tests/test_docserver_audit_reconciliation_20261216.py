@@ -1,4 +1,4 @@
-"""Assertions for the selected local-capture scope, not qualification."""
+"""Assertions for current declared and selected local roots, not qualification."""
 import json
 import re
 import unittest
@@ -11,9 +11,13 @@ class CatalogueAuditTest(unittest.TestCase):
         additional=read('additional-repositories.v1.json')['repositories']
         companion=read('companion-tools.v1.json')['repositories']
         rows=canonical+additional+companion
-        self.assertEqual((len(canonical),len(additional),len(companion)),(55,30,4))
-        self.assertEqual(len({r['github_repo'].casefold() for r in rows}),89)
-        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),89)
+        # The 29 December XKore candidate joins the declared register, not the earlier
+        # selected capture scope or the canonical architecture baseline.
+        self.assertEqual((len(canonical),len(additional),len(companion)),(55,31,4))
+        self.assertEqual(len({r['github_repo'].casefold() for r in rows}),90)
+        self.assertEqual(len({PureWindowsPath(r['local_root']) for r in rows}),90)
+        self.assertEqual({r['github_repo'] for r in rows if r.get('selectable') is False and r.get('code_capture_authority') is False},
+                         {'Rejean-McCormick/Konstallation-XKore'})
         by={r['github_repo']:r for r in additional}
         uckk=by['Rejean-McCormick/UCKK']
         self.assertEqual(uckk['verified_remote_aliases'],['Rejean-McCormick/UCKK-Moodle'])
