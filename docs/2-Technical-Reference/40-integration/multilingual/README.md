@@ -2,7 +2,9 @@
 > **Référence de développement multilingue :** [Architecture multilingue du dépôt](../../../MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](../../../CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
 <!-- koa-multilingual-v6-20261129:end -->
 
-# Multilingual coordination — 26 November 2026
+# Multilingual coordination
+
+For current operator work, see the [official 20-language practical profile and its menus](languages.md#official-practical-support--20-languages). It covers the 15 WordBench/Defluens intents, the diK checks and the private SemantiK/Spek workflow. [Current qualification and activation evidence](../../../status/current.md#official-practical-language-support--31-december-2026)
 
 > **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
@@ -27,7 +29,7 @@ The union has 12 components. Wordbench and Defluens are shared. GF Audit here is
 
 1. [Owner and version reconciliation](owners.md)
 2. [Contract and functional chain coordination](chains.md)
-3. [Language scope and capability matrix](languages.md) ([CSV](languages.csv))
+3. [Current practical scope and historical capability matrix](languages.md) ([November 2026 CSV](languages.csv))
 4. [Open gates and corrective backlog](backlog.md)
 5. [Machine-readable source ledger](evidence.json)
 

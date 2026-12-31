@@ -4,8 +4,45 @@
 
 # Language scope and capability matrix
 
-> **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+## Official practical support — 20 languages
 
+This is the scope adopted for the WordBench/Defluens practical profile, its 15 intents, and the corresponding SemantiK/Spek workflow. GF WordBench owns the practical list in `pilots/practical_generation_v1/language_catalog.json`. The SemantiK command `defluens-practical-catalog` lists the corresponding RuntimeSet profiles.
+
+| Language | Locale | GF |
+|---|---|---|
+| English | `en` | `Eng` |
+| French | `fr` | `Fre` |
+| Spanish | `es` | `Spa` |
+| German | `de` | `Ger` |
+| Dutch | `nl` | `Dut` |
+| Swedish | `sv` | `Swe` |
+| Danish | `da` | `Dan` |
+| Norwegian Bokmål | `nb` | `Nor` |
+| Norwegian Nynorsk | `nn` | `Nno` |
+| Finnish | `fi` | `Fin` |
+| Estonian | `et` | `Est` |
+| Afrikaans | `af` | `Afr` |
+| Italian | `it` | `Ita` |
+| Portuguese | `pt` | `Por` |
+| Croatian | `hr` | `Hrv` |
+| Russian | `ru` | `Rus` |
+| Modern Greek | `el` | `Gre` |
+| Catalan | `ca` | `Cat` |
+| Interlingua | `ia` | `Ina` |
+| Romanian | `ro` | `Ron` |
+
+| Owner surface | Scope and evidence |
+|---|---|
+| GF WordBench and Defluens | Official practical campaign. The 31 December 2026 WordBench qualification recorded 300/300 exact results with assisted linguistic review. |
+| GF Observatory and diK | 260/260 practical lexical checks. Thirteen exact V5.7 locales and seven scoped local supplements (`nb`, `hr`, `ru`, `el`, `ca`, `ia`, `ro`). The historical diK locale `no` is a separate entry. |
+| SemantiK Architect, Phrase Ops and Spek | One `defluens-practical-<locale>-1` profile per locale. Phrase Ops exposes the scope in **Defluens pratique · 20 langues** with a check for the selected local RuntimeSet. In Spek, **Langues du profil pratique…** opens **Composition récursive privée**. The native replay produced 300/300 private GF → SemantiK → Spek results. |
+| Runtime Orchestrator | 20/20 plans validated. The measured local installation had zero active practical profiles. Check the exact locale/profile with `inspect-profile` before using an installed RuntimeSet. |
+
+Named linguistic review, release, activation and editorial publication retain their owner gates. [Current ecosystem status](../../../status/current.md#official-practical-language-support--31-december-2026)
+
+## Historical capability matrix — November 2026
+
+The following observations are time-scoped to the November snapshot. The wider lexical design is documented in the [target language architecture](ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md).
 
 **DOCUMENTED, not a language certification register.** Scope membership is not capability proof. `outside_scope` and `outside_target` are not claims that a language is unsupported everywhere. Unknown is not false. The 25-code union is only the union of documented pilot/focus/active16 scopes, not the complete RGL. The Compendium's 15 model profiles describe engineering examples, not production support.
 

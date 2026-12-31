@@ -16,6 +16,10 @@
 
 **Dated companion-tool evidence (2026-11-28):** [GitHub Audit operations](../inventory/GITHUB_AUDIT.md) records the successful [Pages deployment](https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/46097058483), [CI correction PR #6](https://github.com/Rejean-McCormick/kOA-Audit/pull/6) and [remote observation #5](https://github.com/Rejean-McCormick/kOA-Audit/actions/runs/46146239397) (55/55 repositories observed, metadata available for all; CodeQL and security alert coverage unknown for all 55). The [public audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations) is an observation surface, not a maturity upgrade or evidence of product qualification.
 
+## Official practical language support — 31 December 2026
+
+WordBench, Defluens, the diK inventory, SemantiK and Spek use the official 20-language practical scope for 15 communication intents. The private run verified 300/300 GF → SemantiK → Spek realizations and 260/260 practical lexical checks. Runtime Orchestrator validated all 20 plans. The inspected local installation had 0/20 active practical RuntimeSets. Named linguistic review and the owner release and activation gates remain open. [Locales, menus and owner evidence](../2-Technical-Reference/40-integration/multilingual/languages.md#official-practical-support--20-languages)
+
 ## Local ecosystem evidence — 30 December 2026
 
 These results describe the Windows My Code workspace, its loopback services and test data. Follow the [owner startup and verification guide](../guide/evidence-and-operations.md#start-and-check-the-local-ecosystem) to reproduce the local profile.

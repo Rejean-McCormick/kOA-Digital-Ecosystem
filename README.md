@@ -20,6 +20,7 @@ This repository documents **the intended final kOA system-of-systems architectur
 - **Start the local ecosystem.** Use the [Koali startup and diagnostics guide](docs/guide/evidence-and-operations.md#start-and-check-the-local-ecosystem) and compare the observed profile with the [dated local evidence](docs/status/current.md#local-ecosystem-evidence--30-december-2026).
 - **Work with an AI agent.** Start with the [kOA AI operations manual](docs/ai/OPERATIONS.md). Read [repository instructions](AGENTS.md) for C0 policy and use the [AI navigation index](docs/ai/INDEX.md) to find specialist guidance.
 - **Find a product or owner.** Use the [ecosystem navigation guide](docs/guide/README.md) and [repository navigator](docs/guide/portfolio.md). For a cross-owner change, check the [authority map](docs/2-Technical-Reference/10-system/authority-map.md) and [contract map](docs/2-Technical-Reference/40-integration/contract-map.md).
+- **Work in 20 practical languages.** Open the [official language list and operator menus](docs/2-Technical-Reference/40-integration/multilingual/languages.md#official-practical-support--20-languages) for WordBench, Defluens, SemantiK and Spek.
 - **Understand the target or verify maturity.** Read the [final-system architecture](docs/target/README.md), [24 functional chains](docs/target/functional-chains/README.md), [55 repository roles](docs/target/PORTFOLIO.md) and [26 interfaces](docs/target/BOUNDARIES.md). The [maturity ledger](docs/status/current.md) records the evidence available for implementation and qualification.
 
 ## Scope and dated evidence
@@ -197,9 +198,9 @@ See [application ownership and maturity](docs/1-Overview/Components-Skope-and-Ek
 
 [`Konstellation-Publisher`](https://github.com/Rejean-McCormick/Konstellation-Publisher) is recorded as a distinct public GitHub repository in the [repository inventory](docs/inventory/repositories.md) ([JSON source](docs/inventory/repositories.json)). Its Windows checkout root was reported as `C:\mycode\Konstellation\Konstellation-Publisher`, but its local `origin` has **not** been verified. The supplied `0.2.0-alpha.1` code is a local packaging/preflight candidate: **remote publication remains blocked**. See [Publisher boundaries](docs/2-Technical-Reference/40-integration/konstellation/publisher.md). Listing is not GitSink enrollment or deployment approval.
 
-## Multilingual coordination (26 November 2026)
+## Multilingual capabilities
 
-See the [two language working contexts and owner reconciliation](docs/2-Technical-Reference/40-integration/multilingual/README.md). This is a dated C0 evidence view, not target architecture admission, an owner contract or runtime qualification.
+The official practical profile covers **20 languages and 15 communication intents**. The private GF → SemantiK → Spek replay passed **300/300 realizations**. The diK inventory documents **260/260 lexical checks**, and release planning passed for all 20 candidate RuntimeSets. The inspected installation had zero active practical profiles. Named linguistic review and production activation remain pending. [Language list and menus](docs/2-Technical-Reference/40-integration/multilingual/languages.md#official-practical-support--20-languages) · [Qualification status](docs/status/current.md#official-practical-language-support--31-december-2026)
 
 
 ## Katalyse — 2026-11-30 coordination supplement

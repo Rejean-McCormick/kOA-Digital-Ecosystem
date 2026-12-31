@@ -43,6 +43,8 @@ For knowledge access, the private KU1–KU9 programme demonstrates a named scope
 
 ## Multilingual realization and editorial publishing
 
+Use the [official 20-language practical scope](../2-Technical-Reference/40-integration/multilingual/languages.md#official-practical-support--20-languages) for the 15 WordBench/Defluens intents and the Spek private composition menu. [Current qualification and activation](../status/current.md#official-practical-language-support--31-december-2026)
+
 | Need | Existing authority |
 |---|---|
 | Decide the source meaning and its context | The native source / Kristal owner; lexical review may be requested from diK |
