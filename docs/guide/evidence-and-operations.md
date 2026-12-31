@@ -5,10 +5,24 @@
 ## Start and check the local ecosystem
 
 1. On the Windows My Code workstation, find the [Koali Spaces owner repository](https://github.com/Rejean-McCormick/Koali-Spaces) through the [inventory](../inventory/repositories.md). From the Koali Spaces checkout, run `.\START_KOALI.cmd` in PowerShell for the linked local profile. Follow the owner README for prerequisites and database preparation. If Konvergence is unprepared, use the owner's preparation guide for the intended profile before retrying.
-2. Open [Koali Spaces → Ecosystem](http://127.0.0.1:21170/ecosystem). Check the required product rows and open their probes if a row is degraded. Kor shows its Orgo session check separately from device push. Akor appears under offline sources as an optional review. Follow Wormhole from Koali to enter its embedded Workflow Studio. OrKestra opens the standalone Studio through [its owner launcher](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md).
-3. From the [LevelUpDiag-Koali](https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux) checkout, run `python -X utf8 -B levelupdiag.py run koali-final` after startup. Read the run summary for readiness, source checks and the bootstrap receipt. Use [kOADiag's manual plans](../inventory/KOADIAG_OPERATIONS.md) for targeted cross-repository checks, and record the selected profile and receipt.
+2. Open [Koali Spaces → Ecosystem](http://127.0.0.1:21170/ecosystem) or [read the workspace status](#read-the-workspace-status) at the address printed by the launcher. Check the required product rows and open their probes if a row is degraded. Kor shows its Orgo session check separately from device push. Akor appears under offline sources as an optional review. Follow Wormhole from Koali to enter its embedded Workflow Studio. OrKestra opens the standalone Studio through [its owner launcher](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md).
+3. From the [LevelUpDiag-Koali](https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux) checkout, run `python -X utf8 -B levelupdiag.py --target '..\koali-spaces' doctor` to check the target and report directory for the sibling layout. Verify that `koali_system.root` and `shell_url` in the effective configuration match the workspace being observed. When the diagnostic is requested and the workspace is ready, run `python -X utf8 -B levelupdiag.py --target '..\koali-spaces' run koali-final`. Read the exact `summary.json` path printed on the `Report:` line and record the run ID and N00, N12 and N14 verdicts. Use [kOADiag's manual plans](../inventory/KOADIAG_OPERATIONS.md) for targeted cross-repository checks.
 
 Use the [30 December run results](../status/current.md#local-ecosystem-evidence--30-december-2026) as a reference for the local profile. The [Linux VPS acceptance gates](../2-Technical-Reference/40-integration/tandem-vps-capsule-agent/acceptance.md) apply when qualifying the first target deployment.
+
+## Read the workspace status
+
+For a read-only check of an already running workspace, use the Koali shell address printed by the launcher. The following example uses the declared Windows profile address.
+
+```powershell
+$KoaliStatus = Invoke-RestMethod -Uri 'http://127.0.0.1:21170/api/ecosystem/status' -TimeoutSec 10
+$KoaliStatus | Select-Object state, updatedAt, reason
+$KoaliStatus.products | Select-Object id, selectedVariant, integrationReady, runtime
+```
+
+If the response is `unavailable`, inspect its reason and the selected shell mode or bootstrap state. When it is `available`, check `updatedAt` and each required product's `runtime.state` and `runtime.probes`. The response can be available while an individual product is degraded. Use the active Koali catalogue to identify required products, since auxiliary sources can have their own qualification state. Follow the affected owner's manifest and runbook when a probe fails.
+
+The [Koali Spaces README](https://github.com/Rejean-McCormick/Koali-Spaces#ecosystem-owner-contract-development) documents when to use the complete launcher, the shell-only command and the workspace projection refresh. A refresh writes generated workspace state. Use the status route for observation and the diagnostic report for independently scoped evidence.
 
 ## Three different questions
 
