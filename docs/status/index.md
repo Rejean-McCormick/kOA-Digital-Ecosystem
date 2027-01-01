@@ -1,7 +1,7 @@
 # kOA Digital Ecosystem alignment status — 2026-09-21
 
 <!-- koa-docs-validation-2026-11-27 -->
-> **Validation locale du 27 novembre 2026.** Voir le [bilan kOA-Diag du poste Windows](2026-11-27-kOA-Diag-qualification-locale.md) pour les résultats observés, les blocages et le profil matériel.
+> **Validation locale du 27 novembre 2026.** Voir le [bilan kOA-Diag du poste Windows](2026-11-27-koadiag-qualification-locale.md) pour les résultats observés, les blocages et le profil matériel.
 <!-- /koa-docs-validation-2026-11-27 -->
 
 > **Current status:** [`current.md`](./current.md) is the entry point for the current ecosystem maturity assessment. This dated page is not the live inventory.

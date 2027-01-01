@@ -32,7 +32,7 @@ Agriculture: ARK-09 (`arketype-modele-multiplexe`), specialized review `soil`, `
 | Defluens 210 candidate outputs, 14 languages | November 19 batch summary, completed_unverified; not Agriculture realization or linguistic certification. |
 | Phrase Ops 128 technical outputs in 16 active languages | Native latest reports; 31 blocking review lines; PENDING linguistic gate; 21-language extended laboratory. |
 | UNESCO Factory 4 private FR/EN outputs | `Kristal_UNESCO_Pilote_20261127-183403-195086.zip`, report; simple string concatenation grammar, not RGL demonstration. UNESCO v18 view exists but no source-backed KA in inspected branch; 19 RTE proposals corroborated, not admitted. |
-| Wordbench later 4,445 passed, 10 skipped | C0 `docs/status/2026-11-27-kOA-Diag-qualification-locale.md`; reported evidence, not a new test; do not re-fix historical cycle without reproduction. |
+| Wordbench later 4,445 passed, 10 skipped | C0 `docs/status/2026-11-27-koadiag-qualification-locale.md`; reported evidence, not a new test; do not re-fix historical cycle without reproduction. |
 
 Private archives remain outside Git and are not shipped in this documentation update. Locate the user's retained artifacts rather than inventing missing paths. Where unavailable, request only the specific missing artifact. Do not claim actual current publication or activation. The native build used SemantiK Python `-E -X utf8` after a Python SRE mismatch; no reinstall was required.
 

@@ -14,7 +14,7 @@
 
 ## A19.2 stabilization and AI pilot policy
 
-Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. Use the canonical names `Daat` and `Daat_Diag` in prose and local checkout references. The operator-confirmed local roots are `C:\mycode\Interaction-Kernel\Daat` and `C:\mycode\Interaction-Kernel\Daat_Diag`. Preserve lowercase machine identifiers (`daat`, `daat.*`), immutable contract versions, historical source filenames and actual GitHub identities. No Daat connection is active as declared on 2026-12-12; never require Daat as an internal intermediary or report a configured connector as a deployed connection. The operator explicitly deferred the two old Daat flows in kOA-Diag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](docs/inventory/KOADIAG_OPERATIONS.md) for the current scope and kOA-Diag runbook. No automatic qualification, publication or Git operations.
+Keep the existing C0 catalogue and review authorities. Do not add a parallel registry, orchestrator or mandatory protocol for native artifact handoffs. IK governs adopted internal interactions; Daat handles external integration. Use the canonical names `Daat` and `Daat_Diag` in prose and local checkout references. The operator-confirmed local roots are `C:\mycode\Interaction-Kernel\Daat` and `C:\mycode\Interaction-Kernel\Daat_Diag`. Preserve lowercase machine identifiers (`daat`, `daat.*`), immutable contract versions, historical source filenames and actual GitHub identities. No Daat connection is active as declared on 2026-12-12; never require Daat as an internal intermediary or report a configured connector as a deployed connection. The operator explicitly deferred the two old Daat flows in kOADiag's local review; this is not a C0 catalogue mutation. Konnaxion ↔ Orgo are the current required directions, not a fixed future scope. EncyK V9 remains in development. Observe and test only as needed, using existing owner-native entry points. Advanced signed return workflows are optional for everyday work, without weakening formal proof requirements. A20 is suspended. Consult the [companion operations guide](docs/inventory/KOADIAG_OPERATIONS.md) for the current scope and kOADiag runbook. No automatic qualification, publication or Git operations.
 
 <!-- kOA-multilingual-resume-20261128:begin -->
 ## Multilingual production — resume first (2026-11-28)
@@ -74,3 +74,7 @@ For cross-repository tasks, start with the [kOA AI operations manual](docs/ai/OP
 
 Run the [separate local Wiki check](docs/wiki/README.md#repeatable-offline-update) when a mirrored source changes. The Windows commands in that guide use UTF-8 mode.
 <!-- koa-c0-navigation-20261230:end -->
+
+## Diagnostic repository rename
+
+Use kOA-Diag for the current diagnostic checkout, repository links and runbook. Earlier names in dated instructions refer to the same repository.
