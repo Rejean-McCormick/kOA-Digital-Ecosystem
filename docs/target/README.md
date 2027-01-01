@@ -17,6 +17,8 @@ For a task-oriented introduction covering also additional projects and companion
 
 ## Design rules
 
+The [essential accessibility layer](functional-chains/10-quality-attributes.md) applies across all 24 chains. Every user-facing journey must be operable by a blind person using a keyboard and screen reader, including when the journey crosses product boundaries.
+
 C0 owns documentation and safe evidence navigation, **not** operational or canonical product state. Research, custody, mapping, semantic authoring, diagnostics, release permission, public publication, runtime activation and presentation are separate decisions. Konnaxion owns finalized civic decisions; Orgo owns real Cases/Tasks. Source evidence and external Q/P never automatically become canonical KQ/KP.
 
 **Evidence discipline:** a file hash proves supplied bytes; a product test proves only its named environment and version. Exact bilateral fixtures, owner approval and host observations are required before integration or deployment claims. The supplied new central snapshot omitted this `docs/target/` source tree even though its README and tests referenced it; this branch restores a fresh target set and records provenance in [the reconciliation note](SNAPSHOT_RECONCILIATION.md).

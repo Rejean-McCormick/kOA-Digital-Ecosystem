@@ -17,6 +17,9 @@ This repository documents **the intended final kOA system-of-systems architectur
 
 ## Start here
 
+- **Design or verify access for blind users.** Apply the [essential accessibility layer](docs/target/functional-chains/10-quality-attributes.md) to each user journey and check the [acceptance criteria](docs/target/functional-chains/06-qualification-and-acceptance.md).
+- **Navigate by keyboard.** [Accessible navigation across kOA](docs/guide/experience-and-platform.md#using-the-accessibility-layer) covers the page explorer, native controls and the scope of local checks.
+
 - **Start the local ecosystem.** Use the [Koali startup and diagnostics guide](docs/guide/evidence-and-operations.md#start-and-check-the-local-ecosystem) and compare the observed profile with the [dated local evidence](docs/status/current.md#local-ecosystem-evidence--30-december-2026).
 - **Work with an AI agent.** Start with the [kOA AI operations manual](docs/ai/OPERATIONS.md). Read [repository instructions](AGENTS.md) for C0 policy and use the [AI navigation index](docs/ai/INDEX.md) to find specialist guidance.
 - **Find a product or owner.** Use the [ecosystem navigation guide](docs/guide/README.md) and [repository navigator](docs/guide/portfolio.md). For a cross-owner change, check the [authority map](docs/2-Technical-Reference/10-system/authority-map.md) and [contract map](docs/2-Technical-Reference/40-integration/contract-map.md).

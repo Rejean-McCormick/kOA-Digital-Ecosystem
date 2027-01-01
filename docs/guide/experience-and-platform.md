@@ -21,6 +21,12 @@ Facet visual 0.8.0 is selected. The [C0 design authority note](../inventory/FACE
 
 The current Mosaic documentary export describes 13 bilingual Worlds and historical 36-card scenarios. These support recognizable walkthroughs, not proof that 13 Worlds are activated. Application composition and public editorial stories should link to the correct context, not claim live effects.
 
+## Using the accessibility layer
+
+Press Tab from the start of a web page for the main content shortcut. Press Tab again for **Explore page**. Look up a heading or an action, then select it to move focus. Escape restores the opener. In an embedded product, use that document’s own explorer. Médiathèque offers a text list in the catalogue. Kor uses Android accessibility controls.
+
+The local checks on 31 December 2026 covered 16 web screens. Each exposed the explorer and search field, returned focus on Escape and supported the shortcut to main content. The checks also included the empty Médiathèque home page and the Kor opening screen on an emulator. See the [target requirements](../target/functional-chains/10-quality-attributes.md) and [acceptance criteria](../target/functional-chains/06-qualification-and-acceptance.md). Assistive device testing and authenticated journeys remain separate.
+
 ## Release and activation
 
 ```mermaid

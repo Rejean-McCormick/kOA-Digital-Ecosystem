@@ -4,6 +4,8 @@
 
 ## Cumulative reading order
 
+Apply the [essential accessibility layer](10-quality-attributes.md) and its [acceptance criteria](06-qualification-and-acceptance.md) wherever a chain presents information or accepts user input.
+
 1. [System model](00-system-model.md) — common trust and state principles.
 2. [Authority and ownership](01-authority-and-ownership.md) — who may change state.
 3. [Contracts and receipts](02-contract-and-receipts.md) — handoff schema and idempotency.

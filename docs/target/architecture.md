@@ -4,6 +4,8 @@
 
 ## Functional topology
 
+The [essential accessibility layer](functional-chains/10-quality-attributes.md) spans content, applications and shared navigation. Content owners supply meaningful structure and descriptions. Each application owner exposes the available actions and their outcomes. The owner of a shared interface preserves that information and keyboard focus across product transitions.
+
 ```text
 Research (Skope/EncyK) → Custody (Médiathèque) → reviewed mapping (DaaT/diK/Kristalizer)
                                                      ↓ approval
