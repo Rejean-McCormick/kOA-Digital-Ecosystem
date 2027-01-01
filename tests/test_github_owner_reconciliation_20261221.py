@@ -32,6 +32,7 @@ class OwnerReconciliationTests(unittest.TestCase):
         # Reconcile the observation dated 2026-12-21 against the 2026-12-22
         # rename/split, without changing its historical IDs or counts.
         aliases = {
+            'rejean-mccormick/koadiag': 'rejean-mccormick/koa-diag',
             'rejean-mccormick/koa-digital-ecosystem-github-audit': 'rejean-mccormick/koa-audit',
             'rejean-mccormick/koa-digital-ecosystem-github-audit.wiki': 'rejean-mccormick/koa-audit.wiki',
         }
