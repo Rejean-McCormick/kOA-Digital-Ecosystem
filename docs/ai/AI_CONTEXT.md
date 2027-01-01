@@ -16,7 +16,7 @@
 
 ## A19.2 stabilization and AI pilot policy
 
-Apply [the C0 repository policy](../../AGENTS.md). The [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) records the scope and dated kOADiag decisions.
+Apply [the C0 repository policy](../../AGENTS.md). The [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) records the scope and dated kOA-Diag decisions.
 
 > **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](../2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
@@ -72,7 +72,7 @@ Use the [kOA AI operations manual](OPERATIONS.md) to work across repositories an
 
 Start with [C0 multilingual coordination](../../docs/2-Technical-Reference/40-integration/multilingual/README.md). Use the owner exact contract and source evidence before changing code. Scope counts are not language certification.
 
-## kOADiag current companion context
+## kOA-Diag current companion context
 
 For diagnostic and alignment work use the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). The manual explains [how to select scoped checks and record their effects](OPERATIONS.md#match-the-check-to-its-effects).
 

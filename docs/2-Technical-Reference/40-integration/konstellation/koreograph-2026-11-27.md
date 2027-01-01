@@ -25,4 +25,4 @@ Read owner `docs/koreograph/` and `contracts/` for actual schemas and limits. Ke
 
 ## Acceptance gate
 
-Use the owner's existing tests and the explicitly private real-campaign launcher. kOADiag may run the fixed local test entrypoints and record their outputs; the real-campaign reports remain local owner evidence, not automatic certification. Missing or partial evidence must stay visible. Publication, runtime activation, cross-family transitions, complete accessibility and exhaustive video qualification are not established here. No new work on Phrase Ops is implied.
+Use the owner's existing tests and the explicitly private real-campaign launcher. kOA-Diag may run the fixed local test entrypoints and record their outputs; the real-campaign reports remain local owner evidence, not automatic certification. Missing or partial evidence must stay visible. Publication, runtime activation, cross-family transitions, complete accessibility and exhaustive video qualification are not established here. No new work on Phrase Ops is implied.

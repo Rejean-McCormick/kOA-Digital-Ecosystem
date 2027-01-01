@@ -40,7 +40,7 @@ def render(root: Path = ROOT) -> str:
         f'**Repositories in the historical/current C0 perimeter:** {len(inventory)}; selectable: {active}.',
         'Source-of-truth for this list: [`repositories.json`](repositories.json).',
         'Offline code snapshot digests: [`code-snapshots-53.v1.json`](code-snapshots-53.v1.json).',
-        'Separate companion engineering repositories: [Doc Server, kOADiag and GitHub Audit](ECOSYSTEM_TOOLING.md). [Public audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations).', '',
+        'Separate companion engineering repositories: [Doc Server, kOA-Diag and GitHub Audit](ECOSYSTEM_TOOLING.md). [Public audit dashboard](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations).', '',
         '| Repository | Declared verification status | Reported local checkout root | Latest offline source evidence |',
         '|---|---|---|---|',
     ]

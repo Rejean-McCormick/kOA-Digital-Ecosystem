@@ -31,14 +31,14 @@ Katalyse's identity is recorded in the [additional repository registry](../../..
 
 ## Acceptance before cross-owner operation
 
-Exact producer and consumer revisions; context and permission tests; disclosure and per-destination review; replay and duplicate-effect prevention; ambiguous delivery and partial success reconciliation; evidence tampering and revocation denial; feedback receipt linking to successor intention. kOADiag records independently qualified evidence. No code change in Konnaxion is prescribed by this C0 decision.
+Exact producer and consumer revisions; context and permission tests; disclosure and per-destination review; replay and duplicate-effect prevention; ambiguous delivery and partial success reconciliation; evidence tampering and revocation denial; feedback receipt linking to successor intention. kOA-Diag records independently qualified evidence. No code change in Konnaxion is prescribed by this C0 decision.
 
 ## 2026-12-11 — implementation evidence and next owner gates
 
 The operator reports a successful Atlas-47 development roundtrip using
 Konnaxion's authenticated context and resource interfaces, a local Katalyse
 calculation and demo-review cycle, then a proposal attached by the owner
-session. kOADiag's native Katalyse suite and `native-katalyse-fakeplant-return`
+session. kOA-Diag's native Katalyse suite and `native-katalyse-fakeplant-return`
 (intermediate) passed. The earlier v0.3 local-only description remains the
 historical baseline. This evidence is not independent IK operation, owner
 acceptance, scientific validation, or artifact admission.
@@ -57,7 +57,7 @@ Each return covers one destination; the owner controls its decision.
 The profiles are not in IK's active index. Konnaxion and Katalyse must adopt
 these exact bytes, wire authenticated and authorized owner-native endpoints,
 and verify durable receipts/replay/revocation before activation. A new
-intention is separately authorized. kOADiag's formal cross-owner gate remains
+intention is separately authorized. kOA-Diag's formal cross-owner gate remains
 blocked pending actual qualification. No portfolio-count change, public
 projection change, Orgo/Kristal contract migration, publication or multilingual
 work is implied.

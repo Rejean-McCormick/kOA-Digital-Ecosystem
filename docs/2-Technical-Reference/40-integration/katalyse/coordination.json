@@ -118,7 +118,7 @@
     },
     {
       "id": "KAT-C0-05",
-      "owner": "kOADiag",
+      "owner": "kOA-Diag",
       "status": "PROPOSED",
       "dependencies": [
         "operator-reported development roundtrip PASS and native diagnostic PASS",

@@ -18,7 +18,7 @@ Start with the [kOA AI operations manual](OPERATIONS.md) for any task spanning r
 
 ## A19.2 stabilization and AI pilot policy
 
-Follow [the C0 policy](../../AGENTS.md) and use the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current kOADiag scope and the dated A19.2 decisions.
+Follow [the C0 policy](../../AGENTS.md) and use the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) for the current kOA-Diag scope and the dated A19.2 decisions.
 
 > **Architecture cible — décision du 28 novembre 2026.** La cible commune est un diK fondé sur le miroir lexical universel Wikidata ; les matrices de capacités et états ci-dessous restent des observations historiques, pas les limites de la cible. Voir [la nouvelle référence](../2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_CIBLE_LANGUES_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
@@ -71,7 +71,7 @@ The manual’s [task routes](OPERATIONS.md#choose-a-route) cover Koali startup, 
 
 - [Current offline integration observation](../2-Technical-Reference/40-integration/konstellation/koreograph-2026-11-27.md) — owner contracts, Koreograph and Publisher boundaries.
 
-## kOADiag current companion context
+## kOA-Diag current companion context
 
 For diagnostics and owner alignment, see the [companion operations guide](../inventory/KOADIAG_OPERATIONS.md) and [owner discovery policy](../inventory/CONTRACT_DISCOVERY_A12.md). Use the manual’s [verification and authority guidance](OPERATIONS.md#match-the-check-to-its-effects) to choose and report the check.
 

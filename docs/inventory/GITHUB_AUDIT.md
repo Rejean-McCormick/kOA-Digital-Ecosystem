@@ -4,7 +4,7 @@
 
 ## Role and ownership
 
-GitHub Audit is an independent cross-cutting engineering companion alongside kOA Doc Server (documentation) and kOADiag (diagnostics). C0 owns the architectural inventory and graph registries; the Audit owner maintains its scanner, report formats, synchronization and Pages workflows. The public dashboard is a derived reading surface, not a product owner, release grant, certification engine or source of canonical maturity. The 55-entry C0 inventory, historical ledgers, target design, graph contracts and GitSink authority remain unchanged.
+GitHub Audit is an independent cross-cutting engineering companion alongside kOA Doc Server (documentation) and kOA-Diag (diagnostics). C0 owns the architectural inventory and graph registries; the Audit owner maintains its scanner, report formats, synchronization and Pages workflows. The public dashboard is a derived reading surface, not a product owner, release grant, certification engine or source of canonical maturity. The 55-entry C0 inventory, historical ledgers, target design, graph contracts and GitSink authority remain unchanged.
 
 ## Operating modes and publication boundaries
 

@@ -87,7 +87,7 @@ The [v10 alignment pages](2-Technical-Reference/40-integration/kristal-v10-align
 
 ## Current diagnostics navigation
 
-- [kOADiag companion operations](inventory/KOADIAG_OPERATIONS.md)
+- [kOA-Diag companion operations](inventory/KOADIAG_OPERATIONS.md)
 - [Contract catalogue](inventory/CONTRACT_REGISTRY_A11.md) and [owner discovery/review](inventory/CONTRACT_DISCOVERY_A12.md)
 
 ## Kamel and Inkuisite (2026-12-08)

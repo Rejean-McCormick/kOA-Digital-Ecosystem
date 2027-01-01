@@ -8,7 +8,7 @@ rejeu et retour propriétaire. Décision changes_requested ; aucun artefact
 canonique ni admission de production, index actif inchangé.
 Les tests historiques ne prouvent pas une admission bilatérale générale.
 Les propriétaires conservent leurs API, autorisations et décisions ;
-aucune donnée personnelle n'est clonée. KoaDiag collecte les preuves
+aucune donnée personnelle n'est clonée. kOA-Diag collecte les preuves
 natives sans remplacer les règles de qualification des propriétaires.
 
 C0 conserve le catalogue de coordination et la parité des trois profils

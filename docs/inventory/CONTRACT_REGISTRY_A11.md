@@ -20,7 +20,7 @@ C0-hosted artifact schemas are documentary coordination references.
 - Daat's two sets of IK pinned files remain derived artifacts; the catalogue
   maps each to its actual IK file. The Kristal v6 lock is an upstream pin,
   not an IK-owned Kristal standard. Native hashes remain exact bytes.
-- The historic C0 interface registry and local kOADiag flow decisions remain
+- The historic C0 interface registry and local kOA-Diag flow decisions remain
   separate. A directional flow is not evidence of a software dependency.
 
 The catalogue records the snapshot SHA-256 of each reference. An owner change
@@ -33,7 +33,7 @@ changes to them are review triggers, not automatic approval or adoption.
 To add another domain owner, review its actual canonical files, repository ID,
 version and declared consumers, then extend the catalogue and its owner export.
 Preserve old revisions and historical flows. A11 does not automatically crawl
-unregistered owner files. kOADiag observes only declared references, and Audit
+unregistered owner files. kOA-Diag observes only declared references, and Audit
 receives only metadata with explicit separate private consent.
 
 Daat_Diag remains the specialized Daat verifier: its signed owner claims, trust

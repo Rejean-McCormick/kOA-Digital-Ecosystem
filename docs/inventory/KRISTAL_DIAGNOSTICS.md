@@ -13,7 +13,7 @@
 - **KristalDiag:** independent examination of exact candidate artifacts, contracts and evidence. Its owner documentation records consolidation of `levelupdiag_kristal@0.6.0` and `kristaldiag@0.2.0` from v7. The current captured suite targets v10 and retains independent qualification boundaries. A diagnostic PASS is not by itself C2 approval or permission to publish or activate.
 - **Navigation:** K20 checks the collection index, K21 checks read-surface integrity, K22 checks Light catalog/pack alignment, and K23 reports Bootstrap drift and unresolved external C1/C2/C3/C4 evidence. No target code execution or network request is implied; no publication or activation. The manifest says 0.1.1 while `pyproject.toml` says 0.1.0; both observed values are retained, not reconciled by C0. The level numbers are specific to this suite.
 - **Historical LevelUpDiag-Kristal:** documentary successor is KristalDiag; functional consolidation does not establish a Git rename, deletion, archival action, or an identical local checkout.
-- **kOADiag:** separate cross-repository interface and evidence observation engine; not independent Kristal qualification.
+- **kOA-Diag:** separate cross-repository interface and evidence observation engine; not independent Kristal qualification.
 
 ## Documentary selection
 

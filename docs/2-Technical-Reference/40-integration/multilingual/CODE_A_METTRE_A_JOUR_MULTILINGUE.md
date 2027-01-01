@@ -50,7 +50,7 @@ Inventaire de vérifications et travaux, pas un audit de code. Chaque dépôt co
 | ML-KINCITYV36 | KinCityV36 | P1 | Vérifier les dictionnaires de textes de scène et l'injection d'une locale dans le rendu, sans modifier la géométrie. |
 | ML-KOA-DIGITAL-ECOSYSTEM-GITHUB-AUDIT | kOA-Digital-Ecosystem-GitHub-Audit | P1 | Inspecter profils et rapports pour la traçabilité langue/révision et adapter les tests des surfaces réellement concernées; pas de qualification par simple présence de fichier. |
 | ML-KOA-LINUX-KOALI | kOA-Linux-Koali | P1 | Vérifier profils hôte, admission et disponibilité de l'adaptateur; pas de changement de locks sans décision propriétaire. |
-| ML-KOADIAG | kOADiag | P1 | Inspecter profils et rapports pour la traçabilité langue/révision et adapter les tests des surfaces réellement concernées; pas de qualification par simple présence de fichier. |
+| ML-kOA-Diag | kOA-Diag | P1 | Inspecter profils et rapports pour la traçabilité langue/révision et adapter les tests des surfaces réellement concernées; pas de qualification par simple présence de fichier. |
 | ML-KOALI-CONTROL-PANEL | Koali-Control-Panel | P1 | Vérifier chaînes UI et affichage d'états de langues. |
 | ML-KOALI-SCENARIO-MOSAIC | Koali-Scenario-Mosaic | P1 | Corpus bilingue documenté; vérifier extension des langues et gabarits sans multiplier les scénarios. |
 | ML-KOALI-SPACES | Koali-Spaces | P1 | Vérifier contrat Surface Layer et décisions LOCK/OPEN; adapter seulement avec ADR/tests propriétaires. |

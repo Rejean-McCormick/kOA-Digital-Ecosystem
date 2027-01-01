@@ -21,10 +21,10 @@ Wormhole v2 is a bilingual offline navigation prototype. It provides a catalogue
 
 ## Verify the local navigation routes
 
-1. **Koali → Wormhole → embedded Studio.** Use the [Koali owner launcher](evidence-and-operations.md#start-and-check-the-local-ecosystem) and the existing Wormhole Windows pack. From the pack, `./Install.ps1 -Mode Start` starts its local HTTP service with PowerShell 7.2+. Open Wormhole from `/ecosystem` and select `W031/D06`. Confirm D06 and its prerequisite approval. The kOADiag intermediate and deep plans can compare the installed HTML fingerprint with the Wormhole checkout. Opening `kOA-Wormhole-v2.html` directly covers the standalone artifact path.
+1. **Koali → Wormhole → embedded Studio.** Use the [Koali owner launcher](evidence-and-operations.md#start-and-check-the-local-ecosystem) and the existing Wormhole Windows pack. From the pack, `./Install.ps1 -Mode Start` starts its local HTTP service with PowerShell 7.2+. Open Wormhole from `/ecosystem` and select `W031/D06`. Confirm D06 and its prerequisite approval. The kOA-Diag intermediate and deep plans can compare the installed HTML fingerprint with the Wormhole checkout. Opening `kOA-Wormhole-v2.html` directly covers the standalone artifact path.
 2. **OrKestra → standalone Workflow Studio.** Use the [OrKestra owner launcher](../2-Technical-Reference/40-integration/orkestra/USE-AND-DOCUMENTATION.md). From **Related workflows**, open `W071/D03` and confirm D03 in `kOA-Workflow-Studio.html#W071/D03/orkestra` and the **Return to OrKestra** instructions. The owner Chromium smoke test covers this route and return prompt.
 
-Follow the active owner README for test commands and dependencies. Record the exact artifact, mode and observed decision. An autonomous browser run, the installed HTTP fingerprint and the complete route from Koali provide different evidence. [kOADiag companion guide](../inventory/KOADIAG_OPERATIONS.md)
+Follow the active owner README for test commands and dependencies. Record the exact artifact, mode and observed decision. An autonomous browser run, the installed HTTP fingerprint and the complete route from Koali provide different evidence. [kOA-Diag companion guide](../inventory/KOADIAG_OPERATIONS.md)
 
 ## Reference scenario: an interrupted municipal workflow
 

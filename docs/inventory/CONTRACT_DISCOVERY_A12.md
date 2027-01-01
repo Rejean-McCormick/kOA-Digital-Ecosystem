@@ -6,7 +6,7 @@ An owner can provide `contracts/contract-catalog.v1.json` in a registered checko
 
 ## Review workflow
 
-1. In kOADiag A14 select Contracts, load the correct root and use discovery's explicit Observe repositories action. Review coverage, candidates and declarations.
+1. In kOA-Diag A14 select Contracts, load the correct root and use discovery's explicit Observe repositories action. Review coverage, candidates and declarations.
 2. Discovered files are not authority evidence. Verified conflict-free owner declarations may produce `NEW_REVIEW` or `CHANGE_REVIEW`. Removal is review, never automatic deletion.
 3. Select proposal rows and prepare the private C0 proposal. It binds the base catalogue and policy SHA-256, selected IDs and candidate registry. Source bytes/proposals are rechecked; stale input is refused.
 4. Owner and C0 review authority, versions, consumer obligations and positive/negative native evidence before adoption. Preserve prior revisions, historical decisions and existing copy obligations. A12 does not write the canonical registry, commit or release.
@@ -23,6 +23,6 @@ Private dossiers and generic AI mandates enumerate sources, hashes and native pr
 
 The diagnostic groups observations by raw SHA-256 and retains all paths, potential baseline references and coverage gaps. Identical bytes do not establish ownership, copy direction or compatibility. The owner review campaign is private, dated and requires confirmation; it does not change the canonical registry or historical decisions. Owner returns must use native authority, the existing catalogue schema and exact current proof; no new adoption is implied.
 
-A17 consumes A16 owner campaign packets and stores signed returns in kOADiag for independent local review. No automatic adoption or change to this policy, catalogue, historical decisions or Audit projection. See [current companion operations](KOADIAG_OPERATIONS.md).
+A17 consumes A16 owner campaign packets and stores signed returns in kOA-Diag for independent local review. No automatic adoption or change to this policy, catalogue, historical decisions or Audit projection. See [current companion operations](KOADIAG_OPERATIONS.md).
 
-A18 adds an explicit qualification-readiness assessment of current versions, contract references, directed flows and owner-context-bound signed returns. READY_FOR_E2E is a blue readiness state, not independent E2E or compatibility. A separately confirmed minimal Audit projection remains private. C0 catalogue and authority policy are unchanged. See [qualification readiness guide](https://github.com/Rejean-McCormick/kOADiag/blob/main/docs/en/QUALIFICATION_READINESS.md).
+A18 adds an explicit qualification-readiness assessment of current versions, contract references, directed flows and owner-context-bound signed returns. READY_FOR_E2E is a blue readiness state, not independent E2E or compatibility. A separately confirmed minimal Audit projection remains private. C0 catalogue and authority policy are unchanged. See [qualification readiness guide](https://github.com/Rejean-McCormick/kOA-Diag/blob/main/docs/en/QUALIFICATION_READINESS.md).

@@ -113,9 +113,9 @@ Retired medical identities are excluded from current selections; see [Klinik tra
 | Repository | Declared role |
 |---|---|
 | [Rejean-McCormick/kOA-Audit](https://github.com/Rejean-McCormick/kOA-Audit) | Private audit orchestration, local and remote read-only observations, evidence and aggregate export |
+| [Rejean-McCormick/kOA-Diag](https://github.com/Rejean-McCormick/kOA-Diag) | Cross-repository static boundaries, API and event observations, C0 port probes, IK contract checks, provenance-scoped E2E evidence and optional isolated test-only validation |
 | [Rejean-McCormick/kOA-Doc-Server](https://github.com/Rejean-McCormick/kOA-Doc-Server) | Local documentation browser, AI documentation viewer, wiki reader, RepoSurveyor launcher and provenance-aware ZIP exporter |
 | [Rejean-McCormick/kOA-Graph](https://github.com/Rejean-McCormick/kOA-Graph) | Public read-only architecture, documentation graph and approved aggregate projection |
-| [Rejean-McCormick/kOADiag](https://github.com/Rejean-McCormick/kOADiag) | Cross-repository static boundaries, API and event observations, C0 port probes, IK contract checks, provenance-scoped E2E evidence and optional isolated test-only validation |
 
 ## Local-only code capture identities
 

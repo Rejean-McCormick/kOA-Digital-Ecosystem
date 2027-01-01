@@ -1,9 +1,9 @@
 {
   "format": "koa.ecosystem.companion-tools.v1",
-  "as_of": "2026-11-28",
+  "as_of": "2027-01-01",
   "owner_repository": "Rejean-McCormick/kOA-Digital-Ecosystem",
   "relationship_to_c0_inventory": "Supplementary documentation and observation tooling; not members of the frozen 55-role final-system design or the GitSink canonical inventory.",
-  "github_identity_verification": "Doc Server and kOADiag identities verified on 2026-11-22; GitHub Audit identity and dated workflow evidence verified on 2026-11-28. Local working roots are operator-reported; local origins and exact checked-out commits remain unverified.",
+  "github_identity_verification": "Doc Server and the original diagnostic identity verified on 2026-11-22. GitHub Audit identity and dated workflow evidence verified on 2026-11-28. The kOA-Diag rename and local origin were verified on 2027-01-01.",
   "repositories": [
     {
       "name": "kOA Doc Server",
@@ -23,10 +23,10 @@
       "installed_application_root": "C:\\mycode\\DocServer\\kOA-Doc-Server"
     },
     {
-      "name": "kOADiag",
-      "github_repo": "Rejean-McCormick/kOADiag",
-      "github_url": "https://github.com/Rejean-McCormick/kOADiag",
-      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOADiag",
+      "name": "kOA-Diag",
+      "github_repo": "Rejean-McCormick/kOA-Diag",
+      "github_url": "https://github.com/Rejean-McCormick/kOA-Diag",
+      "local_root": "C:\\mycode\\kOA_Digital_Ecosystem\\kOA-Diag",
       "evidence": "Verified GitHub repository identity and user-reported .git checkout path; v5.7.0 source snapshot, November 2026",
       "identity_status": "github_repository_verified_local_git_marker_reported_origin_unverified",
       "role": "Cross-repository static boundaries, API and event observations, C0 port probes, IK contract checks, provenance-scoped E2E evidence and optional isolated test-only validation",
